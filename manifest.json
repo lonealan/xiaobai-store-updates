@@ -1,0 +1,41 @@
+{
+  "catalogVersion": 1,
+  "apps": [
+    {
+      "packageName": "com.xiaobai.jingwang.lite",
+      "name": "小白加速",
+      "versionCode": 99,
+      "versionName": "3.0.10",
+      "apkUrl": "https://github.com/lonealan/xiaobai-jiasu-updates/releases/download/v3.0.10/xiaobai-jiasu-v3.0.10.apk",
+      "sha256": "95662c97ec4567fe9cc43be42850fe7fa876677121310ea4d92b86cfb8f39b93",
+      "size": 43358677,
+      "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
+      "notes": "当前最新版",
+      "sig": "pTCrwLTbaevAmia2wLay1lovDCvw/OR8I2BsmLxrOfOovfXoHFJ1+JYfWJCIvS3ceuj4mPUNuRrr78i+E5X+BQ=="
+    },
+    {
+      "packageName": "com.xiaobai.island",
+      "name": "小白灵动岛",
+      "versionCode": 18,
+      "versionName": "0.6.2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-island-updates/releases/download/v0.6.2/xiaobai-island-v0.6.2.apk",
+      "sha256": "0a26ea341711a24c822c97ea4172e0538b9f283e61eb99a61b7cbef6665dff4b",
+      "size": 66594,
+      "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
+      "notes": "自绘岛，Muse上岛",
+      "sig": "0LfZyBSbdfT60J8qtW5dxGbyPlL4F09iq0APgU7tYfzAK80Z4G9sAWNvZUC1Lg6bA+2q7wYe4WGESAwaSZcCCA=="
+    },
+    {
+      "packageName": "com.xiaobai.store",
+      "name": "小白商店",
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.1.0/xiaobai-store-v0.1.0.apk",
+      "sha256": "fb5281f2e84c58697ddf9b8b9cf5e94dec15c02b1474184fbb0d7e8b3d1c0b51",
+      "size": 29435,
+      "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
+      "notes": "统一更新商店首版",
+      "sig": "rJ7Hx0WnN2U++aCpPoNYulB1mEhx69lHCpItKqIduurETUlejsegY0kzy+1uBhDE5SOMrKXoOtQbqz7O8CP9CA=="
+    }
+  ]
+}
