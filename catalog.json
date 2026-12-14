@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 1,
-      "versionName": "0.1.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.1.0/xiaobai-store-v0.1.0.apk",
-      "sha256": "fb5281f2e84c58697ddf9b8b9cf5e94dec15c02b1474184fbb0d7e8b3d1c0b51",
-      "size": 29435,
+      "versionCode": 2,
+      "versionName": "0.2.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.2.0/xiaobai-store-v0.2.0.apk",
+      "sha256": "2fbfded7074bd92cda9d8c95b0291d98bbe179af6979e704aecf0f7b304fa890",
+      "size": 37627,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "统一更新商店首版",
-      "sig": "rJ7Hx0WnN2U++aCpPoNYulB1mEhx69lHCpItKqIduurETUlejsegY0kzy+1uBhDE5SOMrKXoOtQbqz7O8CP9CA=="
+      "notes": "液态玻璃v2，商店自身无打开按钮",
+      "sig": "k0NaDilzbHAeIuas4uX11vCLVQHBKaxALIfaJhT4luU0PGMUXHIcQO8m6sQ1z/K+NY2uzHgxo4yhVHbJvIJ7Dw=="
     }
   ]
 }
