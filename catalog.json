@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 14,
+  "catalogVersion": 15,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 27,
-      "versionName": "0.8.2",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.2/xiaobai-island-v0.8.2.apk",
-      "sha256": "cd994ae6b2f3d8c62835b3f8862c46fd71a6d9c7fa41a35f0fa8e8a6ac39fdcc",
-      "size": 70690,
+      "versionCode": 29,
+      "versionName": "0.8.4",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.4/xiaobai-island-v0.8.4.apk",
+      "sha256": "224db13fe1d61e22faf7ccc7518fe76535e8810de00ba95acd4d3959ae36b098",
+      "size": 74786,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "胶囊点按展开，已读及时清岛，展开左右滑清除上滑回胶囊",
-      "sig": "+luTkJy1B2VRGfO8O5wgD3d8AfS9jDByacSkCVPXkbRUj3xjgRDIHkJHS6Cpa4lxSrpGGK0B/6UMCS4sg/KgDQ=="
+      "notes": "上岛时间旁图标全部隐藏，回复按钮快捷回复不跳App",
+      "sig": "9a0cVIeSUuGny0T2y2uszUdjUj66uWr0+4WRme4Po2hQvlcL3he61gaWd0rRIf3SPPWSVnn3lVkqStoMAKRVDg=="
     },
     {
       "packageName": "com.xiaobai.store",
