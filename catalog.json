@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 5,
+  "catalogVersion": 6,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 100,
-      "versionName": "3.0.11",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.11/xiaobai-jiasu-v3.0.11.apk",
-      "sha256": "a884357f47c73b7754675cfcf2a6bb9b008e3c69e5becb46445fcb5463e459ae",
+      "versionCode": 101,
+      "versionName": "3.0.12",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.12/xiaobai-jiasu-v3.0.12.apk",
+      "sha256": "a0cee3291be0eed17879dc2fdfc1c3d264992930d0208fd83812fae07eb97684",
       "size": 43358677,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "去除自带热更新，统一走小白商店",
-      "sig": "w6eZIcJXPJlflhZr/QWQ2ii1zbm8FZydd1DoBw9bp5/VZUnUKBS7QEQMRZajkSh7GjoOzmED53lwzjq9UeHuCg=="
+      "notes": "删除应用更新入口（更新统一走小白商店），浅色模式开关对比度提升",
+      "sig": "m8VQpxWix/LaY9IsnsY7jpq5FvrQK7X5YQAzuTHfJfBMZN89EPAvLLbvFROpNQX7fglGNEzlyZ92oSKJiujUAQ=="
     },
     {
       "packageName": "com.xiaobai.island",
