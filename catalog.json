@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 28,
+  "catalogVersion": 29,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 41,
-      "versionName": "0.9.1",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.1/xiaobai-island-v0.9.1.apk",
-      "sha256": "1ef3b17eb00208631820d74ff1ad004605d7d09c45557e80d0622ddb8a75dfa4",
-      "size": 46114,
+      "versionCode": 42,
+      "versionName": "0.9.2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.2/xiaobai-island-v0.9.2.apk",
+      "sha256": "1c31252508e483102f24bf0968c314511b30ecf2c5aa7ab898fad048d30ba8cb",
+      "size": 50210,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修v0.9.0不上岛：注入点改到FocusUtils.isFocusNotification先注入param再判焦点，排除Compose Focus噪音误钩，标题避状态栏；覆盖安装后点重启作用域生效",
-      "sig": "UHMVUbXPnb1dz0QS2JMgxcPZEsNo/eHSr78DSWoJfzsT5o08x25yF7ljGu3WXyiVEq8/ROaSfEfuStVodDh6Cg=="
+      "notes": "修v0.9.1注入已发生仍不上岛：注入点前移到NotificationListener等早入口、候选扩小米插件包、auth/remove/权限判定放宽匹配、关键类方法签名诊断日志；覆盖安装后点重启作用域生效",
+      "sig": "S78TKLQrV7+IqH+TFJbzvo6tLosSP+zn+Kz/6s9tLYewiMMnlVWEF1ljTl2P6wO7mZbPqmiHGrBB51rBXUR1Aw=="
     },
     {
       "packageName": "com.xiaobai.store",
