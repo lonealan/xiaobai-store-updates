@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 24,
+  "catalogVersion": 25,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 37,
-      "versionName": "0.8.12",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.12/xiaobai-island-v0.8.12.apk",
-      "sha256": "5822d41bdf841f72cff063d931a4a28b66166f9ee355a7bdfb1737549abeb9ec",
+      "versionCode": 38,
+      "versionName": "0.8.13",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.13/xiaobai-island-v0.8.13.apk",
+      "sha256": "a7821e6ebd35be37ddd27650a8f63c929bc3cb4477a9dfcb9dc2adbb1da1a0ed",
       "size": 87074,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "过滤处理中常驻通知不上岛：小白正在处理你的请求精确短语 skip，不挡真消息",
-      "sig": "aqPNQph6GNJ8wloH91bEinwhQl+HoYSfhZgwUpXHkTx1dOZO46AHXedIF+RR+HnVHXlDtaSlse4qhRRa7FGWAA=="
+      "notes": "日志定位修复回复无输入通道：旧system_server捕获残留抢岛，显示端只接受通知监听src=nls事件",
+      "sig": "s0qiiz+loOXASyDgG2LXClVr2R4kEwaBRvmJ86nrPjlbAKnn7IKaS3GZI96LkBwkrk6dXYds4xvCALVxRa56Bg=="
     },
     {
       "packageName": "com.xiaobai.store",
