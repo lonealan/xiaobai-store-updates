@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 6,
+  "catalogVersion": 7,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 3,
-      "versionName": "0.2.1",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.2.1/xiaobai-store-v0.2.1.apk",
-      "sha256": "fda400bab860df919d57f560d0e4db8d8f805a8722eba95a08871ca71ba617c3",
-      "size": 37627,
+      "versionCode": 4,
+      "versionName": "0.2.2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.2.2/xiaobai-store-v0.2.2.apk",
+      "sha256": "f5f220b8134be3675bbabbe480c2dc37e1839883bb11254ca58f399ac00bbc9e",
+      "size": 41723,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "修复冷启动界面异常，玻璃层降级不整页报错",
-      "sig": "GXZcSxkRJx8wMttVK7nk04JSxTdyNpJ2MgyJ7J8X4VEyEWZXoSiA5his1m3uSJuhwx+4OEZtWCT7srwRpcV/AA=="
+      "notes": "拉取更新提速：双源竞速首达加宽限、本地清单缓存先显、超时收紧",
+      "sig": "UbtWAq0nmuC/hyvfhBfP0glqGGuyni2L9uuiC4a1X8VsZO2cqZf3A7/7ueZcSw7/S7vy81vFQkj4nSKPAGhXAw=="
     }
   ]
 }
