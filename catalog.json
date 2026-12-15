@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 25,
+  "catalogVersion": 26,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 38,
-      "versionName": "0.8.13",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.13/xiaobai-island-v0.8.13.apk",
-      "sha256": "a7821e6ebd35be37ddd27650a8f63c929bc3cb4477a9dfcb9dc2adbb1da1a0ed",
-      "size": 87074,
+      "versionCode": 39,
+      "versionName": "0.8.14",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.14/xiaobai-island-v0.8.14.apk",
+      "sha256": "17c8fb71257b17b1e7f3d5b11a2fc23fe42088c9a3e5c2e1f690a8f031ee2eb1",
+      "size": 91170,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "日志定位修复回复无输入通道：旧system_server捕获残留抢岛，显示端只接受通知监听src=nls事件",
-      "sig": "s0qiiz+loOXASyDgG2LXClVr2R4kEwaBRvmJ86nrPjlbAKnn7IKaS3GZI96LkBwkrk6dXYds4xvCALVxRa56Bg=="
+      "notes": "日志定位修小胶囊卡住：快速连发孤儿窗口单窗复用、滑动清除兜底与看门狗；横屏不常驻灵动岛，未读保留回竖屏恢复",
+      "sig": "YcTnRGSrmNaIDesMg2TB1J2diaXCnQS+gv7DSnSH6aKXpa4YhfoSuF0qYPBe8JmpAgzwrmOEhQBSqU56GC9kDw=="
     },
     {
       "packageName": "com.xiaobai.store",
