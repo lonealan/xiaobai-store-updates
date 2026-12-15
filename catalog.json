@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 21,
+  "catalogVersion": 22,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -18,12 +18,12 @@
       "name": "小白灵动岛",
       "versionCode": 35,
       "versionName": "0.8.10",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.10/xiaobai-island-v0.8.10.apk",
-      "sha256": "c758612c3e2d5156108a27c5ecd673d826fdc41f9842c3a2ef8080a58731924a",
-      "size": 82978,
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.11/xiaobai-island-v0.8.11.apk",
+      "sha256": "4dc08ea4969eb411d2e4e5b4784a7bbb819bc3d464b330a0a0501d1c6259263d",
+      "size": 87074,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修复点回复按钮没反应：回复框不再被岛窗盖住，回复不可用时岛内可见提示不静默",
-      "sig": "6GxJo/qWpX5Hp3QMikvfYUCW3DbX+369K/cPx4H5/wrOqsuWAFzEkON9mkzPgfD0/n5oxfpO2m7CYaWMdn7BBw=="
+      "notes": "修复回复无输入通道：RemoteInput 原始字段传递显示端重建，WearableExtender 兜底来源",
+      "sig": "Okr6VxAC09eAILNu5J73I8dmz4Omed1aCt34P7kPXgzFeo40iwDtgS7nP5tjng3ae+8sZUVRbEiYJJcnzJKNBw=="
     },
     {
       "packageName": "com.xiaobai.store",
