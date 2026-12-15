@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 7,
+  "catalogVersion": 8,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 20,
-      "versionName": "0.6.4",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.6.4/xiaobai-island-v0.6.4.apk",
-      "sha256": "7f5b126f990c2abc6a349142cc942389476506f2eb7ff5cc3f9537c369764739",
-      "size": 54306,
+      "versionCode": 21,
+      "versionName": "0.6.5",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.6.5/xiaobai-island-v0.6.5.apk",
+      "sha256": "e5aa9f27a44a330ea9bf5c5eb91e311770ae3b6be8fd855327ea1bea2a44e29c",
+      "size": 58402,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "iPhone morph几何重做，胶囊动态宽防截断，对比度提升，Muse上岛节流收紧",
-      "sig": "EU/ve7W6bupDp5vwGUsG2H+oHgGsLgHgJ1qasaiDioyPemypvzIuzA6jpihy+X0a0VcizOG7ClfCCzYoHbLdDQ=="
+      "notes": "捕获端旧版检测：更新后未重启手机界面明示需重启（重启作用域只换显示端），日志带版本",
+      "sig": "LNcXZgszpB6JLoWP8iiR4B52EVnHff3yH82Bi4isBKvycl9nKIlP3UM9KVLPRa/XRTP+0at0aK9UU2ogE3oSAw=="
     },
     {
       "packageName": "com.xiaobai.store",
