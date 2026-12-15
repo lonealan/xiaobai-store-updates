@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 26,
+  "catalogVersion": 27,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 39,
-      "versionName": "0.8.14",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.14/xiaobai-island-v0.8.14.apk",
-      "sha256": "17c8fb71257b17b1e7f3d5b11a2fc23fe42088c9a3e5c2e1f690a8f031ee2eb1",
-      "size": 91170,
+      "versionCode": 40,
+      "versionName": "0.9.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.0/xiaobai-island-v0.9.0.apk",
+      "sha256": "4b835fc1c8467f1286d6b34915451a76d2c097ecdfeb0b497a3674ab5fe8302c",
+      "size": 46114,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "日志定位修小胶囊卡住：快速连发孤儿窗口单窗复用、滑动清除兜底与看门狗；横屏不常驻灵动岛，未读保留回竖屏恢复",
-      "sig": "YcTnRGSrmNaIDesMg2TB1J2diaXCnQS+gv7DSnSH6aKXpa4YhfoSuF0qYPBe8JmpAgzwrmOEhQBSqU56GC9kDw=="
+      "notes": "重写：不自绘，直接调用小米原生超级岛，所有通知上原生岛（逐App开关关掉的也上），音乐/通话走原生；覆盖安装后点重启作用域生效",
+      "sig": "uEiOXFtJjDwixw4Uu1S0+OrJpqubyapw9USzC7ggzjgaq+QYA7KssCgjXigIarNf3rwwZNseIQqHdA3Cp14IBg=="
     },
     {
       "packageName": "com.xiaobai.store",
