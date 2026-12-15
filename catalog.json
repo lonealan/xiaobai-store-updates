@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 10,
+  "catalogVersion": 11,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 23,
-      "versionName": "0.7.1",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.7.1/xiaobai-island-v0.7.1.apk",
-      "sha256": "5d7968f9f8288c3976485d92bd7548e56af76d2009b5d6afe56f939233980471",
-      "size": 62498,
+      "versionCode": 24,
+      "versionName": "0.7.2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.7.2/xiaobai-island-v0.7.2.apk",
+      "sha256": "6df12357bd758070703112e1ec01ee5f183d8626f19aed8b4f7cb614a11303e4",
+      "size": 66594,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "只上Muse消息不上后台运行常驻；真图标；点胶囊/展开跳转App；挖孔避让标题下移完整显示；胶囊左图标右短文案；带按钮/回复大图框、纯消息中图框",
-      "sig": "Ri6brhCYBL1ouYmUpIDMV+Qjd5Oow0Lev876a8lO/ukFhczd9/U1RhNuPTcIamzRgvLaEaR3L7Sd65SRFLgdAg=="
+      "notes": "修复捕获端旧版误报：心跳新鲜度门控、失败重试、诊断时间行、心跳到达即刷新",
+      "sig": "JJTePn4Tr6TLbXkqlfSmLpIQUItVpY472ICa8fL08xbgH4BywCkRFrZYmDiuciozhOmz0DfM823kfL6b+CMPBg=="
     },
     {
       "packageName": "com.xiaobai.store",
