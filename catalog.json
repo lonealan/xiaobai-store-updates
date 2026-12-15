@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 8,
+  "catalogVersion": 9,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 21,
-      "versionName": "0.6.5",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.6.5/xiaobai-island-v0.6.5.apk",
-      "sha256": "e5aa9f27a44a330ea9bf5c5eb91e311770ae3b6be8fd855327ea1bea2a44e29c",
+      "versionCode": 22,
+      "versionName": "0.7.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.7.0/xiaobai-island-v0.7.0.apk",
+      "sha256": "00075aca8516be814830b45ccb92232da0ceb28a5647e0dc5b4594b6e6e88903",
       "size": 58402,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "捕获端旧版检测：更新后未重启手机界面明示需重启（重启作用域只换显示端），日志带版本",
-      "sig": "LNcXZgszpB6JLoWP8iiR4B52EVnHff3yH82Bi4isBKvycl9nKIlP3UM9KVLPRa/XRTP+0at0aK9UU2ogE3oSAw=="
+      "notes": "iPhone灵动岛整模块重写：小胶囊状态栏同排时间信号露出、展开94.4%宽同顶边盖状态栏、morph同步变形、纯黑无玻璃描边；捕获端旧版需重启手机提示保留",
+      "sig": "MxtdbzEeCvjlxeivwx+gYwiHqu6DbRPc+904G5y7vrYXX4F/s9IdTOuNXqnrh+2OcHg/8qLw14+fokX2isNhAQ=="
     },
     {
       "packageName": "com.xiaobai.store",
