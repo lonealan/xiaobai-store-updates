@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 19,
+  "catalogVersion": 20,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 33,
-      "versionName": "0.8.8",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.8/xiaobai-island-v0.8.8.apk",
-      "sha256": "5f94cca7659aa25dec17e8ec17bc8a731740926d9c22042a784799a8fd9683ae",
-      "size": 78882,
+      "versionCode": 34,
+      "versionName": "0.8.9",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.9/xiaobai-island-v0.8.9.apk",
+      "sha256": "bba7301656382ca4029239f26ca5b29fc252c2946da4d9f57ea22134a73ca392",
+      "size": 82978,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "放大左右滑只清当前通知，其他未读保留排队显示；状态栏图标隐藏保持到队列清空",
-      "sig": "V9mYYMNxqY04bq/h8AILAlEeeVrCxFDio7nZMRnh0he0oh2/7diF78WvaRExoFyI7+7WRvE0xMlKs81/xt6dBg=="
+      "notes": "修复大图功能按钮没反应：按钮点按恒执行不被通知栏状态误拦，手势容错与按压反馈",
+      "sig": "qinBvB2rWU02hqB9UI6qODRDbE1PvnwJ1fWmUr7hcIRCFSyRVN4gX3BA/jjoDDlD3c7uotqnpo/OleX10c2fDw=="
     },
     {
       "packageName": "com.xiaobai.store",
