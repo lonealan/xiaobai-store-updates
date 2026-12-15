@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 27,
+  "catalogVersion": 28,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 40,
-      "versionName": "0.9.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.0/xiaobai-island-v0.9.0.apk",
-      "sha256": "4b835fc1c8467f1286d6b34915451a76d2c097ecdfeb0b497a3674ab5fe8302c",
+      "versionCode": 41,
+      "versionName": "0.9.1",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.1/xiaobai-island-v0.9.1.apk",
+      "sha256": "1ef3b17eb00208631820d74ff1ad004605d7d09c45557e80d0622ddb8a75dfa4",
       "size": 46114,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "重写：不自绘，直接调用小米原生超级岛，所有通知上原生岛（逐App开关关掉的也上），音乐/通话走原生；覆盖安装后点重启作用域生效",
-      "sig": "uEiOXFtJjDwixw4Uu1S0+OrJpqubyapw9USzC7ggzjgaq+QYA7KssCgjXigIarNf3rwwZNseIQqHdA3Cp14IBg=="
+      "notes": "修v0.9.0不上岛：注入点改到FocusUtils.isFocusNotification先注入param再判焦点，排除Compose Focus噪音误钩，标题避状态栏；覆盖安装后点重启作用域生效",
+      "sig": "UHMVUbXPnb1dz0QS2JMgxcPZEsNo/eHSr78DSWoJfzsT5o08x25yF7ljGu3WXyiVEq8/ROaSfEfuStVodDh6Cg=="
     },
     {
       "packageName": "com.xiaobai.store",
