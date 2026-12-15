@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 22,
+  "catalogVersion": 23,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 35,
-      "versionName": "0.8.10",
+      "versionCode": 36,
+      "versionName": "0.8.11",
       "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.11/xiaobai-island-v0.8.11.apk",
       "sha256": "4dc08ea4969eb411d2e4e5b4784a7bbb819bc3d464b330a0a0501d1c6259263d",
       "size": 87074,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
       "notes": "修复回复无输入通道：RemoteInput 原始字段传递显示端重建，WearableExtender 兜底来源",
-      "sig": "Okr6VxAC09eAILNu5J73I8dmz4Omed1aCt34P7kPXgzFeo40iwDtgS7nP5tjng3ae+8sZUVRbEiYJJcnzJKNBw=="
+      "sig": "NKcYt5awJsMqHyEn5Y7gr3FKD1kuF5bbQ7zMoQSS1li1E4vOz5HDQhkp3+pwWKHY/txoR+/J/ckMUapmSV3pBw=="
     },
     {
       "packageName": "com.xiaobai.store",
