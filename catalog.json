@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 12,
+  "catalogVersion": 13,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 25,
-      "versionName": "0.8.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.0/xiaobai-island-v0.8.0.apk",
-      "sha256": "0b4c90d0a073de7c1d5737de258a7772bcca06eb537caa7f5a5df5644d85256d",
-      "size": 62498,
+      "versionCode": 26,
+      "versionName": "0.8.1",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.1/xiaobai-island-v0.8.1.apk",
+      "sha256": "0324b6e894d0c31115d03b8ed4e28de5e94c0133543248d2ee2f68ac09f89d3b",
+      "size": 66594,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "捕获端迁通知监听免冷重启丢临时root，点按层修复，胶囊左图标右新消息，上岛隐藏状态栏重复图标",
-      "sig": "FZkNuxMm4YD+RTlGc+dDXrytQPl1hWvDDGdgFpBGqeYpYFDytCjT9EiQW3JVeoXN9VZc3aPzeEklDu3u12Z4DA=="
+      "notes": "root一键授权通知监听免手动受限设置，胶囊新消息修宽不再截断",
+      "sig": "iVXm8wa5zCh/3rCCp3VxIRgfqcQdZaQWRZi0CsMgoVwLochPIBDppSQ/WU0yjx8SF7cS59oyu7QjH1tUqOpUDQ=="
     },
     {
       "packageName": "com.xiaobai.store",
