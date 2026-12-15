@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 20,
+  "catalogVersion": 21,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 34,
-      "versionName": "0.8.9",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.9/xiaobai-island-v0.8.9.apk",
-      "sha256": "bba7301656382ca4029239f26ca5b29fc252c2946da4d9f57ea22134a73ca392",
+      "versionCode": 35,
+      "versionName": "0.8.10",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.10/xiaobai-island-v0.8.10.apk",
+      "sha256": "c758612c3e2d5156108a27c5ecd673d826fdc41f9842c3a2ef8080a58731924a",
       "size": 82978,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修复大图功能按钮没反应：按钮点按恒执行不被通知栏状态误拦，手势容错与按压反馈",
-      "sig": "qinBvB2rWU02hqB9UI6qODRDbE1PvnwJ1fWmUr7hcIRCFSyRVN4gX3BA/jjoDDlD3c7uotqnpo/OleX10c2fDw=="
+      "notes": "修复点回复按钮没反应：回复框不再被岛窗盖住，回复不可用时岛内可见提示不静默",
+      "sig": "6GxJo/qWpX5Hp3QMikvfYUCW3DbX+369K/cPx4H5/wrOqsuWAFzEkON9mkzPgfD0/n5oxfpO2m7CYaWMdn7BBw=="
     },
     {
       "packageName": "com.xiaobai.store",
