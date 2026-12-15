@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 16,
+  "catalogVersion": 17,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 30,
-      "versionName": "0.8.5",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.5/xiaobai-island-v0.8.5.apk",
-      "sha256": "ee1fe4b9314781dd31a09e31d340e4cde2cf948dab47c18235a6d87f2561c934",
+      "versionCode": 31,
+      "versionName": "0.8.6",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.6/xiaobai-island-v0.8.6.apk",
+      "sha256": "9e1a0a9847146ee0f0b4861070c0f0baaee39e635408bd53079ba4a18008c453",
       "size": 74786,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "功能按钮区执行不跳App，按钮外跳转，含图标隐藏与快捷回复",
-      "sig": "xrlxH+xWYFoB4YGApPdYe2n7xGZHAfC5Y5tzDd+pV8K85LPvK8+LlhFSnagbpF18FxycT3hXO8UQWKpzOZk4Cg=="
+      "notes": "已在对应App内消息不上岛（前台抑制），含按钮区分与快捷回复",
+      "sig": "6VntXYEC/zxySlBmJHm3EAXlVC+Gr+lMCj7MT2OdZvHPwh2mWdXtopNTT7YTd0MeDNVoRwI7n9D3TpT4MR1ZDg=="
     },
     {
       "packageName": "com.xiaobai.store",
