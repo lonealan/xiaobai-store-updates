@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 4,
+  "catalogVersion": 5,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 19,
-      "versionName": "0.6.3",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.6.3/xiaobai-island-v0.6.3.apk",
-      "sha256": "70bc71a5410c4ed825c3bf82427c67a5fb4b37c0d71916ad87d67ac67a654511",
+      "versionCode": 20,
+      "versionName": "0.6.4",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.6.4/xiaobai-island-v0.6.4.apk",
+      "sha256": "7f5b126f990c2abc6a349142cc942389476506f2eb7ff5cc3f9537c369764739",
       "size": 54306,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "去除自带热更新，统一走小白商店",
-      "sig": "grkv7sASZF8PNdoHbxabBuOA6tyeebkvRIWR2LI7oqMT4L93L/+IurIVEZBj59b2z9fYYb/Ys8IzWEdpWhYnDA=="
+      "notes": "iPhone morph几何重做，胶囊动态宽防截断，对比度提升，Muse上岛节流收紧",
+      "sig": "EU/ve7W6bupDp5vwGUsG2H+oHgGsLgHgJ1qasaiDioyPemypvzIuzA6jpihy+X0a0VcizOG7ClfCCzYoHbLdDQ=="
     },
     {
       "packageName": "com.xiaobai.store",
