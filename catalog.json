@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 23,
+  "catalogVersion": 24,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 36,
-      "versionName": "0.8.11",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.11/xiaobai-island-v0.8.11.apk",
-      "sha256": "4dc08ea4969eb411d2e4e5b4784a7bbb819bc3d464b330a0a0501d1c6259263d",
+      "versionCode": 37,
+      "versionName": "0.8.12",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.8.12/xiaobai-island-v0.8.12.apk",
+      "sha256": "5822d41bdf841f72cff063d931a4a28b66166f9ee355a7bdfb1737549abeb9ec",
       "size": 87074,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修复回复无输入通道：RemoteInput 原始字段传递显示端重建，WearableExtender 兜底来源",
-      "sig": "NKcYt5awJsMqHyEn5Y7gr3FKD1kuF5bbQ7zMoQSS1li1E4vOz5HDQhkp3+pwWKHY/txoR+/J/ckMUapmSV3pBw=="
+      "notes": "过滤处理中常驻通知不上岛：小白正在处理你的请求精确短语 skip，不挡真消息",
+      "sig": "aqPNQph6GNJ8wloH91bEinwhQl+HoYSfhZgwUpXHkTx1dOZO46AHXedIF+RR+HnVHXlDtaSlse4qhRRa7FGWAA=="
     },
     {
       "packageName": "com.xiaobai.store",
