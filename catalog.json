@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 40,
+  "catalogVersion": 41,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 46,
+      "versionCode": 47,
       "versionName": "0.10.1",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.1/xiaobai-toolbox-v0.10.1.apk",
-      "sha256": "8750338ab2585cc93eb3a4b4dd27bdc20014db76119fb168bcce0c7d09e4d7b2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.2/xiaobai-toolbox-v0.10.2.apk",
+      "sha256": "344223f17759aa684f0d59019ef10e32d24e150b3199b1143c7c38d315daf14c",
       "size": 62498,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "三合一详细设置二级菜单：预览轨迹/实际尺寸、模拟滑杆开关、真实模式/图标尺寸/WiFi与文字大小；主UI简洁顶部不挡状态栏。日志修复：protected onAttachedToWindow改declared查找，三合一此前inert。覆盖装后重启手机，详细设置里启用合并显示。",
-      "sig": "NK7r+9LHtyUIA4FFYfuHO7wsFtfuon128RsB2zreGBbb2XOxUfO8pzeMOmsRCN/7+HFSpJf6hEnDzh1qCOflDA=="
+      "notes": "三合一没生效日志修复：6个电池容器抢单一combined改每容器独立，防SystemUI把WiFi/移动重置可见，延迟重assert。覆盖装后重启手机，详细设置启用合并显示。",
+      "sig": "1Iu14tBlM6jjTrDKLg9XGDS6j9MJbJH43sjZeIko+DWuMqVTCPWSdqN+90fwluYyKifx8sv9hXzkQ+mR8WPrBw=="
     },
     {
       "packageName": "com.xiaobai.store",
