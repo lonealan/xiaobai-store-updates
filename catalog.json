@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 52,
+  "catalogVersion": 53,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 60,
-      "versionName": "0.10.15",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.15/xiaobai-toolbox-v0.10.15.apk",
-      "sha256": "361740f8dc13bb15c0cea2d3469943d8bcdbf50955a6765d865b2b7aca16a0fa",
+      "versionCode": 61,
+      "versionName": "0.10.16",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.16/xiaobai-toolbox-v0.10.16.apk",
+      "sha256": "49e3ccc06594f597247ae492e31f81527df1b7df48c6dcc5f871ee5fded6f2bd",
       "size": 148749,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "灵动岛已读判定改版：及时类通知未点开不再60秒自动清（timeout抬到720分钟未读保留）；下拉小窗或进入App视为已读、该App上岛通知自动取消不再上岛；已在App里到达的通知不上岛。音乐/通话/进度等长驻类不变。覆盖装后灵动岛仍需重启手机一次，三合一重启作用域即可。",
-      "sig": "0oohvI++HYTfFe/t4AOWU/HHLOUjJKEs6S1alMbkip8SDIB4ZPr8RBHmMHP3+V5z5Z3jagy1mEKGO7Kyfy3ZBg=="
+      "notes": "总开关：灵动岛+三合一一个开关一起开/关、一次接入双作用域，不单独接入。修模块未连接（连接改进程级持有，退出重进不再误报未连接）；修 LSPosed 点工具箱直达三合一（入口回主页，详细设置仍在二级）。覆盖装后灵动岛仍需重启手机一次，三合一重启作用域即可。",
+      "sig": "troG6126/BTY4ElPy5Yzjzwh5O1rUxbX2Yc0flvGb2/9AgjSM21SkwCWIRFq3n2QKWO6pwhXTdsxRVJdbo2mBA=="
     },
     {
       "packageName": "com.xiaobai.store",
