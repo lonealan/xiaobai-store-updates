@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 39,
+  "catalogVersion": 40,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 45,
-      "versionName": "0.10.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.0/xiaobai-toolbox-v0.10.0.apk",
-      "sha256": "0a69bf50a09195800b2ca241ff493457c85be0c46bfe93323f0f58f7ffd4b84d",
-      "size": 50210,
+      "versionCode": 46,
+      "versionName": "0.10.1",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.1/xiaobai-toolbox-v0.10.1.apk",
+      "sha256": "8750338ab2585cc93eb3a4b4dd27bdc20014db76119fb168bcce0c7d09e4d7b2",
+      "size": 62498,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "改名小白工具箱：灵动岛+三合一状态图标合并（干净重写，默认关）。三合一需新增系统界面作用域，覆盖安装不自动补勾，打开工具箱一键申请后重启手机；异常自动恢复原生图标。灵动岛路线不变。",
-      "sig": "//VBssZNolcSrdEoVml+qr9vLfxukdZZYuPmstmsoNskQSD3eSAqcxnkL/I8jbap0ugFTaeexoL29p9eeN8dCw=="
+      "notes": "三合一详细设置二级菜单：预览轨迹/实际尺寸、模拟滑杆开关、真实模式/图标尺寸/WiFi与文字大小；主UI简洁顶部不挡状态栏。日志修复：protected onAttachedToWindow改declared查找，三合一此前inert。覆盖装后重启手机，详细设置里启用合并显示。",
+      "sig": "NK7r+9LHtyUIA4FFYfuHO7wsFtfuon128RsB2zreGBbb2XOxUfO8pzeMOmsRCN/7+HFSpJf6hEnDzh1qCOflDA=="
     },
     {
       "packageName": "com.xiaobai.store",
