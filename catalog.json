@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 35,
+  "catalogVersion": 36,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -40,14 +40,14 @@
     {
       "packageName": "com.xiaobai.localai",
       "name": "龙小筱",
-      "versionCode": 4,
-      "versionName": "0.2.2",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.2/longxiaoxiao-v0.2.2.apk",
-      "sha256": "0f6c9c9cd57401336a622bbf69836d99eeb6774b2ccac6c2a1af152b683437c7",
+      "versionCode": 5,
+      "versionName": "0.2.3",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.3/longxiaoxiao-v0.2.3.apk",
+      "sha256": "5b95a8e8c3fae2d392b1669dadfc468380422a393e30dc15f3de9680533db7dc",
       "size": 28411291,
       "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
-      "notes": "讲解排版一步一行：题目/思路/每步/结论/答案分段空行，字号15行距1.5助手气泡加宽；Office步骤编号逐行、常见坑逐条；功能不变（离线检索/PaddleOCR/模型导入/LoRA预检），推理训练引擎下一版",
-      "sig": "n+bhY5wS+y3fO2qz/Or0y7lDWjKQH4Y8MNJQ3/edcCfIWxM8+fHs/IMhvNhbwmNp7XrC94z2KWZrQWvEZkmCDA=="
+      "notes": "教学全过程一步一行：思路/每步/结论分段，步内子句逐行、等式链逐行展开中间过程不跳步，只拆已有讲解不编造；字号15行距1.5；Office步骤编号逐行。功能不变，推理训练引擎下一版",
+      "sig": "cPY9Ce/v/gT/M7LiuKc1rfEb0HfMrncKK+9vfr8fPVn9yYJVOfdRyO4/PXn6TBeicFfyucZkQkaARIpKdxYoAQ=="
     }
   ]
 }
