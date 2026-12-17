@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 49,
+  "catalogVersion": 50,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 57,
-      "versionName": "0.10.12",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.12/xiaobai-toolbox-v0.10.12.apk",
-      "sha256": "0d014b257d48a25372cfbc0405af1a29f90d11c871af078f2561e79b7967f831",
-      "size": 140404,
+      "versionCode": 58,
+      "versionName": "0.10.13",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.13/xiaobai-toolbox-v0.10.13.apk",
+      "sha256": "8fd92fb5124b190923f4fdd0fb9d4a29cd23d2d8634f0a7f0fd5812fa0ca016e",
+      "size": 140557,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "二级菜单按钮/开关对比度改清（boss真机截图）：深色按钮底改钢蓝+浅描边、主按钮更亮钢蓝、复制诊断描边按钮，开关开/关轨道与滑块四色分开不再同色隐形，滑杆轨道同步；浅色白底钢蓝描边。一级按钮同步。功能不变，三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
-      "sig": "OQf4rlJSZHBNy9xI3RZ3/CmcueBvtRn5O10nSalm/LH3/4aDWPegIGXkQ+73e3btU5H44H5h44bRq5h3t27bBQ=="
+      "notes": "关闭/启用合并按钮轮廓加强（boss真机截图）：3dp亮描边+更亮底、启用为主按钮、关闭为描边按钮，清原版backgroundTint防压暗，延迟重染兜底；弹窗统一风格：圆角28卡片底+钢蓝按钮字，深浅两套，不再灰方框青绿字。功能不变，三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
+      "sig": "JGQa9WnYnhDkua8Vx2QUCs+e0OASXpWnFRGJRVkpeA7kLCce42e9CkVW8sYzA5n2v/l+pSi+HWpUMlkClJcZDg=="
     },
     {
       "packageName": "com.xiaobai.store",
