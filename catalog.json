@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 57,
+  "catalogVersion": 58,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 65,
-      "versionName": "0.10.20",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.20/xiaobai-toolbox-v0.10.20.apk",
-      "sha256": "cea558277c1a7941c242a8dc7c4dda3756bb050df0371fe86b640c0737d10f61",
-      "size": 156941,
+      "versionCode": 66,
+      "versionName": "0.10.21",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.21/xiaobai-toolbox-v0.10.21.apk",
+      "sha256": "d630384988280930601e4dcfafa2928a8f553ac1b9ba657c69863da748bb6213",
+      "size": 161037,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修状态栏三处：通知图标alpha双藏不再压住时间；岛识别排除状态栏容器，三合一真正内移到iPhone时间边距50dp；挪位直达+滞回不再两边抖动；时间光学上移修偏下。覆盖装后点三点重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。总开关关恢复全部图标与原位。",
-      "sig": "u/4cDzhLIgrVucPLi8jZ7FnOk0d5SR6gsH90bbHHyf9e3hr5+iJuMVC6hGkvMczJ7R0T91ybrvZxxMyue3FBBQ=="
+      "notes": "状态栏调整重写：BFS遍历先状态栏、按视图缘算iPhone时间边距50dp内移、只藏已知图标类、时钟透明度还原不碰字体颜色。覆盖装后点三点重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。总开关关恢复全部图标与原位。",
+      "sig": "YsSRIM3FozTARjdS9g2BjOsRsIRE2caxl7gupCbNfwXAGzMOoDJZMLJpqy70OcDFYLUtu0FcLu2mZw9J7+mUAA=="
     },
     {
       "packageName": "com.xiaobai.store",
