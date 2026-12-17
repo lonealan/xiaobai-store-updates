@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 36,
+  "catalogVersion": 37,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -40,14 +40,14 @@
     {
       "packageName": "com.xiaobai.localai",
       "name": "龙小筱",
-      "versionCode": 5,
-      "versionName": "0.2.3",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.3/longxiaoxiao-v0.2.3.apk",
-      "sha256": "5b95a8e8c3fae2d392b1669dadfc468380422a393e30dc15f3de9680533db7dc",
-      "size": 28411291,
+      "versionCode": 6,
+      "versionName": "0.2.4",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.4/longxiaoxiao-v0.2.4.apk",
+      "sha256": "35a19acaaca6ffe92c35141dba248dccabdeaae1ed7a387c9099f450ec4f5fd1",
+      "size": 28423579,
       "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
-      "notes": "教学全过程一步一行：思路/每步/结论分段，步内子句逐行、等式链逐行展开中间过程不跳步，只拆已有讲解不编造；字号15行距1.5；Office步骤编号逐行。功能不变，推理训练引擎下一版",
-      "sig": "cPY9Ce/v/gT/M7LiuKc1rfEb0HfMrncKK+9vfr8fPVn9yYJVOfdRyO4/PXn6TBeicFfyucZkQkaARIpKdxYoAQ=="
+      "notes": "讲解补全试点：初中一元二次方程100道天翼重写，系数来历/代入/展开/化简/移项变号一步一行不跳步，复审过；其余题库与功能不变，推理训练引擎下一版",
+      "sig": "8cEc+WFf7dFlJVj8UHn16V9//dALEHQPUKiW0Gjy9rQG4G2bHeJ7J1iZdg1ZJYmiwtN6TFUX7xo+2CvnyxcdAA=="
     }
   ]
 }
