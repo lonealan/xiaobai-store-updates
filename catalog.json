@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 41,
+  "catalogVersion": 42,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -17,13 +17,13 @@
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
       "versionCode": 47,
-      "versionName": "0.10.1",
+      "versionName": "0.10.2",
       "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.2/xiaobai-toolbox-v0.10.2.apk",
       "sha256": "344223f17759aa684f0d59019ef10e32d24e150b3199b1143c7c38d315daf14c",
       "size": 62498,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
       "notes": "三合一没生效日志修复：6个电池容器抢单一combined改每容器独立，防SystemUI把WiFi/移动重置可见，延迟重assert。覆盖装后重启手机，详细设置启用合并显示。",
-      "sig": "1Iu14tBlM6jjTrDKLg9XGDS6j9MJbJH43sjZeIko+DWuMqVTCPWSdqN+90fwluYyKifx8sv9hXzkQ+mR8WPrBw=="
+      "sig": "rLOqEFPylsWWsJBed6oT0hez/d3OFJEL22cD3UCGjf0/lMoLJdXxF28Kwwp86w3yfJFuxQzcxhCUW4nFI+3mBw=="
     },
     {
       "packageName": "com.xiaobai.store",
