@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 54,
+  "catalogVersion": 55,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 62,
-      "versionName": "0.10.17",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.17/xiaobai-toolbox-v0.10.17.apk",
-      "sha256": "13b5db11138c02d05de9c4e2ff3a83b8d24a50122bedba6f94deac9d1d470597",
-      "size": 152845,
+      "versionCode": 63,
+      "versionName": "0.10.18",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.18/xiaobai-toolbox-v0.10.18.apk",
+      "sha256": "6c66db291a933bc680fa328de60b92ec3486221452bcbdbc53e4579787970afc",
+      "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "删二级菜单整个作用域区域（重启/复制诊断/恢复/版本整段去掉）；所有菜单界面（一级主页+二级详细设置）右上角加三点按钮，照 Mibox 弹窗样式、调色与工具箱统一，点开两项：重启作用域（系统界面，不重启手机）、关于作者。覆盖装后灵动岛仍需重启手机一次，三合一改完点三点重启作用域即可。",
-      "sig": "QRTRrxQacsBi56mwYFCTYOm1djC68A9EnLYmK/hNR4p82l5lL3XKFWqy3Aap7bRf7hBmhLZOVbA2ErcPSR9mBQ=="
+      "notes": "状态栏时间上下居中到灵动岛黑圈中心（字形中心对齐+光学下移）；加 iPhone 式旁移：岛变长时时间向左、电量向右自动让开防遮挡，岛变短/消失恢复原位。覆盖装后点三点重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。",
+      "sig": "reYHAxRGg16Gmk6MChvPkEckniF7ILvd5zXmK/Rrw+jx184MIwn7/1ue0SXMJ1wTOwOn0KCUHuSfxaLs8NVLCw=="
     },
     {
       "packageName": "com.xiaobai.store",
