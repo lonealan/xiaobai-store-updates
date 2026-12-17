@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 42,
+  "catalogVersion": 43,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 47,
-      "versionName": "0.10.2",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.2/xiaobai-toolbox-v0.10.2.apk",
-      "sha256": "344223f17759aa684f0d59019ef10e32d24e150b3199b1143c7c38d315daf14c",
-      "size": 62498,
+      "versionCode": 48,
+      "versionName": "0.10.3",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.3/xiaobai-toolbox-v0.10.3.apk",
+      "sha256": "2c821364ee4b43c3e844b95c42d13c20753eab15367fd7156d0b8c88d4b94942",
+      "size": 66594,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "三合一没生效日志修复：6个电池容器抢单一combined改每容器独立，防SystemUI把WiFi/移动重置可见，延迟重assert。覆盖装后重启手机，详细设置启用合并显示。",
-      "sig": "rLOqEFPylsWWsJBed6oT0hez/d3OFJEL22cD3UCGjf0/lMoLJdXxF28Kwwp86w3yfJFuxQzcxhCUW4nFI+3mBw=="
+      "notes": "三合一整模块重写（原版逻辑）：电池View本体原地绘制组合图标，ModernStatusBarView隐藏WiFi/移动，shade不误伤。覆盖装后点主界面「重启作用域」生效，不用重启手机；灵动岛仍需重启手机一次。",
+      "sig": "KMT4q9sssWhs7cjz4P7iyAdUtrTHxab9Hs/TLONlg5+emESQRqI2HnTnvx3Xj0Y6ZlqJKT/70X/u4mZ6l30eDA=="
     },
     {
       "packageName": "com.xiaobai.store",
