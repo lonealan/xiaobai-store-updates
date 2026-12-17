@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 43,
+  "catalogVersion": 44,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 48,
-      "versionName": "0.10.3",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.3/xiaobai-toolbox-v0.10.3.apk",
-      "sha256": "2c821364ee4b43c3e844b95c42d13c20753eab15367fd7156d0b8c88d4b94942",
+      "versionCode": 49,
+      "versionName": "0.10.4",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.4/xiaobai-toolbox-v0.10.4.apk",
+      "sha256": "fc0f12d81ca6ed52197086f5ca3d9a5727d223f011012d88d50ab8a90e5b4ae3",
       "size": 66594,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "三合一整模块重写（原版逻辑）：电池View本体原地绘制组合图标，ModernStatusBarView隐藏WiFi/移动，shade不误伤。覆盖装后点主界面「重启作用域」生效，不用重启手机；灵动岛仍需重启手机一次。",
-      "sig": "KMT4q9sssWhs7cjz4P7iyAdUtrTHxab9Hs/TLONlg5+emESQRqI2HnTnvx3Xj0Y6ZlqJKT/70X/u4mZ6l30eDA=="
+      "notes": "三合一绘制面修复：主状态栏在Shade窗口内不再误杀，锁屏/AOD大meter与控制中心不画。覆盖装后点主界面「重启作用域」生效，不用重启手机；灵动岛仍需重启手机一次。",
+      "sig": "eHlxJSYJO8A+Q/41CvRFHR3XpUXcf95AETmErC7P5jiHzcJQWNnidXNdkSM139clyun7hZxvDTaHzfXliuT4AQ=="
     },
     {
       "packageName": "com.xiaobai.store",
