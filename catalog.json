@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 50,
+  "catalogVersion": 51,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 58,
-      "versionName": "0.10.13",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.13/xiaobai-toolbox-v0.10.13.apk",
-      "sha256": "8fd92fb5124b190923f4fdd0fb9d4a29cd23d2d8634f0a7f0fd5812fa0ca016e",
-      "size": 140557,
+      "versionCode": 59,
+      "versionName": "0.10.14",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.14/xiaobai-toolbox-v0.10.14.apk",
+      "sha256": "fa6419b5270fbdd6aff553bb8341703a44729c34c29b6fe5d0dde02fef87545c",
+      "size": 144653,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "关闭/启用合并按钮轮廓加强（boss真机截图）：3dp亮描边+更亮底、启用为主按钮、关闭为描边按钮，清原版backgroundTint防压暗，延迟重染兜底；弹窗统一风格：圆角28卡片底+钢蓝按钮字，深浅两套，不再灰方框青绿字。功能不变，三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
-      "sig": "JGQa9WnYnhDkua8Vx2QUCs+e0OASXpWnFRGJRVkpeA7kLCce42e9CkVW8sYzA5n2v/l+pSi+HWpUMlkClJcZDg=="
+      "notes": "两按钮加间距（重启作用域/复制诊断间隔12dp，关闭/启用按钮组间隔10dp）；二级布局按预览图收紧：整树统一字号层级（正文14/按钮15/卡标题17，原版大字号是脱节主因）、卡片圆角24/内边距20/间距16、描边2dp不粗、去按钮阴影；更换启动图标：深蓝灰底+灵动岛白胶囊+三合一电量弧/Wi-Fi/信号点。功能不变，三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
+      "sig": "a4wLfEDVFiEg++7/xAOS+pr35DGqYF21CXr9L7ts+WhNJo/c7WLrfBhU0k7TuJ0NLVNtVpxPc/p95NRehIqZDg=="
     },
     {
       "packageName": "com.xiaobai.store",
