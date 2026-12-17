@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 32,
+  "catalogVersion": 33,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -40,14 +40,14 @@
     {
       "packageName": "com.xiaobai.localai",
       "name": "龙小筱",
-      "versionCode": 2,
-      "versionName": "0.2.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.0/longxiaoxiao-v0.2.0.apk",
-      "sha256": "a28953d83ad22a3a4f718939a1285458480aef2e0fce6f8d01f49dc65b56d5e4",
-      "size": 28407195,
+      "versionCode": 3,
+      "versionName": "0.2.1",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.1/longxiaoxiao-v0.2.1.apk",
+      "sha256": "18055b26edf876a9046fced2cb6d8f1d13ae1c302e549bac83da944ae5cc5d67",
+      "size": 28411291,
       "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
-      "notes": "首版：数学10128+奥数2552/Office556/图片182离线检索，PaddleOCR PP-OCRv4本机识别，Qwen3-4B与视觉Qwen2.5-VL-3B模型导入，LoRA降强度预检+数据配置导出；推理/训练引擎下一版",
-      "sig": "Z+MrljiPc5psLmtw9adYYmaccHZihW7LGgY76TBDNLQkjV8idmXyjyN4YyCEAdPRBbAkSfj7Nwuopn4YjBecAA=="
+      "notes": "UI按Muse重做：顶部居中头像+名字、聊天泡泡、功能chips、底部胶囊输入框（+藏OCR/导入/LoRA）、底部图标栏，深浅跟随系统；功能同v0.2.0（离线检索/PaddleOCR/模型导入/LoRA预检），推理训练引擎下一版",
+      "sig": "z5++b1k9KJbKNaY4PeAs4/bLkVIqpF3DCxt+SkAy31hV6HuB/jUEHSCgVMwf+Fz0V47o0/6JcVeNi8lPJ32XBA=="
     }
   ]
 }
