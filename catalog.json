@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 53,
+  "catalogVersion": 54,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 61,
-      "versionName": "0.10.16",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.16/xiaobai-toolbox-v0.10.16.apk",
-      "sha256": "49e3ccc06594f597247ae492e31f81527df1b7df48c6dcc5f871ee5fded6f2bd",
-      "size": 148749,
+      "versionCode": 62,
+      "versionName": "0.10.17",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.17/xiaobai-toolbox-v0.10.17.apk",
+      "sha256": "13b5db11138c02d05de9c4e2ff3a83b8d24a50122bedba6f94deac9d1d470597",
+      "size": 152845,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "总开关：灵动岛+三合一一个开关一起开/关、一次接入双作用域，不单独接入。修模块未连接（连接改进程级持有，退出重进不再误报未连接）；修 LSPosed 点工具箱直达三合一（入口回主页，详细设置仍在二级）。覆盖装后灵动岛仍需重启手机一次，三合一重启作用域即可。",
-      "sig": "troG6126/BTY4ElPy5Yzjzwh5O1rUxbX2Yc0flvGb2/9AgjSM21SkwCWIRFq3n2QKWO6pwhXTdsxRVJdbo2mBA=="
+      "notes": "删二级菜单整个作用域区域（重启/复制诊断/恢复/版本整段去掉）；所有菜单界面（一级主页+二级详细设置）右上角加三点按钮，照 Mibox 弹窗样式、调色与工具箱统一，点开两项：重启作用域（系统界面，不重启手机）、关于作者。覆盖装后灵动岛仍需重启手机一次，三合一改完点三点重启作用域即可。",
+      "sig": "QRTRrxQacsBi56mwYFCTYOm1djC68A9EnLYmK/hNR4p82l5lL3XKFWqy3Aap7bRf7hBmhLZOVbA2ErcPSR9mBQ=="
     },
     {
       "packageName": "com.xiaobai.store",
