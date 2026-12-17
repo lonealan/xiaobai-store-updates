@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 44,
+  "catalogVersion": 45,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 49,
-      "versionName": "0.10.4",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.4/xiaobai-toolbox-v0.10.4.apk",
-      "sha256": "fc0f12d81ca6ed52197086f5ca3d9a5727d223f011012d88d50ab8a90e5b4ae3",
-      "size": 66594,
+      "versionCode": 54,
+      "versionName": "0.10.9",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.9/xiaobai-toolbox-v0.10.9.apk",
+      "sha256": "ccaa17d00014c647da08cd994537e69be63b27fbdd166d651636b98e32d964f8",
+      "size": 136308,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "三合一绘制面修复：主状态栏在Shade窗口内不再误杀，锁屏/AOD大meter与控制中心不画。覆盖装后点主界面「重启作用域」生效，不用重启手机；灵动岛仍需重启手机一次。",
-      "sig": "eHlxJSYJO8A+Q/41CvRFHR3XpUXcf95AETmErC7P5jiHzcJQWNnidXNdkSM139clyun7hZxvDTaHzfXliuT4AQ=="
+      "notes": "Gemini新UI v2配色（学快捷小工具）：淡紫灰底/石板蓝灰卡/浅蓝状态胶囊，主UI简洁两卡，详细设置二级菜单（原版页，无隐藏桌面图标、重启作用域在二级）。三合一原代码合并；覆盖装后三合一重启作用域生效，灵动岛仍需重启手机一次。",
+      "sig": "wtRulYy2Mi8Fa8+77+3p38ljbCPiYwFtryq8/gfcIBo5fFvvoYeCTMUMSJT1vR7/0PD9a+fwLFCauhyRfTsnBA=="
     },
     {
       "packageName": "com.xiaobai.store",
