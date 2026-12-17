@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 34,
+  "catalogVersion": 35,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -40,14 +40,14 @@
     {
       "packageName": "com.xiaobai.localai",
       "name": "龙小筱",
-      "versionCode": 3,
-      "versionName": "0.2.1",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.1/longxiaoxiao-v0.2.1.apk",
-      "sha256": "18055b26edf876a9046fced2cb6d8f1d13ae1c302e549bac83da944ae5cc5d67",
+      "versionCode": 4,
+      "versionName": "0.2.2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.2/longxiaoxiao-v0.2.2.apk",
+      "sha256": "0f6c9c9cd57401336a622bbf69836d99eeb6774b2ccac6c2a1af152b683437c7",
       "size": 28411291,
       "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
-      "notes": "UI按Muse重做：顶部居中头像+名字、聊天泡泡、功能chips、底部胶囊输入框（+藏OCR/导入/LoRA）、底部图标栏，深浅跟随系统；功能同v0.2.0（离线检索/PaddleOCR/模型导入/LoRA预检），推理训练引擎下一版",
-      "sig": "z5++b1k9KJbKNaY4PeAs4/bLkVIqpF3DCxt+SkAy31hV6HuB/jUEHSCgVMwf+Fz0V47o0/6JcVeNi8lPJ32XBA=="
+      "notes": "讲解排版一步一行：题目/思路/每步/结论/答案分段空行，字号15行距1.5助手气泡加宽；Office步骤编号逐行、常见坑逐条；功能不变（离线检索/PaddleOCR/模型导入/LoRA预检），推理训练引擎下一版",
+      "sig": "n+bhY5wS+y3fO2qz/Or0y7lDWjKQH4Y8MNJQ3/edcCfIWxM8+fHs/IMhvNhbwmNp7XrC94z2KWZrQWvEZkmCDA=="
     }
   ]
 }
