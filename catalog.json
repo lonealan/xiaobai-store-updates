@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 58,
+  "catalogVersion": 59,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 66,
-      "versionName": "0.10.21",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.21/xiaobai-toolbox-v0.10.21.apk",
-      "sha256": "d630384988280930601e4dcfafa2928a8f553ac1b9ba657c69863da748bb6213",
-      "size": 161037,
+      "versionCode": 67,
+      "versionName": "0.10.22",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.22/xiaobai-toolbox-v0.10.22.apk",
+      "sha256": "cb58053470792d68fb0bea9bec6fc3ca11c187a4069301cd1a7d11d268eb9202",
+      "size": 152845,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "状态栏调整重写：BFS遍历先状态栏、按视图缘算iPhone时间边距50dp内移、只藏已知图标类、时钟透明度还原不碰字体颜色。覆盖装后点三点重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。总开关关恢复全部图标与原位。",
-      "sig": "YsSRIM3FozTARjdS9g2BjOsRsIRE2caxl7gupCbNfwXAGzMOoDJZMLJpqy70OcDFYLUtu0FcLu2mZw9J7+mUAA=="
+      "notes": "回滚 v0.10.17 最后正常版：删除 v0.10.18-21 状态栏居中/旁移/藏图标/内移代码，状态栏恢复原样。覆盖装后三合一重启作用域（系统界面）生效，灵动岛注入部分覆盖装仍需重启手机一次。",
+      "sig": "lcsGVT1qmfHlrTEmVc2e21GV644p1v2GMBE8N8T89B0vPaBBQNAao8Ho5h2o5Nl8FhCksaoINaEAo87NpL0gCA=="
     },
     {
       "packageName": "com.xiaobai.store",
