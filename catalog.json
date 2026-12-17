@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 47,
+  "catalogVersion": 48,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 56,
-      "versionName": "0.10.11",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.11/xiaobai-toolbox-v0.10.11.apk",
-      "sha256": "9cce7d99a198b2ffb09015917154c17a40f51859d04ad4890cd51fb8b367e422",
+      "versionCode": 57,
+      "versionName": "0.10.12",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.12/xiaobai-toolbox-v0.10.12.apk",
+      "sha256": "0d014b257d48a25372cfbc0405af1a29f90d11c871af078f2561e79b7967f831",
       "size": 140404,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "二级菜单UI设计与一级统一（boss批准卡片预览）：外观预览/模拟调节/模拟状态双列开关/状态栏设置/显示位置/作用域六张卡，同底色石板卡圆角间距，重启作用域钢蓝主按钮在二级，无隐藏桌面图标。功能仍原版详细设置全部控件；三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
-      "sig": "RMixg1bU+sQLvDILMYrmu/wljVEND4OixK/aOOJeMRNE7jc2JFBVtcY8vTLNuds85X6BhM0SRNFXAYGghS3qAA=="
+      "notes": "二级菜单按钮/开关对比度改清（boss真机截图）：深色按钮底改钢蓝+浅描边、主按钮更亮钢蓝、复制诊断描边按钮，开关开/关轨道与滑块四色分开不再同色隐形，滑杆轨道同步；浅色白底钢蓝描边。一级按钮同步。功能不变，三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
+      "sig": "OQf4rlJSZHBNy9xI3RZ3/CmcueBvtRn5O10nSalm/LH3/4aDWPegIGXkQ+73e3btU5H44H5h44bRq5h3t27bBQ=="
     },
     {
       "packageName": "com.xiaobai.store",
