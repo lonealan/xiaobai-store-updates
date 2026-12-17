@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 55,
+  "catalogVersion": 56,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 63,
-      "versionName": "0.10.18",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.18/xiaobai-toolbox-v0.10.18.apk",
-      "sha256": "6c66db291a933bc680fa328de60b92ec3486221452bcbdbc53e4579787970afc",
+      "versionCode": 64,
+      "versionName": "0.10.19",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.19/xiaobai-toolbox-v0.10.19.apk",
+      "sha256": "0a360b0ea58992ee0f41cdf7cc386468d8b9a7a82a642cabfcb9dbb3ba8ac6bb",
       "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "状态栏时间上下居中到灵动岛黑圈中心（字形中心对齐+光学下移）；加 iPhone 式旁移：岛变长时时间向左、电量向右自动让开防遮挡，岛变短/消失恢复原位。覆盖装后点三点重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。",
-      "sig": "reYHAxRGg16Gmk6MChvPkEckniF7ILvd5zXmK/Rrw+jx184MIwn7/1ue0SXMJ1wTOwOn0KCUHuSfxaLs8NVLCw=="
+      "notes": "状态栏只保留时间+电量三合一，其他图标隐藏；时间和三合一往中间移，边距按 iPhone 时间边距 50dp（时间左缘/电量右缘同边距，只内移）；岛变长旁移补强不靠类名的几何识别，变短回内移位。覆盖装后点三点重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。总开关关恢复全部图标与原位。",
+      "sig": "fHuilrGop2GlIzvdw10Zsr9rr15HIw93ewLGTiXBPMNlQadhogUH4Lm1jfLSYccmTppvqhuIHMR9fvjX84+JAA=="
     },
     {
       "packageName": "com.xiaobai.store",
