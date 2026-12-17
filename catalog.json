@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 31,
+  "catalogVersion": 32,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白灵动岛",
-      "versionCode": 43,
-      "versionName": "0.9.3",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.3/xiaobai-island-v0.9.3.apk",
-      "sha256": "69a9dfd8bc796cabde611d2f0a2728ac6c1e4d6842bc32df658e83968b4caa92",
+      "versionCode": 44,
+      "versionName": "0.9.4",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/island-v0.9.4/xiaobai-island-v0.9.4.apk",
+      "sha256": "51a20cec44e4533b13f391a5fa6661511fb992271724482949ffe94dd0feb78e",
       "size": 42018,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "回滚v0.2.2真机已验路线：system_server通知入队前注入miui.focus.param调用小米原生超级岛，删SystemUI注入；Muse真消息放行、处理中常驻不上岛；覆盖安装后必须重启手机一次生效，作用域勾系统框架",
-      "sig": "rBS6TZpQhn1UyCVns2tFR7OjGMaDhcTUOp9/oJGEEuCI637mRwGy6a9JyUb/oKqRow1ueqE7wg9IAUqWIW90Bw=="
+      "notes": "已读卡岛修复：原生岛通知（如抖音商城）改写timeout=1分钟封顶/reopen=close防复活/更新不重展开，普通通知点按即清；通话/媒体/进度长驻岛豁免。覆盖安装后必须重启手机一次生效，作用域勾系统框架",
+      "sig": "tx/W60qDPMYA0Ri1Enkz90joEv4Yey5VUB3ew93dzYBvGzfwGdY/RF15B8yVQ99UhXA38o7/8xlZVmdY+chSCg=="
     },
     {
       "packageName": "com.xiaobai.store",
