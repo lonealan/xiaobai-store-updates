@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 37,
+  "catalogVersion": 38,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 101,
-      "versionName": "3.0.12",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.12/xiaobai-jiasu-v3.0.12.apk",
-      "sha256": "a0cee3291be0eed17879dc2fdfc1c3d264992930d0208fd83812fae07eb97684",
-      "size": 43358677,
+      "versionCode": 102,
+      "versionName": "3.0.13",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.13/xiaobai-jiasu-v3.0.13.apk",
+      "sha256": "302e8f96a4601f4fc1d6498cf4a42dff6bedf188304313ba3c638902ae5ad7ad",
+      "size": 43191494,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "删除应用更新入口（更新统一走小白商店），浅色模式开关对比度提升",
-      "sig": "m8VQpxWix/LaY9IsnsY7jpq5FvrQK7X5YQAzuTHfJfBMZN89EPAvLLbvFROpNQX7fglGNEzlyZ92oSKJiujUAQ=="
+      "notes": "修Gemini全盘自检属实问题：临时端口11088预检/带宽探测共用锁防误判、故障转移会话身份校验防旧任务误清、热点对账防抖、守护重启延时投递不挡停机、弹窗销毁守卫防闪退、Keystore失败冷却重试、飞行日志有界队列",
+      "sig": "J//5KpsTdrxLMLkM7Teu0blPo2R9H96n/mizAAsCJyPB9J4CQvbgfScbGl/4zJE3yhJaBsqvb0YmTS0visxyAw=="
     },
     {
       "packageName": "com.xiaobai.island",
