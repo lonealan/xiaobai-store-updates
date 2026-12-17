@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 30,
+  "catalogVersion": 31,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -36,6 +36,18 @@
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
       "notes": "拉取更新提速：双源竞速首达加宽限、本地清单缓存先显、超时收紧",
       "sig": "UbtWAq0nmuC/hyvfhBfP0glqGGuyni2L9uuiC4a1X8VsZO2cqZf3A7/7ueZcSw7/S7vy81vFQkj4nSKPAGhXAw=="
+    },
+    {
+      "packageName": "com.xiaobai.localai",
+      "name": "龙小筱",
+      "versionCode": 2,
+      "versionName": "0.2.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.0/longxiaoxiao-v0.2.0.apk",
+      "sha256": "a28953d83ad22a3a4f718939a1285458480aef2e0fce6f8d01f49dc65b56d5e4",
+      "size": 28407195,
+      "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
+      "notes": "首版：数学10128+奥数2552/Office556/图片182离线检索，PaddleOCR PP-OCRv4本机识别，Qwen3-4B与视觉Qwen2.5-VL-3B模型导入，LoRA降强度预检+数据配置导出；推理/训练引擎下一版",
+      "sig": "Z+MrljiPc5psLmtw9adYYmaccHZihW7LGgY76TBDNLQkjV8idmXyjyN4YyCEAdPRBbAkSfj7Nwuopn4YjBecAA=="
     }
   ]
 }
