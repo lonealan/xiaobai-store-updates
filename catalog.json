@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 45,
+  "catalogVersion": 46,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 54,
-      "versionName": "0.10.9",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.9/xiaobai-toolbox-v0.10.9.apk",
-      "sha256": "ccaa17d00014c647da08cd994537e69be63b27fbdd166d651636b98e32d964f8",
+      "versionCode": 55,
+      "versionName": "0.10.10",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.10/xiaobai-toolbox-v0.10.10.apk",
+      "sha256": "07cfbacdc59070bf6ed156efea0418003f9c946a651a01330fa9b4bcfe8bac99",
       "size": 136308,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "Gemini新UI v2配色（学快捷小工具）：淡紫灰底/石板蓝灰卡/浅蓝状态胶囊，主UI简洁两卡，详细设置二级菜单（原版页，无隐藏桌面图标、重启作用域在二级）。三合一原代码合并；覆盖装后三合一重启作用域生效，灵动岛仍需重启手机一次。",
-      "sig": "wtRulYy2Mi8Fa8+77+3p38ljbCPiYwFtryq8/gfcIBo5fFvvoYeCTMUMSJT1vR7/0PD9a+fwLFCauhyRfTsnBA=="
+      "notes": "二级菜单风格配色按一级统一：淡紫灰/深蓝灰底、石板蓝灰按钮、浅蓝预览、钢蓝滑杆开关，深浅跟随系统，切换浅/深背景保留。功能仍原版详细设置；三合一重启作用域生效，灵动岛覆盖装后仍需重启手机一次。",
+      "sig": "rHTf629kmp7/rsfLOcX8UnuQ4L/rOKGisW6Zel+fMQgSVj+T/8ogDCz62Ea+rtNPV/pKiYn1vXRy6aZLWS4WDw=="
     },
     {
       "packageName": "com.xiaobai.store",
