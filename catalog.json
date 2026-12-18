@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 69,
+  "catalogVersion": 70,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 107,
-      "versionName": "3.0.18",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.18/xiaobai-jiasu-v3.0.18.apk",
-      "sha256": "1c346a9b9f55dc46d095aecf8d069f65686a838022a05324903a976ec9c401d1",
+      "versionCode": 108,
+      "versionName": "3.0.19",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.19/xiaobai-jiasu-v3.0.19.apk",
+      "sha256": "268c85b3f5b8016fbd523ef40e9f89f34a99169a4f0bddb6fde05a20eae619a7",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "功耗二期：亮屏后台统计轮询30→60秒、亮屏健康检查tick阶梯封顶60秒（后台唤醒减半）、核心日志降error减少格式化开销、统计/记录/对账线程降后台优先级。故障发现/立即检查/共享机场节拍不变。",
-      "sig": "KjMmPidBUjFob6S1raYnjnXiY+WgEp6xXIbD2EWVpnaQ2itgiil4fUuQSVrytJ7YHRWX6Lp9bVSrkupp7l7lAw=="
+      "notes": "功耗三期（对齐v2数据面）：Xray bufferSize由ARM64默认4KB升256KB减少小块写与上下文切换；分流domainStrategy改AsIs（v2默认）免每连接核心解析域名；hev日志降error。mux/嗅探/统计保留。",
+      "sig": "1EUBjBEptwOB4hGS9nyN3Ed8Dc6z61LeqYHyZs6Yfc29WDgibPHBdXN5d4w5KIynsPPB4dGHZlApPdFp754mDg=="
     },
     {
       "packageName": "com.xiaobai.island",
