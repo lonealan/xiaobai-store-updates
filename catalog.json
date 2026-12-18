@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 68,
+  "catalogVersion": 69,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 106,
-      "versionName": "3.0.17",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.17/xiaobai-jiasu-v3.0.17.apk",
-      "sha256": "12462c35521ead1733af5bdc890cb2d9e09dc31e78c6fafe25ea3344e2b09abd",
+      "versionCode": 107,
+      "versionName": "3.0.18",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.18/xiaobai-jiasu-v3.0.18.apk",
+      "sha256": "1c346a9b9f55dc46d095aecf8d069f65686a838022a05324903a976ec9c401d1",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "9400+/澎湃OS4专属优化+功耗：息屏健康时健康检查120→240秒阶梯（唤醒-87%）、息屏统计轮询60→120秒、后台线程降优先级少抢大核；前台144Hz高刷、退后台还原。亮屏/不健康检查节奏不变。",
-      "sig": "FW0XQ2G0bjWihTaMFASNTmBcPE7ob3K8f45+GJA0K3vNK3liBdOUEop6urij8kyvcK1/Mx3K5rHJfnCkaE4uDA=="
+      "notes": "功耗二期：亮屏后台统计轮询30→60秒、亮屏健康检查tick阶梯封顶60秒（后台唤醒减半）、核心日志降error减少格式化开销、统计/记录/对账线程降后台优先级。故障发现/立即检查/共享机场节拍不变。",
+      "sig": "KjMmPidBUjFob6S1raYnjnXiY+WgEp6xXIbD2EWVpnaQ2itgiil4fUuQSVrytJ7YHRWX6Lp9bVSrkupp7l7lAw=="
     },
     {
       "packageName": "com.xiaobai.island",
