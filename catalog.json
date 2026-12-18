@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 61,
+  "catalogVersion": 62,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 103,
-      "versionName": "3.0.14",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.14/xiaobai-jiasu-v3.0.14.apk",
-      "sha256": "afbc439a446c81da98633d3b48ad56bdad2dec3eb142ac9786aa9bacfee5a117",
+      "versionCode": 104,
+      "versionName": "3.0.15",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.15/xiaobai-jiasu-v3.0.15.apk",
+      "sha256": "e6e1e739f46147afcd99d1aa34682d9a513264f042af24d96234a0045518f127",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修节点整批超时选中无数据：伪装模式默认开（存量自动迁移）、双参数集自动兜底并记住可用集、连接前有界探测参数集；手动测速并发4/超时4秒/失败串行复核不再整批误杀。新增订阅流量/重置/到期显示（节点页订阅组头，刷新订阅后更新）",
-      "sig": "YGI8jKKa96Q3GCh2F6vRfbCKhRvbRknSyxyWk0MOgEje0ohTnZdR4jxelI7mOPgWrpYT5MSnU8+DaNhEztvCCg=="
+      "notes": "修更新订阅闪退与开关慢几倍：删除连接前参数集探测（开关速度回旧量级，可用集学习只走测速、订阅刷新继承已学可用集）；订阅流量解析/取头/渲染/更新入口全fail-open，更新订阅不再闪退",
+      "sig": "U0owj0SxfdWGwwMx8/a5xDs8gicTTUpoJUse5d5gCfFotwpQR/TKpV8V+S2pivvzv3apd40GPUnfReZSsAXjBw=="
     },
     {
       "packageName": "com.xiaobai.island",
