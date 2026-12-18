@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 59,
+  "catalogVersion": 60,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 67,
-      "versionName": "0.10.22",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.22/xiaobai-toolbox-v0.10.22.apk",
-      "sha256": "cb58053470792d68fb0bea9bec6fc3ca11c187a4069301cd1a7d11d268eb9202",
-      "size": 152845,
+      "versionCode": 68,
+      "versionName": "0.10.23",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.23/xiaobai-toolbox-v0.10.23.apk",
+      "sha256": "63431175467ffcb246d9e8f86c962ff29c39c37679a926c171f44ac114f73137",
+      "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "回滚 v0.10.17 最后正常版：删除 v0.10.18-21 状态栏居中/旁移/藏图标/内移代码，状态栏恢复原样。覆盖装后三合一重启作用域（系统界面）生效，灵动岛注入部分覆盖装仍需重启手机一次。",
-      "sig": "lcsGVT1qmfHlrTEmVc2e21GV644p1v2GMBE8N8T89B0vPaBBQNAao8Ho5h2o5Nl8FhCksaoINaEAo87NpL0gCA=="
+      "notes": "状态栏只保留时间+电量三合一+VPN图标，其余图标隐藏（通知图标/省略号/闹钟蓝牙等），不挪位不改色；总开关关恢复原生。覆盖装后重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。",
+      "sig": "S71FBGVB9KFrjK8YrcGW6UlAsyrub7Nba6fpqizLnj/tBMKiYFLYlqtsNLqYLp1GVwOA6X5YCKbZWzKyQPaDDw=="
     },
     {
       "packageName": "com.xiaobai.store",
