@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 60,
+  "catalogVersion": 61,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 102,
-      "versionName": "3.0.13",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.13/xiaobai-jiasu-v3.0.13.apk",
-      "sha256": "302e8f96a4601f4fc1d6498cf4a42dff6bedf188304313ba3c638902ae5ad7ad",
-      "size": 43191494,
+      "versionCode": 103,
+      "versionName": "3.0.14",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.14/xiaobai-jiasu-v3.0.14.apk",
+      "sha256": "afbc439a446c81da98633d3b48ad56bdad2dec3eb142ac9786aa9bacfee5a117",
+      "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修Gemini全盘自检属实问题：临时端口11088预检/带宽探测共用锁防误判、故障转移会话身份校验防旧任务误清、热点对账防抖、守护重启延时投递不挡停机、弹窗销毁守卫防闪退、Keystore失败冷却重试、飞行日志有界队列",
-      "sig": "J//5KpsTdrxLMLkM7Teu0blPo2R9H96n/mizAAsCJyPB9J4CQvbgfScbGl/4zJE3yhJaBsqvb0YmTS0visxyAw=="
+      "notes": "修节点整批超时选中无数据：伪装模式默认开（存量自动迁移）、双参数集自动兜底并记住可用集、连接前有界探测参数集；手动测速并发4/超时4秒/失败串行复核不再整批误杀。新增订阅流量/重置/到期显示（节点页订阅组头，刷新订阅后更新）",
+      "sig": "YGI8jKKa96Q3GCh2F6vRfbCKhRvbRknSyxyWk0MOgEje0ohTnZdR4jxelI7mOPgWrpYT5MSnU8+DaNhEztvCCg=="
     },
     {
       "packageName": "com.xiaobai.island",
