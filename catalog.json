@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 65,
+  "catalogVersion": 66,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 69,
-      "versionName": "0.10.24",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.24/xiaobai-toolbox-v0.10.24.apk",
-      "sha256": "a9c9e081c590e58502eced7e1b1f5c9f19d3fdf152ebe18e8c803678b192e42f",
+      "versionCode": 70,
+      "versionName": "0.10.25",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.25/xiaobai-toolbox-v0.10.25.apk",
+      "sha256": "0f8ba89d159c77b4220f6c132ec76af25c6bb9fc088ec1b0cc71c847c381be5b",
       "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "通知岛收窄：先小胶囊紧凑显示（图标+短标题，像音乐岛），不先展开大岛占宽，点按展开看全文；岛上最多3条同时显示（中间胶囊+左右小圆），第4条只留通知栏。覆盖装后灵动岛注入需重启手机一次生效。",
-      "sig": "j8UO2nHK4jquF9JAmkWnnEnrsn9zVXEq92gwkQP2iIy6uZ+H44f/DjBDdnA58RIkfqMDPidlgL/+N6IAaRJnCg=="
+      "notes": "澎湃OS4专属：系统小版本升级（OS4.x）模块不再静默失效；通知判定反射缓存降system_server开销。覆盖装后灵动岛注入需重启手机一次生效。",
+      "sig": "ruhVcJPluzYwsGXGYDX4fvEPSfhhfEoiZIklTLNKG0Hm5AoT3fKPHZgiUkxK2B1qf4aY1ItC4uB1HUVI8gfuDg=="
     },
     {
       "packageName": "com.xiaobai.store",
