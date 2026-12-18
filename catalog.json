@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 63,
+  "catalogVersion": 64,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 68,
-      "versionName": "0.10.23",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.23/xiaobai-toolbox-v0.10.23.apk",
-      "sha256": "63431175467ffcb246d9e8f86c962ff29c39c37679a926c171f44ac114f73137",
+      "versionCode": 69,
+      "versionName": "0.10.24",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.24/xiaobai-toolbox-v0.10.24.apk",
+      "sha256": "a9c9e081c590e58502eced7e1b1f5c9f19d3fdf152ebe18e8c803678b192e42f",
       "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "状态栏只保留时间+电量三合一+VPN图标，其余图标隐藏（通知图标/省略号/闹钟蓝牙等），不挪位不改色；总开关关恢复原生。覆盖装后重启作用域（系统界面）生效，不用重启手机；灵动岛注入部分覆盖装仍需重启手机一次。",
-      "sig": "S71FBGVB9KFrjK8YrcGW6UlAsyrub7Nba6fpqizLnj/tBMKiYFLYlqtsNLqYLp1GVwOA6X5YCKbZWzKyQPaDDw=="
+      "notes": "通知岛收窄：先小胶囊紧凑显示（图标+短标题，像音乐岛），不先展开大岛占宽，点按展开看全文；岛上最多3条同时显示（中间胶囊+左右小圆），第4条只留通知栏。覆盖装后灵动岛注入需重启手机一次生效。",
+      "sig": "j8UO2nHK4jquF9JAmkWnnEnrsn9zVXEq92gwkQP2iIy6uZ+H44f/DjBDdnA58RIkfqMDPidlgL/+N6IAaRJnCg=="
     },
     {
       "packageName": "com.xiaobai.store",
