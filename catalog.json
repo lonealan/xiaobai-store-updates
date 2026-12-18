@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 66,
+  "catalogVersion": 67,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 6,
-      "versionName": "0.3.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.3.0/xiaobai-store-v0.3.0.apk",
-      "sha256": "501beace486fcebba430dfbdaf266a1ad4f6db16e0e49c944dd337f3304f75b6",
+      "versionCode": 7,
+      "versionName": "0.3.1",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.3.1/xiaobai-store-v0.3.1.apk",
+      "sha256": "8315d80e555979ec50151710aa22e56a07b18168225d87386524b16c426e8b5a",
       "size": 41723,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "新UI落地（boss批准预览）：与小白工具箱同源实色配色、不加液态玻璃；安装照小米应用商店，下载进度就在按钮胶囊里填充+百分比、不单独弹窗，点进度按钮取消；点卡片进二级应用简介页（简介/功能/更新内容），二级底部整宽按钮同步显示下载进度；按钮/胶囊/图标块对比度改清，深浅两套。",
-      "sig": "wYOiWg4KhohK+7mILVt6/J7/eImp65i4NFaNsA823fZRoB1WkIzTJZyhgSprlbEp32nPdNA18IA79f8nV9jVDg=="
+      "notes": "9400+/澎湃OS4专属：下载单遍校验（边下边算SHA256，不再下完重读）+256KB大缓冲，前台144Hz高刷退后台还原。",
+      "sig": "IkQerrqCyY/F9TstZM+qS0RWvjBUQGGvkxXxL2gjv+frM1vU+YxgnBXPme2rOFnfdrfUTQ0vMrcFTExt7dNxDg=="
     },
     {
       "packageName": "com.xiaobai.localai",
