@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 64,
+  "catalogVersion": 65,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 105,
-      "versionName": "3.0.16",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.16/xiaobai-jiasu-v3.0.16.apk",
-      "sha256": "f187602b1d244f112457b7864196b13ac25de5c1386dd4775cd83d6136161777",
+      "versionCode": 106,
+      "versionName": "3.0.17",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.17/xiaobai-jiasu-v3.0.17.apk",
+      "sha256": "12462c35521ead1733af5bdc890cb2d9e09dc31e78c6fafe25ea3344e2b09abd",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修节点整批Timeout与流量行看不清：测速配置补DNS段且DNS查询直连不经被测节点；伪装参数与原始全同时如实标原始参数；订阅流量/重置/到期改整行宽显示",
-      "sig": "ox+RjiyWxi3PBvoIErWQSYwNLvSpoUjE4RjKCHoXjszFbb58fQ+9vVyDiENiOCnQSYCCrHULCDER6vrxDcv4AA=="
+      "notes": "9400+/澎湃OS4专属优化+功耗：息屏健康时健康检查120→240秒阶梯（唤醒-87%）、息屏统计轮询60→120秒、后台线程降优先级少抢大核；前台144Hz高刷、退后台还原。亮屏/不健康检查节奏不变。",
+      "sig": "FW0XQ2G0bjWihTaMFASNTmBcPE7ob3K8f45+GJA0K3vNK3liBdOUEop6urij8kyvcK1/Mx3K5rHJfnCkaE4uDA=="
     },
     {
       "packageName": "com.xiaobai.island",
