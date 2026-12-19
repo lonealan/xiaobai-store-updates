@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 77,
+  "catalogVersion": 78,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 115,
-      "versionName": "3.0.26",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.26/xiaobai-jiasu-v3.0.26.apk",
-      "sha256": "2237b2ad3ff2a8d2811056323a59cb34517b5d3f374899994bed1efd52e4e164",
+      "versionCode": 116,
+      "versionName": "3.0.27",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.27/xiaobai-jiasu-v3.0.27.apk",
+      "sha256": "c88283e1c714c0adb0703d1bfcb398800a8d140d9bad34a92b1189d653d78951",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "日志存档导出新增保存到文件夹：点日志段可选分享或保存到文件夹（系统文件选择器选位置，默认文件名带完整日期时间）；取消/失败有提示。",
-      "sig": "/m/1xkYtWMlx2LhYnZ+6AJZZVNwi7oTznQMo7KdDB1LVki23bEgDqu0XXuJYUPMOCgGL6oAXPAFDdguZ26iMCQ=="
+      "notes": "重打包含全部改动：日志导出保存到文件夹；测速 DNS 改 UseIP 双栈（流量节点只有 IPv6 地址此前整批假 Timeout）；手动测速开伪装优先伪装集、失败备集原始，标签切伪装合并。",
+      "sig": "98Pl5aeunCw8icErAHtcKVWP3XTjSpeac9+xHuGuLY3Bk5O4Z6V5z62UuBt4WcBmwziH4jWDviM8kvQ+vZEDAQ=="
     },
     {
       "packageName": "com.xiaobai.island",
