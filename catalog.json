@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 78,
+  "catalogVersion": 79,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 116,
-      "versionName": "3.0.27",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.27/xiaobai-jiasu-v3.0.27.apk",
-      "sha256": "c88283e1c714c0adb0703d1bfcb398800a8d140d9bad34a92b1189d653d78951",
+      "versionCode": 117,
+      "versionName": "3.0.28",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.28/xiaobai-jiasu-v3.0.28.apk",
+      "sha256": "3ce63e36468ec9dd48ebbae9a80ec771248ab088c62f5a63b69e2ef8d48d771f",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "重打包含全部改动：日志导出保存到文件夹；测速 DNS 改 UseIP 双栈（流量节点只有 IPv6 地址此前整批假 Timeout）；手动测速开伪装优先伪装集、失败备集原始，标签切伪装合并。",
-      "sig": "98Pl5aeunCw8icErAHtcKVWP3XTjSpeac9+xHuGuLY3Bk5O4Z6V5z62UuBt4WcBmwziH4jWDviM8kvQ+vZEDAQ=="
+      "notes": "IPv6全支持：底层有全球IPv6才宣称隧道IPv6（ULA+2000::/3补集路由+IPv6 DNS），无v6降级纯IPv4不黑洞；节点域名解析改DoH优先（流量节点AAAA-only且系统/UDP解析返回空），测速/连接双栈。",
+      "sig": "0nxjau/9aH93IpB/o9sfyrjlc3LpBxEAetWnZlvpILcFmDVWZU69ycQxNhxqH2YYmceJ33vEWZ2ag5x4eBD0Aw=="
     },
     {
       "packageName": "com.xiaobai.island",
