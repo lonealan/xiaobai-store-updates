@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 80,
+  "catalogVersion": 81,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 118,
-      "versionName": "3.0.29",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.29/xiaobai-jiasu-v3.0.29.apk",
-      "sha256": "a2819c3e4cfa23947cd81052849a87caf0c0b18bf2d579ca338d50ad4e266d8e",
+      "versionCode": 119,
+      "versionName": "3.0.30",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.30/xiaobai-jiasu-v3.0.30.apk",
+      "sha256": "92ec6c05b02689ae6f7e10c78bb6c27bf1dceeb852009b76380a3f483b51814e",
       "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "节点域名App侧DoH竞速解析（阿里wireformat+腾讯/Cloudflare/Google JSON，缓存+stale）：流量AAAA-only节点测速/连接/预检/探针全路径以IP喂核心，日志标注解析来源/地址族；失败保留域名fail-open。",
-      "sig": "CEjLG7Wqx5TW4bnOa/hvppbrZGIa9Uc0dtkh4g6s/KNq6+ICuCksPzWgDV03BpWUZLwF6YB5VUPQCGJqErX1AQ=="
+      "notes": "以客户端为标杆对齐连接路径：保留节点域名、DoH全部地址写dns.hosts、proxy出站开happyEyeballs全地址竞速（v2rayNG默认同值），不再单选首个IPv6；探针试全部地址并记异常消息。",
+      "sig": "tD8VgWSGkHMhtG9tZnmS7AmPajD9haC2MrRH9nL33Nb6uHRKNAuwGx1NMoNhHrQlsVADoxYItCvIt/4yfmv/DQ=="
     },
     {
       "packageName": "com.xiaobai.island",
