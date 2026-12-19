@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 71,
+  "catalogVersion": 72,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 109,
-      "versionName": "3.0.20",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.20/xiaobai-jiasu-v3.0.20.apk",
-      "sha256": "4a937edc10fa7be478f0d63f1b31248ff4a70155cc5b1369952b885c85a1dcb0",
+      "versionCode": 110,
+      "versionName": "3.0.21",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.21/xiaobai-jiasu-v3.0.21.apk",
+      "sha256": "92cb75e66128873e559b2be7ac0814adf900d0eb5496380898cf8086131b0186",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "紧急修复规则更新后全节点超时：规则下载加类目完整性校验、替换前备份、核心启动失败自动回滚旧规则、启动主动校验落盘规则坏则回内置（覆盖装即自愈不用清数据）；节点域名改国内DNS直连解析（UseIP+专属条目），全局模式补DNS钉子。",
-      "sig": "lc9iviQq1h1E//bCYoozFZwWHPfAjwLDO6sqxlME3jE+bWwsrtls6SKxhpR/KANd+pea9FfB48s+Vr97DvlvAw=="
+      "notes": "紧急修复开伪装全节点超时：连接只用已实测验证的伪装参数，未验证/伪装暂不可用自动走原始参数保可用；手动测速与故障刷新备参数集不受冷却，开伪装测速失败自动兜底原始并记住；关伪装恒原始；伪装暂不可用7天后测速自动重评估。",
+      "sig": "hkNzQUbX27PZM9ftDbk9kevPTNgBHSd9WQNk0AoP2lwkUc/EWVG/RBq5wbDueGGV9Xe/PSF/4zGc5jxtsJeFBg=="
     },
     {
       "packageName": "com.xiaobai.island",
