@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 76,
+  "catalogVersion": 77,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 114,
-      "versionName": "3.0.25",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.25/xiaobai-jiasu-v3.0.25.apk",
-      "sha256": "f63a2c8c1b43bef29352b7cdab9e5eea92412091bce55ef5f75b33a3317dc077",
+      "versionCode": 115,
+      "versionName": "3.0.26",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.26/xiaobai-jiasu-v3.0.26.apk",
+      "sha256": "2237b2ad3ff2a8d2811056323a59cb34517b5d3f374899994bed1efd52e4e164",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "手动测速并发4改8、单节点超时4秒放宽8秒（对照v2rayNG）；整批与复核预算按新参数重算防尾部误杀，失败串行复核与限流防护保留，日志打并发/超时参数便于对照。",
-      "sig": "DplITcB0SnfJouP0nkaiWq99xz/bO3PiEdwuqCSKzjrp0QlLdhVUYxVY5SZK2CxZm7ROBjeky1I2im/uB8V0BQ=="
+      "notes": "日志存档导出新增保存到文件夹：点日志段可选分享或保存到文件夹（系统文件选择器选位置，默认文件名带完整日期时间）；取消/失败有提示。",
+      "sig": "/m/1xkYtWMlx2LhYnZ+6AJZZVNwi7oTznQMo7KdDB1LVki23bEgDqu0XXuJYUPMOCgGL6oAXPAFDdguZ26iMCQ=="
     },
     {
       "packageName": "com.xiaobai.island",
