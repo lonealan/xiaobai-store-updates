@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 86,
+  "catalogVersion": 87,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 124,
-      "versionName": "3.0.35",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.35/xiaobai-jiasu-v3.0.35.apk",
-      "sha256": "dd9754702aaf7cb1a0abe22325c7c6e15d60b49ff921af0cec7b1cf81a9484fe",
+      "versionCode": 125,
+      "versionName": "3.0.36",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.36/xiaobai-jiasu-v3.0.36.apk",
+      "sha256": "db438d8cdfbfeb122de2d2e0c5da439abcfb974e6b3dd99e443b530d83656b90",
       "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "东京再修：合并全字段日志标注+补抽packet/multiplex/TLS细字段，绑定粘性防切回纯IPv4。需更新订阅重新合并后测速。",
-      "sig": "RLbFL9eVoYX4lEfLvr0fDbZce03wcT4SZPWuz8B/68tZ9WHQjVfYHh/1RIyfjortkawM2N3vZKPikWk06n/1Cw=="
+      "notes": "直连绕过隧道：分流模式国内大段不经软件走原生直连（治下载36MB/s变1MB/s），设置里可关回全隧道；hev/Xray缓冲与mux回客户端默认档。覆盖装后分流模式重连测国内下载与游戏延迟。",
+      "sig": "SWOI+X1AdRO3Ha7a0pAJQbDAM1i72k4qGeBt/yAkDZ9meERJhK3HYDnPXEQJAK+VbWZuK3rtkDRYMItFR+0HCQ=="
     },
     {
       "packageName": "com.xiaobai.island",
