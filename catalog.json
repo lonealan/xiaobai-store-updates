@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 88,
+  "catalogVersion": 89,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 126,
-      "versionName": "3.0.37",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.37/xiaobai-jiasu-v3.0.37.apk",
-      "sha256": "f71acc8cd90d3cd48218b2da440d2f6297d812d9842c6c2bbf9a99946cb1eb28",
-      "size": 43224262,
+      "versionCode": 127,
+      "versionName": "3.0.38",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.38/xiaobai-jiasu-v3.0.38.apk",
+      "sha256": "44838675db2598cb27d54404218e3cd36ee3b5c7b3ac22f53a76621cb22e4417",
+      "size": 43240646,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "ANR修复：日志存档页首帧改后台枚举、段渲染封顶100段，高负载下不堵主线程。覆盖装冷启动、开日志存档看加载与列表。",
-      "sig": "7ZO7I+TdmGsI+mL0LbX1fnVPz8Ew73S/+MVcDJ2zt4Uzlr0NBbPa2IoH2vrswZxx+RbsuDXIX6dnLKCdMUjdCw=="
+      "notes": "东京全字段对齐客户端(port/transport/headers/reality)、狮城下载绑定改走WiFi、ANR网络回调移后台。更新订阅后测东京、狮城下载、日志存档。",
+      "sig": "/OS5CvFY+hJhCCjr8NeI2bxtgPVxjzGtoQOagVMc2vD98m+Yor9OMq1WgNFB2wZOs3qEMEjN3UD6ZR/bbx+PBQ=="
     },
     {
       "packageName": "com.xiaobai.island",
