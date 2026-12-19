@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 85,
+  "catalogVersion": 86,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 123,
-      "versionName": "3.0.34",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.34/xiaobai-jiasu-v3.0.34.apk",
-      "sha256": "77e6a5413b913d3d7268885e2e3222f1f64bde00df43574d3c37fc7e133ffe77",
+      "versionCode": 124,
+      "versionName": "3.0.35",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.35/xiaobai-jiasu-v3.0.35.apk",
+      "sha256": "dd9754702aaf7cb1a0abe22325c7c6e15d60b49ff921af0cec7b1cf81a9484fe",
       "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "东京专项：sing-box伪装合并全字段对齐客户端（ALPN/insecure/path/flow/early-data），修东京TLS握手失败。需更新订阅重新合并后测速。",
-      "sig": "DTNsaoQTS0VMOYNV1nWZnAtgy0sxMuW1kz7JrhCw0c7LJjIZJwMFRr8Yr5nDYEBTOEU++50nG89sgzKuRxfbBQ=="
+      "notes": "东京再修：合并全字段日志标注+补抽packet/multiplex/TLS细字段，绑定粘性防切回纯IPv4。需更新订阅重新合并后测速。",
+      "sig": "RLbFL9eVoYX4lEfLvr0fDbZce03wcT4SZPWuz8B/68tZ9WHQjVfYHh/1RIyfjortkawM2N3vZKPikWk06n/1Cw=="
     },
     {
       "packageName": "com.xiaobai.island",
