@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 84,
+  "catalogVersion": 85,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 122,
-      "versionName": "3.0.33",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.33/xiaobai-jiasu-v3.0.33.apk",
-      "sha256": "24a64874392a80018200d68a47b5835f4d9ce44a5b21aba29854c4d6f7d5bef6",
+      "versionCode": 123,
+      "versionName": "3.0.34",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.34/xiaobai-jiasu-v3.0.34.apk",
+      "sha256": "77e6a5413b913d3d7268885e2e3222f1f64bde00df43574d3c37fc7e133ffe77",
       "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "日志口径修复：TUN入参日志MTU动态打印实际值（IPv6宣称1280），打印版本号；底层宣告/进程绑定拆分标注。IPv6支持保留。",
-      "sig": "61n7Jd/ECrVBj3Flw0ywoZtRpmWcG5jGfiTlpTPm02T3R+YgzZ+J4FgS8K5ycPl5bNmfc/J3cWbu6GEi4oulCQ=="
+      "notes": "东京专项：sing-box伪装合并全字段对齐客户端（ALPN/insecure/path/flow/early-data），修东京TLS握手失败。需更新订阅重新合并后测速。",
+      "sig": "DTNsaoQTS0VMOYNV1nWZnAtgy0sxMuW1kz7JrhCw0c7LJjIZJwMFRr8Yr5nDYEBTOEU++50nG89sgzKuRxfbBQ=="
     },
     {
       "packageName": "com.xiaobai.island",
