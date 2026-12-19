@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 87,
+  "catalogVersion": 88,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 125,
-      "versionName": "3.0.36",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.36/xiaobai-jiasu-v3.0.36.apk",
-      "sha256": "db438d8cdfbfeb122de2d2e0c5da439abcfb974e6b3dd99e443b530d83656b90",
+      "versionCode": 126,
+      "versionName": "3.0.37",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.37/xiaobai-jiasu-v3.0.37.apk",
+      "sha256": "f71acc8cd90d3cd48218b2da440d2f6297d812d9842c6c2bbf9a99946cb1eb28",
       "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "直连绕过隧道：分流模式国内大段不经软件走原生直连（治下载36MB/s变1MB/s），设置里可关回全隧道；hev/Xray缓冲与mux回客户端默认档。覆盖装后分流模式重连测国内下载与游戏延迟。",
-      "sig": "SWOI+X1AdRO3Ha7a0pAJQbDAM1i72k4qGeBt/yAkDZ9meERJhK3HYDnPXEQJAK+VbWZuK3rtkDRYMItFR+0HCQ=="
+      "notes": "ANR修复：日志存档页首帧改后台枚举、段渲染封顶100段，高负载下不堵主线程。覆盖装冷启动、开日志存档看加载与列表。",
+      "sig": "7ZO7I+TdmGsI+mL0LbX1fnVPz8Ew73S/+MVcDJ2zt4Uzlr0NBbPa2IoH2vrswZxx+RbsuDXIX6dnLKCdMUjdCw=="
     },
     {
       "packageName": "com.xiaobai.island",
