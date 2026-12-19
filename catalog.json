@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 72,
+  "catalogVersion": 73,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 110,
-      "versionName": "3.0.21",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.21/xiaobai-jiasu-v3.0.21.apk",
-      "sha256": "92cb75e66128873e559b2be7ac0814adf900d0eb5496380898cf8086131b0186",
+      "versionCode": 111,
+      "versionName": "3.0.22",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.22/xiaobai-jiasu-v3.0.22.apk",
+      "sha256": "c86f5866076ab9f2eeecf2db4eae907e3d2f618bf4a9fed4861b92fac10a643c",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "紧急修复开伪装全节点超时：连接只用已实测验证的伪装参数，未验证/伪装暂不可用自动走原始参数保可用；手动测速与故障刷新备参数集不受冷却，开伪装测速失败自动兜底原始并记住；关伪装恒原始；伪装暂不可用7天后测速自动重评估。",
-      "sig": "hkNzQUbX27PZM9ftDbk9kevPTNgBHSd9WQNk0AoP2lwkUc/EWVG/RBq5wbDueGGV9Xe/PSF/4zGc5jxtsJeFBg=="
+      "notes": "修复开伪装仍全超时：测速与连接原始参数优先出结果，伪装改为后台异步验证、验证通过才启用；旧版学到的伪装结论作废重验；有备参数集节点测速预算双倍，伪装挂死不再拖垮原始结果。",
+      "sig": "kq4sQSkBgCQ1D0H7BOA4o90dr67J6qf/2jc/GJkuvG5uhBMo9oyWOS3O66a/H6ijmgU9Pw8iIQcy9mkPHJeyBg=="
     },
     {
       "packageName": "com.xiaobai.island",
