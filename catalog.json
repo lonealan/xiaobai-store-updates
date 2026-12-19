@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 73,
+  "catalogVersion": 74,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 111,
-      "versionName": "3.0.22",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.22/xiaobai-jiasu-v3.0.22.apk",
-      "sha256": "c86f5866076ab9f2eeecf2db4eae907e3d2f618bf4a9fed4861b92fac10a643c",
+      "versionCode": 112,
+      "versionName": "3.0.23",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.23/xiaobai-jiasu-v3.0.23.apk",
+      "sha256": "670c5c7efc5be6dbc01ed6065c5e64b5b12981ad03022b4e3a964d1159b415bb",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修复开伪装仍全超时：测速与连接原始参数优先出结果，伪装改为后台异步验证、验证通过才启用；旧版学到的伪装结论作废重验；有备参数集节点测速预算双倍，伪装挂死不再拖垮原始结果。",
-      "sig": "kq4sQSkBgCQ1D0H7BOA4o90dr67J6qf/2jc/GJkuvG5uhBMo9oyWOS3O66a/H6ijmgU9Pw8iIQcy9mkPHJeyBg=="
+      "notes": "修复测速整批误杀：整批截止按双倍预算计算，排队未开测记未测不记超时，复核轮全程打日志并补测未测节点；手动测速时自动复测与伪装验证避让；伪装验证结论真正落盘，验证通过后连接切伪装。",
+      "sig": "R6nJao8dP3asnHBwTo3D3kil4aoXDhdqUmcun/9xMvdvoD5j349/XXPviK2wPH2zON2bioXp2gFEBAeZOXOQCA=="
     },
     {
       "packageName": "com.xiaobai.island",
