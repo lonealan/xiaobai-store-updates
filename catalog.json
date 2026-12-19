@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 70,
+  "catalogVersion": 71,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 108,
-      "versionName": "3.0.19",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.19/xiaobai-jiasu-v3.0.19.apk",
-      "sha256": "268c85b3f5b8016fbd523ef40e9f89f34a99169a4f0bddb6fde05a20eae619a7",
+      "versionCode": 109,
+      "versionName": "3.0.20",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.20/xiaobai-jiasu-v3.0.20.apk",
+      "sha256": "4a937edc10fa7be478f0d63f1b31248ff4a70155cc5b1369952b885c85a1dcb0",
       "size": 43207878,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "功耗三期（对齐v2数据面）：Xray bufferSize由ARM64默认4KB升256KB减少小块写与上下文切换；分流domainStrategy改AsIs（v2默认）免每连接核心解析域名；hev日志降error。mux/嗅探/统计保留。",
-      "sig": "1EUBjBEptwOB4hGS9nyN3Ed8Dc6z61LeqYHyZs6Yfc29WDgibPHBdXN5d4w5KIynsPPB4dGHZlApPdFp754mDg=="
+      "notes": "紧急修复规则更新后全节点超时：规则下载加类目完整性校验、替换前备份、核心启动失败自动回滚旧规则、启动主动校验落盘规则坏则回内置（覆盖装即自愈不用清数据）；节点域名改国内DNS直连解析（UseIP+专属条目），全局模式补DNS钉子。",
+      "sig": "lc9iviQq1h1E//bCYoozFZwWHPfAjwLDO6sqxlME3jE+bWwsrtls6SKxhpR/KANd+pea9FfB48s+Vr97DvlvAw=="
     },
     {
       "packageName": "com.xiaobai.island",
