@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 79,
+  "catalogVersion": 80,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 117,
-      "versionName": "3.0.28",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.28/xiaobai-jiasu-v3.0.28.apk",
-      "sha256": "3ce63e36468ec9dd48ebbae9a80ec771248ab088c62f5a63b69e2ef8d48d771f",
-      "size": 43207878,
+      "versionCode": 118,
+      "versionName": "3.0.29",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.29/xiaobai-jiasu-v3.0.29.apk",
+      "sha256": "a2819c3e4cfa23947cd81052849a87caf0c0b18bf2d579ca338d50ad4e266d8e",
+      "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "IPv6全支持：底层有全球IPv6才宣称隧道IPv6（ULA+2000::/3补集路由+IPv6 DNS），无v6降级纯IPv4不黑洞；节点域名解析改DoH优先（流量节点AAAA-only且系统/UDP解析返回空），测速/连接双栈。",
-      "sig": "0nxjau/9aH93IpB/o9sfyrjlc3LpBxEAetWnZlvpILcFmDVWZU69ycQxNhxqH2YYmceJ33vEWZ2ag5x4eBD0Aw=="
+      "notes": "节点域名App侧DoH竞速解析（阿里wireformat+腾讯/Cloudflare/Google JSON，缓存+stale）：流量AAAA-only节点测速/连接/预检/探针全路径以IP喂核心，日志标注解析来源/地址族；失败保留域名fail-open。",
+      "sig": "CEjLG7Wqx5TW4bnOa/hvppbrZGIa9Uc0dtkh4g6s/KNq6+ICuCksPzWgDV03BpWUZLwF6YB5VUPQCGJqErX1AQ=="
     },
     {
       "packageName": "com.xiaobai.island",
