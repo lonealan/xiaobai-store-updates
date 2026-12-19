@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 83,
+  "catalogVersion": 84,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 121,
-      "versionName": "3.0.32",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.32/xiaobai-jiasu-v3.0.32.apk",
-      "sha256": "6f0807a32011968c5456bb4683159ce205d296b90aaa555593472148e5191f97",
+      "versionCode": 122,
+      "versionName": "3.0.33",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.33/xiaobai-jiasu-v3.0.33.apk",
+      "sha256": "24a64874392a80018200d68a47b5835f4d9ce44a5b21aba29854c4d6f7d5bef6",
       "size": 43224262,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "数据面修复：底层宣告与进程绑定拆开，宣告选非计费WiFi治Play下载等待排队，进程绑双栈保AAAA节点；宣称IPv6时MTU降1280防大包黑洞。IPv6支持保留。",
-      "sig": "D57H4phTBQHVK+MycKIaySd2SOOPyDZROuES/PQrybKShYBJGWesln7wds4WCixkf6+0hSpxaOtVs9/d8q2kCw=="
+      "notes": "日志口径修复：TUN入参日志MTU动态打印实际值（IPv6宣称1280），打印版本号；底层宣告/进程绑定拆分标注。IPv6支持保留。",
+      "sig": "61n7Jd/ECrVBj3Flw0ywoZtRpmWcG5jGfiTlpTPm02T3R+YgzZ+J4FgS8K5ycPl5bNmfc/J3cWbu6GEi4oulCQ=="
     },
     {
       "packageName": "com.xiaobai.island",
