@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 92,
+  "catalogVersion": 93,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 130,
-      "versionName": "3.0.41",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.41/xiaobai-jiasu-v3.0.41.apk",
-      "sha256": "755ee21ccebc0e3168ed3fe857e0f9dc066dc235f489fb94de38548abca6b8b4",
+      "versionCode": 131,
+      "versionName": "3.0.42",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.42/xiaobai-jiasu-v3.0.42.apk",
+      "sha256": "88bb680daa8f82f03fe10140b8b6d6ecf500e611ae4804a366d071860d6a64bf",
       "size": 43240646,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "东京修复：按v2全配置diff恢复happyEyeballs四路竞速+dns.hosts钉全部解析IP，packetEncoding不生成、serverName回退server域名。覆盖装后关伪装测东京。",
-      "sig": "3Ol/hkN9sW1DeRVBXW4SfdfFsq++/jTSFGo1+O8b+sznvYecdLl+3BSCQH4u+7frAYGMWmNNwRu9196uhNHCCQ=="
+      "notes": "回滚版：v3.0.41竞速/hosts钉与v3.0.40 DNS选边一并撤回，回到v3.0.39真机基线（流量批全活，只剩东京+英国）。覆盖装后测流量批是否恢复。",
+      "sig": "kHwFm3qXIoOXTJ5IKsgOkXR3+3NCFoQaRRJd2QNGFlaxoqCR1wl2vbag+zUfI/ky22rrBYvGCGauUor7SoXfDw=="
     },
     {
       "packageName": "com.xiaobai.island",
