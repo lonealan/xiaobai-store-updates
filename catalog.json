@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 99,
+  "catalogVersion": 100,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 133,
-      "versionName": "3.0.44",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.44/xiaobai-jiasu-v3.0.44.apk",
-      "sha256": "55622f9d4c2a0d43ce67fb009ef4250da29a262cc1afddf69826f1eccd26a4e9",
-      "size": 43240646,
+      "versionCode": 134,
+      "versionName": "3.0.45",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.45/xiaobai-jiasu-v3.0.45.apk",
+      "sha256": "795a805847590310fd3ed748fb34e5159a48014e245ba3bffbde4a330b73839c",
+      "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "天翼全盘自检：选节点取消测速复核、故障刷新避让手动测速、西美低带宽被动记慢选线惩罚。覆盖装后测速中切节点、下载慢节点是否降权。",
-      "sig": "lFE6ZVTXUBLMiTe0Dx3YouXx1KxqxHnp+ibb1rIYVt3VQuTuffjCxqtbo4O4vhqMA0c8TBSqpzMpU9LurgBiBA=="
+      "notes": "全盘死代码清理，行为不变：删零调用方法/空方法/历史口径挑优/v2.10兼容入口/未用import与未引用资源，包体减小约49KB。覆盖装后冷启动，测速与连接与上一版对照。",
+      "sig": "r4ggxdYmIr8PVydsVQ+pQJ/hp/cubVyBze80Nm2AsHzPMrFnvxge1z0i3wBk8JpYp1i2uat4zlF4f9CNMg9ECw=="
     },
     {
       "packageName": "com.xiaobai.island",
