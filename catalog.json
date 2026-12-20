@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 94,
+  "catalogVersion": 95,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 131,
-      "versionName": "3.0.42",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.42/xiaobai-jiasu-v3.0.42.apk",
-      "sha256": "88bb680daa8f82f03fe10140b8b6d6ecf500e611ae4804a366d071860d6a64bf",
+      "versionCode": 132,
+      "versionName": "3.0.43",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.43/xiaobai-jiasu-v3.0.43.apk",
+      "sha256": "5a3b3fe45a65b20dc60da8cbdb7b2cf09181168aea38832076143764b8094e0b",
       "size": 43240646,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "回滚版：v3.0.41竞速/hosts钉与v3.0.40 DNS选边一并撤回，回到v3.0.39真机基线（流量批全活，只剩东京+英国）。覆盖装后测流量批是否恢复。",
-      "sig": "kHwFm3qXIoOXTJ5IKsgOkXR3+3NCFoQaRRJd2QNGFlaxoqCR1wl2vbag+zUfI/ky22rrBYvGCGauUor7SoXfDw=="
+      "notes": "天翼方案修东京：节点域名海外DoH优先选边（阿里回落保AAAA）+WS host键/serverName三级对齐v2rayNG。覆盖装冷启动后测东京四+英国，流量批抽测防回退。",
+      "sig": "LiF+ax+RGO/SkW1mCcsQdvQWX1Qu71ortMVnf3JW2mJZSHY3J+3wpXToBPxZfa+GaZ3reUHxAzgQ88ekizgtBQ=="
     },
     {
       "packageName": "com.xiaobai.island",
