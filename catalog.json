@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 100,
+  "catalogVersion": 101,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 73,
-      "versionName": "0.10.28",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.28/xiaobai-toolbox-v0.10.28.apk",
-      "sha256": "726d505778cd27bf4848e80ab633d3f8dfebfbae655c7e7ef19b831992da76f2",
-      "size": 173325,
+      "versionCode": 74,
+      "versionName": "0.10.29",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.29/xiaobai-toolbox-v0.10.29.apk",
+      "sha256": "73a5b2a75e54c9cdd9e77eef30d7ebfa673eabbb7de55ab56d89ac23654811af",
+      "size": 165133,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "真机三修：岛按压改观察式透传，DOWN/MOVE全透传原生，下拉小窗恢复；短按进App、长按展开；岛全窗口发现，长胶囊+小圆并集避让，时间/右簇不再被压。覆盖装后重启手机一次使岛注入生效。",
-      "sig": "cL0LsPJA6OpAimyri6F4AFNm92Ru577rTRPu8ix1mP8ZCXbyPoPzeohog1La6CMuJc3CiVa9jveYH4/8NPMcBg=="
+      "notes": "回滚正常版：短按进App/长按展开接管删净，原生点按展开、下拉小窗恢复；长岛避让修遮挡，时间/右簇不再被压，边距收窄16dp。覆盖装后重启手机一次使岛注入生效。",
+      "sig": "EW5zeenLcJ528WaoPXiIR7zVykAa25qYDLW5DDo/DfZYCYhZmF1C7RBmuZ5bvmoiaJ+T0b9j1PxfJCpO2CXNCw=="
     },
     {
       "packageName": "com.xiaobai.store",
