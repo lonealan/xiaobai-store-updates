@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 96,
+  "catalogVersion": 97,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 132,
-      "versionName": "3.0.43",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.43/xiaobai-jiasu-v3.0.43.apk",
-      "sha256": "5a3b3fe45a65b20dc60da8cbdb7b2cf09181168aea38832076143764b8094e0b",
+      "versionCode": 133,
+      "versionName": "3.0.44",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.44/xiaobai-jiasu-v3.0.44.apk",
+      "sha256": "55622f9d4c2a0d43ce67fb009ef4250da29a262cc1afddf69826f1eccd26a4e9",
       "size": 43240646,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "天翼方案修东京：节点域名海外DoH优先选边（阿里回落保AAAA）+WS host键/serverName三级对齐v2rayNG。覆盖装冷启动后测东京四+英国，流量批抽测防回退。",
-      "sig": "LiF+ax+RGO/SkW1mCcsQdvQWX1Qu71ortMVnf3JW2mJZSHY3J+3wpXToBPxZfa+GaZ3reUHxAzgQ88ekizgtBQ=="
+      "notes": "天翼全盘自检：选节点取消测速复核、故障刷新避让手动测速、西美低带宽被动记慢选线惩罚。覆盖装后测速中切节点、下载慢节点是否降权。",
+      "sig": "lFE6ZVTXUBLMiTe0Dx3YouXx1KxqxHnp+ibb1rIYVt3VQuTuffjCxqtbo4O4vhqMA0c8TBSqpzMpU9LurgBiBA=="
     },
     {
       "packageName": "com.xiaobai.island",
