@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 93,
+  "catalogVersion": 94,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 7,
-      "versionName": "0.3.1",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/v0.3.1/xiaobai-store-v0.3.1.apk",
-      "sha256": "8315d80e555979ec50151710aa22e56a07b18168225d87386524b16c426e8b5a",
-      "size": 41723,
+      "versionCode": 8,
+      "versionName": "0.3.2",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.2/xiaobai-store-v0.3.2.apk",
+      "sha256": "adb02e52ac0c88c937107f8a0c7d52d94164633b2460670912a6d486acea255e",
+      "size": 45819,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "9400+/澎湃OS4专属：下载单遍校验（边下边算SHA256，不再下完重读）+256KB大缓冲，前台144Hz高刷退后台还原。",
-      "sig": "IkQerrqCyY/F9TstZM+qS0RWvjBUQGGvkxXxL2gjv+frM1vU+YxgnBXPme2rOFnfdrfUTQ0vMrcFTExt7dNxDg=="
+      "notes": "下载完成未安装时按钮显示安装（徽章已下载），点安装用已下载包全量校验后拉安装器，不重复下载。一级二级一致，一键更新同样。",
+      "sig": "Qerl33P3XHRZLifnmU4zU616QL9l1+ohvhVTooIuMmanB1M8RiRcFrCJVdScXCUQAiRY77+QsoWzu17d2KMcBw=="
     },
     {
       "packageName": "com.xiaobai.localai",
