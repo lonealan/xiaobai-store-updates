@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 98,
+  "catalogVersion": 99,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 72,
-      "versionName": "0.10.27",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.27/xiaobai-toolbox-v0.10.27.apk",
-      "sha256": "e220cc15ff076611100383bc1025ddcc301f44f1c60ebc16e88e6ff83be3298c",
+      "versionCode": 73,
+      "versionName": "0.10.28",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.28/xiaobai-toolbox-v0.10.28.apk",
+      "sha256": "726d505778cd27bf4848e80ab633d3f8dfebfbae655c7e7ef19b831992da76f2",
       "size": 173325,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "真机三修：状态栏左右边距42/44收窄至24dp；长岛出现时时间左移、右簇右移避开岛；岛短按进App/长按展开改父容器hit-test+监听双路接管。覆盖装后重启手机一次使岛注入生效。",
-      "sig": "sz1CqBh2lu6aGn98bVt6lvlQJ9vvR3ERje5Ssz+ImfEyB/iFkDJLoLmGSM8HymudfIg2/HjQsKggtsFCYObCCQ=="
+      "notes": "真机三修：岛按压改观察式透传，DOWN/MOVE全透传原生，下拉小窗恢复；短按进App、长按展开；岛全窗口发现，长胶囊+小圆并集避让，时间/右簇不再被压。覆盖装后重启手机一次使岛注入生效。",
+      "sig": "cL0LsPJA6OpAimyri6F4AFNm92Ru577rTRPu8ix1mP8ZCXbyPoPzeohog1La6CMuJc3CiVa9jveYH4/8NPMcBg=="
     },
     {
       "packageName": "com.xiaobai.store",
