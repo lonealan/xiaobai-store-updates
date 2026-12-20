@@ -1,53 +1,53 @@
 {
-  "catalogVersion": 101,
+  "catalogVersion": 102,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 134,
-      "versionName": "3.0.45",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.45/xiaobai-jiasu-v3.0.45.apk",
-      "sha256": "795a805847590310fd3ed748fb34e5159a48014e245ba3bffbde4a330b73839c",
+      "versionCode": 135,
+      "versionName": "3.0.46",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.46/xiaobai-jiasu-v3.0.46.apk",
+      "sha256": "a93c4240a386e7829a78ade86b2d888c7933d9ce31901a037d3d04feb4a4d350",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "全盘死代码清理，行为不变：删零调用方法/空方法/历史口径挑优/v2.10兼容入口/未用import与未引用资源，包体减小约49KB。覆盖装后冷启动，测速与连接与上一版对照。",
-      "sig": "r4ggxdYmIr8PVydsVQ+pQJ/hp/cubVyBze80Nm2AsHzPMrFnvxge1z0i3wBk8JpYp1i2uat4zlF4f9CNMg9ECw=="
+      "notes": "已知问题全修：切节点/切模式隧道不再被关死、界面与实际节点一致；节点表快照不再复活已删节点；DNS多源首个非空胜出不阻塞连接；伪装假提取字段删除；测速批次互斥；日志存档流式不占启动；全局速率修复。东京四+英国-AI超时仍未治。覆盖装后冷启动对照。",
+      "sig": "bqR/QoBkLs1xvJpa6UIwHOQ1KcuVunNtYvR2SLjOqHd/xdeA81h4rw4Gwdy+YzlNdKSy/i4y5LZDE3kWb85/CQ=="
     },
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 74,
-      "versionName": "0.10.29",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.29/xiaobai-toolbox-v0.10.29.apk",
-      "sha256": "73a5b2a75e54c9cdd9e77eef30d7ebfa673eabbb7de55ab56d89ac23654811af",
-      "size": 165133,
+      "versionCode": 75,
+      "versionName": "0.10.30",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.30/xiaobai-toolbox-v0.10.30.apk",
+      "sha256": "b9bbd3d4caee34a3ecc4308c7c2fa9bab76635342ad77c6e3f7616f4c767cf01",
+      "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "回滚正常版：短按进App/长按展开接管删净，原生点按展开、下拉小窗恢复；长岛避让修遮挡，时间/右簇不再被压，边距收窄16dp。覆盖装后重启手机一次使岛注入生效。",
-      "sig": "EW5zeenLcJ528WaoPXiIR7zVykAa25qYDLW5DDo/DfZYCYhZmF1C7RBmuZ5bvmoiaJ+T0b9j1PxfJCpO2CXNCw=="
+      "notes": "回滚删净避让整套：状态栏图标静止不动、左右边距对称、右三合一不贴边；只保留时间+VPN+三合一，原生点按展开/下拉小窗零干预；未读胶囊保留不自动消失，下拉小窗或进入应用视为已读。覆盖装后重启手机一次清旧残留并使岛注入生效。",
+      "sig": "veoHz9rIzUHoeDpd3dolIYACJYxdEw21twRtezSGtb3UUmEnB+zb7XIUR2Rf/qijHI+tF3yclnVfKX/Y59WQAA=="
     },
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 8,
-      "versionName": "0.3.2",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.2/xiaobai-store-v0.3.2.apk",
-      "sha256": "adb02e52ac0c88c937107f8a0c7d52d94164633b2460670912a6d486acea255e",
-      "size": 45819,
+      "versionCode": 9,
+      "versionName": "0.3.3",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.3/xiaobai-store-v0.3.3.apk",
+      "sha256": "22344acdc1768163f46750a7bc452ec9abc86509d2620c6ad132a215a431de8b",
+      "size": 49915,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "下载完成未安装时按钮显示安装（徽章已下载），点安装用已下载包全量校验后拉安装器，不重复下载。一级二级一致，一键更新同样。",
-      "sig": "Qerl33P3XHRZLifnmU4zU616QL9l1+ohvhVTooIuMmanB1M8RiRcFrCJVdScXCUQAiRY77+QsoWzu17d2KMcBw=="
+      "notes": "已知问题全修：浅色状态栏深图标看得清、深色浅图标；验签移后台冷启动不卡不暗闪；详情不停旧版；断网明示拉取失败不假装全部最新；下载100%显校验中；一键只更新已装、安装器取消停队列；旧包自动清理。",
+      "sig": "jLMMC0eOxnawjmp4mql/3gAyQaus2NZVj0+RHrickoyTft8O+hZriJgiWTJ/Ylth8fCeMr7ah/DCazvAL3KhDw=="
     },
     {
       "packageName": "com.xiaobai.localai",
       "name": "龙小筱",
-      "versionCode": 7,
-      "versionName": "0.2.5",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.5/longxiaoxiao-v0.2.5.apk",
-      "sha256": "8016c6e169973e1c477168ede19d9a2bd34d1d21fc50fe2be2d6ed9b287c95ab",
+      "versionCode": 8,
+      "versionName": "0.2.6",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.6/longxiaoxiao-v0.2.6.apk",
+      "sha256": "d30d436a4418ff7c4fa1226036a4947f9e42ecb9f5a4c118ddb154a436175876",
       "size": 40281499,
       "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
-      "notes": "9400+专属：OCR用6大核+图优化，题库缓存+并行检索免每次重解压，OCR引擎未压缩直映免解压。包体积变大属正常。",
-      "sig": "LVUrG/8tCLby48c4Pu8NMpPhOhecF9JbbaRRNBIE3IqNNWR7tRVqW+ZEARtueqcMH4mi5F7INKbKYGY+zCqNDw=="
+      "notes": "已知问题全修：删冷启动假对话；旋转/切深色输入与历史不丢；检索只对题干知识点打分、讲解优先（一元二次方程怎么解命中4969降到393、top为求根公式讲解）；模型导入结构校验+失败清理临时文件；OCR采样解码+EXIF方向。推理引擎仍未打包，导入不等于已能推理。",
+      "sig": "NiGDnmmfzcMq1dQ7HmCH66u882WcQOsMUXh8vhe1EsbxKkE3iyeAcE4tSr8O+Po0LLar/1iIMOGwegsY/HVdBg=="
     }
   ]
 }
