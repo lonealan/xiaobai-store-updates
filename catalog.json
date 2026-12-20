@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 90,
+  "catalogVersion": 91,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 128,
-      "versionName": "3.0.39",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.39/xiaobai-jiasu-v3.0.39.apk",
-      "sha256": "7c34d382f2ae5d89804b7b091155dfdaa00baacd5d72c92f1f8597a1e10abc1f",
+      "versionCode": 129,
+      "versionName": "3.0.40",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.40/xiaobai-jiasu-v3.0.40.apk",
+      "sha256": "1b906e6da6c9d80cd29290b627d3813b9d667ffe26d021f25f9624ae19a96f8c",
       "size": 43240646,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "v2rayNG同订阅全通实锤后对齐原始集：去默认UA注入、去hosts钉地址与竞速、补packetEncoding解析。覆盖装后测东京与流量节点。",
-      "sig": "JXOe+3NbRw6/kIYNcWPfiSJ5oHftGtIjtOYYEAgoGMnAA0JcB613T4ksizPZT5ZrHcdX24isg3aY135eYjpiDw=="
+      "notes": "东京专项：节点域名改海外DoH优先(1.1.1.1/8.8.8.8，阿里回落)，同v2rayNG remote DNS选边；日志文案修正。覆盖装后测东京。",
+      "sig": "6vjny/Evrl7vovkAxqx66Yv5gKeP+PThByA2gjUn7/Ft6K0MaVfQoWn0yrk21AcKvT4G9iz7CmYpsr+eHb3TAQ=="
     },
     {
       "packageName": "com.xiaobai.island",
