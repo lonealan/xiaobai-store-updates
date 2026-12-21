@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 106,
+  "catalogVersion": 107,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 77,
-      "versionName": "0.10.32",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.32/xiaobai-toolbox-v0.10.32.apk",
-      "sha256": "cc4a85eab239cb0aa5e640f5c783ee3bf688c4e601e5e0d25218b31903c092da",
-      "size": 169229,
+      "versionCode": 78,
+      "versionName": "0.10.33",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.33/xiaobai-toolbox-v0.10.33.apk",
+      "sha256": "794caf28980b464a4d7c92b0a5befc05d5da421674867eb0e34af2781b9bce83",
+      "size": 173325,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修 Muse 消息不上岛（其他App只有系统默认弹窗、桌面无弹窗）：清全部通知时名额解析取错参数（reason当userId），岛上3个名额被陈旧未读占死永不释放，新通知被挡上岛，本版按签名正确解析并整包释放；前台判定离开RESUMED的中间态也移除，防陈旧前台永久挡岛；处理中短语残留时取真回复正文防误杀。探针M0-M2b不变。覆盖装后重启手机一次生效，真机待验 Muse 上岛。",
-      "sig": "G8041Z3yIpFH2Dgr3HkvxIDUb2H1OVFhCu0dA0nzrfoR+2p094klEFxYFx3GEbhUZlaUZ1WTs3MVHiYOypi9AQ=="
+      "notes": "纯自绘接管第一版（boss裁决自绘）：通知岛改自绘胶囊自有触摸，不再靠原生超级岛——短按胶囊直接进App、长按展开大岛盖状态栏、上滑/点外收起、小圆短按提升；音乐胶囊长按展开媒体卡（通话/导航/进度仍走原生）；最多3条、未读不自动清、进App/下拉小窗已读、状态栏只留时间+VPN+电量不变；探针删除。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root，再打开工具箱确认通知监听已授权已连接（未授权点root一键授权），挑方便时重启。真机待验。",
+      "sig": "QpW5jsgWpMjrl/kUDG/5iwNsWWYywEPVLsjej4T8iKgOWIhIW+g/RVUyGOMU7lIzP2j43fyUmHXwigD9oj3uBw=="
     },
     {
       "packageName": "com.xiaobai.store",
