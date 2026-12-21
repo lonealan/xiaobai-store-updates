@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 111,
+  "catalogVersion": 112,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 11,
-      "versionName": "0.3.5",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.5/xiaobai-store-v0.3.5.apk",
-      "sha256": "1b08e23da5a8d96f9d1b91eed1399623fde15da111d03e041d8be71c8f8ac100",
+      "versionCode": 12,
+      "versionName": "0.3.6",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.6/xiaobai-store-v0.3.6.apk",
+      "sha256": "d6a597f93fc0470258404689bce1a2ed3ad779d9c970d0bec170b6ed81b393b1",
       "size": 49915,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "修商店刷不出新版：jsDelivr镜像清单滞后时旧清单截断拉取、静默显示缓存。本版加statically第三镜像，首源旧于缓存时继续等其它源，源滞后明示可能非最新。覆盖装后点检查更新应看到工具箱0.10.35。",
-      "sig": "PsVcQWhFnfk+KbCfxfEu7DPev2ZL+FrXT/Xhv1rGcE+FQrFfDyOIj1jg9KxaKO5Yxu6jMirrEUpx0DwNG9WYDA=="
+      "notes": "商店清单拉取加固：等全部更新源返回再取最高版，旧镜像先到不再截断新清单；源滞后/版本异常在界面明示；清单版本异常大跳幅不落盘。覆盖装后检查更新应看到工具箱0.10.35。",
+      "sig": "1jueqK0CHhB7bQsops4WBRiePaynqtFyoO397VnMF82G2yeuOWZWdkxLJD2ML7KlaFm4ur0alCcBpo2cdHGUDQ=="
     },
     {
       "packageName": "com.xiaobai.localai",
