@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 103,
+  "catalogVersion": 104,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 135,
-      "versionName": "3.0.46",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.46/xiaobai-jiasu-v3.0.46.apk",
-      "sha256": "a93c4240a386e7829a78ade86b2d888c7933d9ce31901a037d3d04feb4a4d350",
+      "versionCode": 136,
+      "versionName": "3.0.47",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.47/xiaobai-jiasu-v3.0.47.apk",
+      "sha256": "3d539cf2506a5fcc928233cfbdaa8c700c950ec21a0f183b53fd7ceaad84634c",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "已知问题全修：切节点/切模式隧道不再被关死、界面与实际节点一致；节点表快照不再复活已删节点；DNS多源首个非空胜出不阻塞连接；伪装假提取字段删除；测速批次互斥；日志存档流式不占启动；全局速率修复。东京四+英国-AI超时仍未治。覆盖装后冷启动对照。",
-      "sig": "bqR/QoBkLs1xvJpa6UIwHOQ1KcuVunNtYvR2SLjOqHd/xdeA81h4rw4Gwdy+YzlNdKSy/i4y5LZDE3kWb85/CQ=="
+      "notes": "修 Google Play 下载卡 0% 没数据：Play 下载主机被国内 DNS 答成国内缓存 IP 后，被直连绕行挡在隧道外直连黑洞。本版直连绕行开启时强制分流 DNS 拦截，Google 域名由核心经节点答境外 IP 进隧道下载；国内域名仍答国内 IP 绕行直连不变。装后请断开重连一次，并取消卡住的下载重新点更新。真机待验。",
+      "sig": "HWlBuESxozSxzl53xwN5vtC92BKEfGCiZXJL2Y8K1Uao4iJn0iO5mpz4bYhsdPr0UKC4pMAB9HhJ+m8szPipDA=="
     },
     {
       "packageName": "com.xiaobai.island",
