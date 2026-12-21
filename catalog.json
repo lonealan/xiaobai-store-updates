@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 104,
+  "catalogVersion": 105,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 75,
-      "versionName": "0.10.30",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.30/xiaobai-toolbox-v0.10.30.apk",
-      "sha256": "b9bbd3d4caee34a3ecc4308c7c2fa9bab76635342ad77c6e3f7616f4c767cf01",
-      "size": 156941,
+      "versionCode": 76,
+      "versionName": "0.10.31",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.31/xiaobai-toolbox-v0.10.31.apk",
+      "sha256": "354e1bf9695311b2b1abd7ae2fe35f486a72275e38d57ee4bc7ceb228d1a3656",
+      "size": 169229,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "回滚删净避让整套：状态栏图标静止不动、左右边距对称、右三合一不贴边；只保留时间+VPN+三合一，原生点按展开/下拉小窗零干预；未读胶囊保留不自动消失，下拉小窗或进入应用视为已读。覆盖装后重启手机一次清旧残留并使岛注入生效。",
-      "sig": "veoHz9rIzUHoeDpd3dolIYACJYxdEw21twRtezSGtb3UUmEnB+zb7XIUR2Rf/qijHI+tF3yclnVfKX/Y59WQAA=="
+      "notes": "合并岛生死门探针版 M0-M2b（只量测不展开大岛）：M0状态栏几何/挖孔量测日志，M1注入队列形态/原生长按/点击形态日志（主页探针卡可连发4条、发长文本），M2a纯旁听默认开只打日志不碰下拉，M2b模拟拦截须在主页手动开（短按点岛应被拦、长按后拖动测下拉小窗，异常自动降回旁听，随时可关）。图标静止、未读不自动清、最多3条不变。覆盖装后重启手机一次生效，真机待验生死门。",
+      "sig": "uiwfRhKnmQ9X5ubG7gefoQg7tio5chcd6uCDHK6gzdEOM0rDkJF6m2LMl0U7+jQvzey9cZMnt47JEjYr4rp2BA=="
     },
     {
       "packageName": "com.xiaobai.store",
