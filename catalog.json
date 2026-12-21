@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 115,
+  "catalogVersion": 116,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 136,
-      "versionName": "3.0.47",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.47/xiaobai-jiasu-v3.0.47.apk",
-      "sha256": "3d539cf2506a5fcc928233cfbdaa8c700c950ec21a0f183b53fd7ceaad84634c",
+      "versionCode": 137,
+      "versionName": "3.0.48",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.48/xiaobai-jiasu-v3.0.48.apk",
+      "sha256": "4ba682e11c303506ac649d026e9072e1bd792ad237fb378981710094f50af576",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修 Google Play 下载卡 0% 没数据：Play 下载主机被国内 DNS 答成国内缓存 IP 后，被直连绕行挡在隧道外直连黑洞。本版直连绕行开启时强制分流 DNS 拦截，Google 域名由核心经节点答境外 IP 进隧道下载；国内域名仍答国内 IP 绕行直连不变。装后请断开重连一次，并取消卡住的下载重新点更新。真机待验。",
-      "sig": "HWlBuESxozSxzl53xwN5vtC92BKEfGCiZXJL2Y8K1Uao4iJn0iO5mpz4bYhsdPr0UKC4pMAB9HhJ+m8szPipDA=="
+      "notes": "修手动测速显示19/19后不自动结束：首轮测完后失败节点还要逐个串行复核（固定失败节点每轮拖一分多钟），界面又不显示复核进度。本版复核改4并发（首轮并发8/超时8秒不变，防限流误杀的复核保留），分组头显示复核进度，测完自动结束。真机待验。",
+      "sig": "y5SLRfN5TYJzSTtpfmJn10xJO4HTpcL7ToSDKQbyPHCcGIXmF5IrmQssJYyowZLKVPSzi43fVfmG3a7A8ItGDA=="
     },
     {
       "packageName": "com.xiaobai.island",
