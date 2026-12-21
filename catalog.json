@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 113,
+  "catalogVersion": 114,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 82,
-      "versionName": "0.10.30",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.30/xiaobai-toolbox-v0.10.30.apk",
-      "sha256": "45c790d2286fefad3bb467bbfab1e28e54a7721a18e3fbab07e74f48bb54b528",
-      "size": 156941,
+      "versionCode": 83,
+      "versionName": "0.10.36",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.36/xiaobai-toolbox-v0.10.36.apk",
+      "sha256": "8eb34bb9287ccb1e0d9d376673c11846ce2b12e54b35f1e57aaf468a9234f1f5",
+      "size": 169229,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "停自绘、回滚定档 v0.10.30：自绘岛 v0.10.35 真机完整重启加重 root 后长按短按依旧无效、系统弹窗，连续两版出错停方案不叠新版，整包回滚到定档 v0.10.30 内容（仅 versionCode 升 82 以便覆盖现装 81，版本显示 0.10.30）。原生超级岛语义恢复：短按展开、长按无自绘展开；状态栏图标静止左右对称、最多3条、未读不自动清。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新 root，挑方便时重启。真机待验。",
-      "sig": "CNL/VXSKGMB9zORdFr3V8uDFak+AEEmUARFBCecb/H9CH7ltGJ51WeKqHovr6K56fhga2B+XEw5kQCSJip1qAg=="
+      "notes": "方案A第一门长按展开：原生超级岛不变（短按原生展开），长按原生岛约0.5秒弹出展开大卡盖整条状态栏，上滑或点卡外收起，6秒自动收起；不拦截触摸、下拉小窗不受影响；锁屏/通话岛/总开关关不弹，音乐岛长按同样弹卡。自绘与M2b拦截已删除。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root，挑方便时重启。真机待验。",
+      "sig": "XXrGTn3M2xyn1r/ZqPBOVfW+btsdqpAs2hCGN0Ff0KBiJKdjyoV/fQ//oO/c6WXv8dlYB5Pp5i8WNbZnOcdZCg=="
     },
     {
       "packageName": "com.xiaobai.store",
