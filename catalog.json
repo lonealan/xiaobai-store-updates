@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 114,
+  "catalogVersion": 115,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 83,
-      "versionName": "0.10.36",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.36/xiaobai-toolbox-v0.10.36.apk",
-      "sha256": "8eb34bb9287ccb1e0d9d376673c11846ce2b12e54b35f1e57aaf468a9234f1f5",
-      "size": 169229,
+      "versionCode": 84,
+      "versionName": "0.10.37",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.37/xiaobai-toolbox-v0.10.37.apk",
+      "sha256": "061489fc28f0cb5b6d9d4dac22c14af69473c366151d6d7449830d8a78b56557",
+      "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "方案A第一门长按展开：原生超级岛不变（短按原生展开），长按原生岛约0.5秒弹出展开大卡盖整条状态栏，上滑或点卡外收起，6秒自动收起；不拦截触摸、下拉小窗不受影响；锁屏/通话岛/总开关关不弹，音乐岛长按同样弹卡。自绘与M2b拦截已删除。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root，挑方便时重启。真机待验。",
-      "sig": "XXrGTn3M2xyn1r/ZqPBOVfW+btsdqpAs2hCGN0Ff0KBiJKdjyoV/fQ//oO/c6WXv8dlYB5Pp5i8WNbZnOcdZCg=="
+      "notes": "去掉长按展开大卡，回到纯原生灵动岛：短按原生展开、岛上起手下拉小窗原生，长按不再弹出自绘大卡；触摸旁听整删，不拦截触摸。最多3条、未读保留、进App/下拉小窗视为已读、状态栏只留时间+VPN+电量不变。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root，挑方便时重启。真机待验。",
+      "sig": "uCX9OpUtX5bCaWtjqjDobk68zuocHAICFR0lyy97cRdRfrCmMN5mv6WpR3hsgNpn+GT9e5foAPkZu9G5cspnBw=="
     },
     {
       "packageName": "com.xiaobai.store",
