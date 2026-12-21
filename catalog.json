@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 108,
+  "catalogVersion": 109,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 79,
-      "versionName": "0.10.34",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.34/xiaobai-toolbox-v0.10.34.apk",
-      "sha256": "7f401c44ae01348dc9ad0fdb40bda8971e010cdf7b7eb1ee56f57119e3cfb112",
-      "size": 173325,
+      "versionCode": 80,
+      "versionName": "0.10.30",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.30/xiaobai-toolbox-v0.10.30.apk",
+      "sha256": "d035ffa371b6ee1f7d54db7a49b574b7c090fdcc082b673c01de589e4cd48ff3",
+      "size": 156941,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "修自绘岛短按展开/长按没反应：真机截图是原生超级岛长胶囊盖住自绘胶囊吃触摸（原生语义）。本版自绘胶囊改自有窗口压过原生窗口，触摸覆盖岛区、视觉仍 hug 小胶囊；状态栏根内按确切 res 名隐藏原生岛防双显；长按500ms、微移容忍、抬手兜底展开，短按进App；锁屏藏胶囊。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root，挑方便时重启。真机待验。",
-      "sig": "fVXKe9i6Xor+2Vn9/C0XZIPCeN42Ei1t7VYm5Z2fzCqQlruJgchir4lYgPIq3ZAtUDhrNbta5645C+bOSfwjDg=="
+      "notes": "回滚定档 v0.10.30：自绘岛方案连续两版真机出错（短按展开、长按没反应，v0.10.34 一模一样），停方案不叠第三版，整包回滚到定档 v0.10.30 内容（仅 versionCode 升 80 以便覆盖现装版）。原生超级岛语义恢复：短按展开、长按无自绘展开；状态栏图标静止左右对称、最多3条、未读不自动清。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新 root，挑方便时重启。真机待验。",
+      "sig": "+TSWbCXUlPqKELWM3HuzoRM7cjWq2GbDxx+MyWg5hF4EO0qAfbephbccnB3bvnkTdk1rVcnv/eywR5sbx3kRBQ=="
     },
     {
       "packageName": "com.xiaobai.store",
