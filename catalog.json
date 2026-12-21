@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 105,
+  "catalogVersion": 106,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 76,
-      "versionName": "0.10.31",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.31/xiaobai-toolbox-v0.10.31.apk",
-      "sha256": "354e1bf9695311b2b1abd7ae2fe35f486a72275e38d57ee4bc7ceb228d1a3656",
+      "versionCode": 77,
+      "versionName": "0.10.32",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.32/xiaobai-toolbox-v0.10.32.apk",
+      "sha256": "cc4a85eab239cb0aa5e640f5c783ee3bf688c4e601e5e0d25218b31903c092da",
       "size": 169229,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "合并岛生死门探针版 M0-M2b（只量测不展开大岛）：M0状态栏几何/挖孔量测日志，M1注入队列形态/原生长按/点击形态日志（主页探针卡可连发4条、发长文本），M2a纯旁听默认开只打日志不碰下拉，M2b模拟拦截须在主页手动开（短按点岛应被拦、长按后拖动测下拉小窗，异常自动降回旁听，随时可关）。图标静止、未读不自动清、最多3条不变。覆盖装后重启手机一次生效，真机待验生死门。",
-      "sig": "uiwfRhKnmQ9X5ubG7gefoQg7tio5chcd6uCDHK6gzdEOM0rDkJF6m2LMl0U7+jQvzey9cZMnt47JEjYr4rp2BA=="
+      "notes": "修 Muse 消息不上岛（其他App只有系统默认弹窗、桌面无弹窗）：清全部通知时名额解析取错参数（reason当userId），岛上3个名额被陈旧未读占死永不释放，新通知被挡上岛，本版按签名正确解析并整包释放；前台判定离开RESUMED的中间态也移除，防陈旧前台永久挡岛；处理中短语残留时取真回复正文防误杀。探针M0-M2b不变。覆盖装后重启手机一次生效，真机待验 Muse 上岛。",
+      "sig": "G8041Z3yIpFH2Dgr3HkvxIDUb2H1OVFhCu0dA0nzrfoR+2p094klEFxYFx3GEbhUZlaUZ1WTs3MVHiYOypi9AQ=="
     },
     {
       "packageName": "com.xiaobai.store",
