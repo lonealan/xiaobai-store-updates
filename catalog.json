@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 102,
+  "catalogVersion": 103,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 9,
-      "versionName": "0.3.3",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.3/xiaobai-store-v0.3.3.apk",
-      "sha256": "22344acdc1768163f46750a7bc452ec9abc86509d2620c6ad132a215a431de8b",
+      "versionCode": 10,
+      "versionName": "0.3.4",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.4/xiaobai-store-v0.3.4.apk",
+      "sha256": "a62985c54804756b3b3beeef76e59b7833beee758a9c34db361c32d98ce77ee1",
       "size": 49915,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "已知问题全修：浅色状态栏深图标看得清、深色浅图标；验签移后台冷启动不卡不暗闪；详情不停旧版；断网明示拉取失败不假装全部最新；下载100%显校验中；一键只更新已装、安装器取消停队列；旧包自动清理。",
-      "sig": "jLMMC0eOxnawjmp4mql/3gAyQaus2NZVj0+RHrickoyTft8O+hZriJgiWTJ/Ylth8fCeMr7ah/DCazvAL3KhDw=="
+      "notes": "修下载包占储存：更新包装完后自动删除（主页/详情页装完返回、冷启动、断网都扫，已装版本对齐删除）；安装器点取消的待装包保留可点安装重试，不重复下载；残留临时包一并清理。覆盖装后打开商店一次，存量已装包即自动清掉。",
+      "sig": "zGUoJkbGCh8PoBk/Je8CZIgVmiNFXyxVsd+bGOxrAKOVR9c/WAoY9nsyxIKVMCs17MZ73z4JEGAahgjCk666Dg=="
     },
     {
       "packageName": "com.xiaobai.localai",
