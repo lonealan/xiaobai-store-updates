@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 125,
+  "catalogVersion": 126,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 146,
-      "versionName": "3.0.57",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.57/xiaobai-jiasu-v3.0.57.apk",
-      "sha256": "74666f556512113050d06fec3502b3cf79ee4ada9681918615fb6b415759a97f",
+      "versionCode": 147,
+      "versionName": "3.0.58",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.58/xiaobai-jiasu-v3.0.58.apk",
+      "sha256": "c24265612665c86827e1c79f37f73b84fccd15c23700d9a23b01cc1ff94db105",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修Play下载卡0%（连续两版QUIC阻断未好后改方向）：节点域名DNS与代理优先DNS共用1.1.1.1/8.8.8.8端点，钉直连死代理优先、去钉死节点解析鸡生蛋，健康探针三目标全败而测速活。本版端点分离：节点解析用1.1.1.1钉直连，代理优先DNS改8.8.8.8/9.9.9.9经节点，QUIC阻断保留。商店检查更新不用重启手机。真机待验：冷启动、Play取消重下、旧节点、测速。",
-      "sig": "XZ4NUjsXapPxMZW7vOIB+Z8e6ot5POLknEx1DQnAXL/Zpc0NDkaegLKfQ5YSQzgdt2ou4RQ6xohjpNkzaXVJCA=="
+      "notes": "修Play下载卡0%（v3.0.57端点分离后仍卡，天翼出方案）：节点域名DNS首条1.1.1.1 DoH直连在国内常被挡/挂起且污染一切fallback首位，电信WS节点生产健康全败而测速假活。本版节点解析改223 DoH/UDP优先、1.1.1.1降末位全skipFallback，proxy加双栈竞速（域名A+AAAA、底层无v6时先拨AAAA挂超时），全局DoH钉删8.8.8.8，健康日志加失败阶段。商店检查更新不用重启手机。真机待验：冷启动、电信02健康转通、Play取消重下、移联对照、测速。",
+      "sig": "bxtnSLenP1KL5XioN2CWC1P8rtDB34kbtPNH9Mc13E7+fInobZpijw6jTuZz2U2lcJNIHT/xFwfOUK44kB09CA=="
     },
     {
       "packageName": "com.xiaobai.island",
