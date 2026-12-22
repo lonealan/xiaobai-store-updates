@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 119,
+  "catalogVersion": 120,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 140,
-      "versionName": "3.0.51",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.51/xiaobai-jiasu-v3.0.51.apk",
-      "sha256": "7bd4784e621819f22388f19cf3b2783d98d55af68bf8a32cedff81dade7a8f5e",
-      "size": 43207793,
+      "versionCode": 141,
+      "versionName": "3.0.52",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.52/xiaobai-jiasu-v3.0.52.apk",
+      "sha256": "67e67fd0d8a0ee7d416ee68d91018a8b94fc3f6b674ca2d29cc2c6f45ca3a878",
+      "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修新订阅Reality+Vision节点连接后没流量：测速90ms活、连接上下0B/s、App打不开，根因生产配置mux与xtls-rprx-vision不兼容，现仅Vision节点关mux，旧WS节点mux不变；候选预检明文探测失败时加https复核，防假阴性。商店检查更新装上不用重启手机。真机待验：冷启动、连新加坡移联01打开App看流量、旧节点连接、健康不再反复刷新。",
-      "sig": "RkGFlTi/o/dR4g1J2BkEvnT8UEt9vfQLbB1lzFKKm3xvTb4EGInj4BRQWo9Kqov4Lzz7Qhmt6LOlQgf2xX4QBg=="
+      "notes": "按boss定版去除所有伪装代码，以后主用吹雪机场：订阅不再二次拉取合并机场客户端参数、节点只用分享链接原始参数一套，伪装开关/状态行/双参数集测速兜底/后台验证全删，设置页网络区不再有伪装模式。旧节点存档自动兼容。商店检查更新装上不用重启手机。真机待验：冷启动、刷新吹雪订阅只拉一次、连Vision节点看流量、测速、旧节点连接。",
+      "sig": "MPA1JDqM62LCkvlq4Ml28o5JumNXY4FK2z3cD3O52mqCAweinU287GiLiDKGvCxXUtNEZC/QjwloLPID64J8Dw=="
     },
     {
       "packageName": "com.xiaobai.island",
