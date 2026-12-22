@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 121,
+  "catalogVersion": 122,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 142,
-      "versionName": "3.0.53",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.53/xiaobai-jiasu-v3.0.53.apk",
-      "sha256": "20eac6f177f99daf6a96f61c0bbe4dbba2a6758e15c6ab493692de09cecb56e4",
+      "versionCode": 143,
+      "versionName": "3.0.54",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.54/xiaobai-jiasu-v3.0.54.apk",
+      "sha256": "a7e83e21ab67939141bca296dba06e3051edc2c7b552715b38fd96fa84382861",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修吹雪电信类节点延迟90没数据：Reality节点一律不注入mux（不限Vision），健康/预检探测明文80改https443 generate_204，预检https复核扩到全部Reality。商店检查更新装上不用重启手机。真机待验：冷启动、连日本电信02看流量与Play更新、健康不再反复刷新、旧WS节点连接。",
-      "sig": "oUJjOu9aY+OS/hB4/I0ICuNNpt6GynjU67NNnprYFxN0+uu25A7qyZ5bOz9nyZ5n6tH0MikmWWWOVIoAPTAmCA=="
+      "notes": "修吹雪日本电信02延迟90没数据：上一版误判Reality假修复，本版全协议不注入mux（WS+TLS/Reality/Vision/VMess等一律关，与测速预检同口径），分流补国内DoH443钉直连，预检https复核扩全部节点。商店检查更新装上不用重启手机。真机待验：冷启动、连日本电信02看流量与Play更新、旧节点连接、测速。",
+      "sig": "AFb8SHcAIOuM/mELouU7nUd3mhKd7SidMbnSS+xgkQc5bcsn5KlH5yQ77LJJ8ctHlw1UhEg4/qFA0iUlUSFsBQ=="
     },
     {
       "packageName": "com.xiaobai.island",
