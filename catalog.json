@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 120,
+  "catalogVersion": 121,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 141,
-      "versionName": "3.0.52",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.52/xiaobai-jiasu-v3.0.52.apk",
-      "sha256": "67e67fd0d8a0ee7d416ee68d91018a8b94fc3f6b674ca2d29cc2c6f45ca3a878",
+      "versionCode": 142,
+      "versionName": "3.0.53",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.53/xiaobai-jiasu-v3.0.53.apk",
+      "sha256": "20eac6f177f99daf6a96f61c0bbe4dbba2a6758e15c6ab493692de09cecb56e4",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "按boss定版去除所有伪装代码，以后主用吹雪机场：订阅不再二次拉取合并机场客户端参数、节点只用分享链接原始参数一套，伪装开关/状态行/双参数集测速兜底/后台验证全删，设置页网络区不再有伪装模式。旧节点存档自动兼容。商店检查更新装上不用重启手机。真机待验：冷启动、刷新吹雪订阅只拉一次、连Vision节点看流量、测速、旧节点连接。",
-      "sig": "MPA1JDqM62LCkvlq4Ml28o5JumNXY4FK2z3cD3O52mqCAweinU287GiLiDKGvCxXUtNEZC/QjwloLPID64J8Dw=="
+      "notes": "修吹雪电信类节点延迟90没数据：Reality节点一律不注入mux（不限Vision），健康/预检探测明文80改https443 generate_204，预检https复核扩到全部Reality。商店检查更新装上不用重启手机。真机待验：冷启动、连日本电信02看流量与Play更新、健康不再反复刷新、旧WS节点连接。",
+      "sig": "oUJjOu9aY+OS/hB4/I0ICuNNpt6GynjU67NNnprYFxN0+uu25A7qyZ5bOz9nyZ5n6tH0MikmWWWOVIoAPTAmCA=="
     },
     {
       "packageName": "com.xiaobai.island",
