@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 127,
+  "catalogVersion": 128,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -16,14 +16,14 @@
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
-      "versionCode": 84,
-      "versionName": "0.10.37",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.37/xiaobai-toolbox-v0.10.37.apk",
-      "sha256": "061489fc28f0cb5b6d9d4dac22c14af69473c366151d6d7449830d8a78b56557",
-      "size": 156941,
+      "versionCode": 85,
+      "versionName": "0.10.38",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.38/xiaobai-toolbox-v0.10.38.apk",
+      "sha256": "7f5ff79c5849c5d78d7884462b5128a243883325722713e233005b6208b7b46c",
+      "size": 161037,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
-      "notes": "去掉长按展开大卡，回到纯原生灵动岛：短按原生展开、岛上起手下拉小窗原生，长按不再弹出自绘大卡；触摸旁听整删，不拦截触摸。最多3条、未读保留、进App/下拉小窗视为已读、状态栏只留时间+VPN+电量不变。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root，挑方便时重启。真机待验。",
-      "sig": "uCX9OpUtX5bCaWtjqjDobk68zuocHAICFR0lyy97cRdRfrCmMN5mv6WpR3hsgNpn+GT9e5foAPkZu9G5cspnBw=="
+      "notes": "修抖音/快手播放时来消息不上岛（boss实测）：同App消息此前被已读判定抑制（刷视频不等于看私信），他App消息只小胶囊、全屏沉浸时不可见。本版抖音/快手前台时：自己的消息类通知（私信/聊天）放行上岛，点赞/营销仍不上；及时消息改浮窗先展开压过视频，展开后收小胶囊未读保留；平时仍小胶囊，最多3条、进App/下拉小窗已读、状态栏只留时间+VPN+电量不变。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root。真机待验：抖音/快手播放中他App消息上岛、抖音/快手私信上岛、平时小胶囊、冷启动。",
+      "sig": "oKKQMAs5chRJjIomvEg9bMSGzfqMmJ9LTSrMww1dMaV/5TLyp+m41mQDAWfQDiMOBgxEP0SzK4Oii1FO6FdOBA=="
     },
     {
       "packageName": "com.xiaobai.store",
