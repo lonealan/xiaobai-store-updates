@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 124,
+  "catalogVersion": 125,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 145,
-      "versionName": "3.0.56",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.56/xiaobai-jiasu-v3.0.56.apk",
-      "sha256": "1290374668b6a20e31f1c31926ee09d6ac86aaf4fd845f3bd85482a357f2d6c7",
+      "versionCode": 146,
+      "versionName": "3.0.57",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.57/xiaobai-jiasu-v3.0.57.apk",
+      "sha256": "74666f556512113050d06fec3502b3cf79ee4ada9681918615fb6b415759a97f",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修Play下载卡0%：v3.0.55域名形态Google QUIC阻断被IP形态UDP/443绕过（QUIC嗅探漏抓），落海外IP代理组经WS UDP封装黑洞。本版分流在国内直连组之后、海外IP代理组之前全阻UDP/443逼TCP回落，国内QUIC直连不受影响（与全局模式同口径）。商店检查更新不用重启手机。真机待验：冷启动、Play下载、旧节点、测速。",
-      "sig": "MQ/o6cLlukazNC6WWTBTMyu9+EdmaUMPLQsxkvuorgk6U8rdc5HEK2kGlht5O41vxxwpc1cfRjYwKGjknfzRDw=="
+      "notes": "修Play下载卡0%（连续两版QUIC阻断未好后改方向）：节点域名DNS与代理优先DNS共用1.1.1.1/8.8.8.8端点，钉直连死代理优先、去钉死节点解析鸡生蛋，健康探针三目标全败而测速活。本版端点分离：节点解析用1.1.1.1钉直连，代理优先DNS改8.8.8.8/9.9.9.9经节点，QUIC阻断保留。商店检查更新不用重启手机。真机待验：冷启动、Play取消重下、旧节点、测速。",
+      "sig": "XZ4NUjsXapPxMZW7vOIB+Z8e6ot5POLknEx1DQnAXL/Zpc0NDkaegLKfQ5YSQzgdt2ou4RQ6xohjpNkzaXVJCA=="
     },
     {
       "packageName": "com.xiaobai.island",
