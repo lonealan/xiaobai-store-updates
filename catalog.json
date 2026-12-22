@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 122,
+  "catalogVersion": 123,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 143,
-      "versionName": "3.0.54",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.54/xiaobai-jiasu-v3.0.54.apk",
-      "sha256": "a7e83e21ab67939141bca296dba06e3051edc2c7b552715b38fd96fa84382861",
+      "versionCode": 144,
+      "versionName": "3.0.55",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.55/xiaobai-jiasu-v3.0.55.apk",
+      "sha256": "c29cd4fcb8bb7bd7024349ba73047d52ca44e3d623a2770a94258ea375d74ce4",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修吹雪日本电信02延迟90没数据：上一版误判Reality假修复，本版全协议不注入mux（WS+TLS/Reality/Vision/VMess等一律关，与测速预检同口径），分流补国内DoH443钉直连，预检https复核扩全部节点。商店检查更新装上不用重启手机。真机待验：冷启动、连日本电信02看流量与Play更新、旧节点连接、测速。",
-      "sig": "AFb8SHcAIOuM/mELouU7nUd3mhKd7SidMbnSS+xgkQc5bcsn5KlH5yQ77LJJ8ctHlw1UhEg4/qFA0iUlUSFsBQ=="
+      "notes": "修Play下载不了：健康探测假阴性反复触发自动切换约50秒重启隧道打断下载，本版当前节点https复核通判假阴性保持连接不重启、真实流量在跑时探测失败不触发刷新、手动点选120秒保持窗；Google QUIC阻断逼TCP下载（WS节点UDP封装黑洞）；代理优先DNS加1.1.1.1独立回退。商店检查更新不用重启手机。真机待验：冷启动、Play下载、旧节点、测速、健康不再反复刷新。",
+      "sig": "w3aX6ER9Ve6ZcQeWSkcZ4e4xNJQj41ldwP2+m6zSGANKeXTgt8+FLmBKbLGyCgDE6JC9i0kp+wngSyne4xW1DA=="
     },
     {
       "packageName": "com.xiaobai.island",
