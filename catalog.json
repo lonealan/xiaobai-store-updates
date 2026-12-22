@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 126,
+  "catalogVersion": 127,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 147,
-      "versionName": "3.0.58",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.58/xiaobai-jiasu-v3.0.58.apk",
-      "sha256": "c24265612665c86827e1c79f37f73b84fccd15c23700d9a23b01cc1ff94db105",
+      "versionCode": 148,
+      "versionName": "3.0.59",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.59/xiaobai-jiasu-v3.0.59.apk",
+      "sha256": "5cdda16eb822c641ef1d85a1123f310ce22c7d127669bf697ef0d450a9d9c699",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修Play下载卡0%（v3.0.57端点分离后仍卡，天翼出方案）：节点域名DNS首条1.1.1.1 DoH直连在国内常被挡/挂起且污染一切fallback首位，电信WS节点生产健康全败而测速假活。本版节点解析改223 DoH/UDP优先、1.1.1.1降末位全skipFallback，proxy加双栈竞速（域名A+AAAA、底层无v6时先拨AAAA挂超时），全局DoH钉删8.8.8.8，健康日志加失败阶段。商店检查更新不用重启手机。真机待验：冷启动、电信02健康转通、Play取消重下、移联对照、测速。",
-      "sig": "bxtnSLenP1KL5XioN2CWC1P8rtDB34kbtPNH9Mc13E7+fInobZpijw6jTuZz2U2lcJNIHT/xFwfOUK44kB09CA=="
+      "notes": "修分流模式Play下载卡0%（全局正常、分流有问题，boss实测）：分流独有活层代理优先DoH经节点查询失败后落国内DNS答GGC缓存IP，被直连绕行挡在隧道外黑洞，连修多版无效。本版删代理优先DoH双条目换本地FakeDNS（Google/推送/心跳域名本地答假IP必进隧道走节点，国内域名照旧真答案绕行直连），分流关过期答案续命，分流proxy域名交节点解析。商店检查更新不用重启手机。真机待验：分流Play取消重下、健康探针、国内直连速度、冷启动。",
+      "sig": "D23ORWJO9EQNT89/eRu6yDsHrWEBTWdZ91LzADrqKgisnPgCp8Yr+q1ic2kNa3Oi3uJg4VjIehzAg805o3d4AQ=="
     },
     {
       "packageName": "com.xiaobai.island",
