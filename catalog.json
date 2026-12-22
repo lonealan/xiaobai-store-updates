@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 116,
+  "catalogVersion": 117,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 137,
-      "versionName": "3.0.48",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.48/xiaobai-jiasu-v3.0.48.apk",
-      "sha256": "4ba682e11c303506ac649d026e9072e1bd792ad237fb378981710094f50af576",
-      "size": 43191409,
+      "versionCode": 138,
+      "versionName": "3.0.49",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.49/xiaobai-jiasu-v3.0.49.apk",
+      "sha256": "2ce4a08237f9f2566bd1bc70ca5191de03d3c99fd28d86a24a3b3a77af159333",
+      "size": 43207793,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "修手动测速显示19/19后不自动结束：首轮测完后失败节点还要逐个串行复核（固定失败节点每轮拖一分多钟），界面又不显示复核进度。本版复核改4并发（首轮并发8/超时8秒不变，防限流误杀的复核保留），分组头显示复核进度，测完自动结束。真机待验。",
-      "sig": "y5SLRfN5TYJzSTtpfmJn10xJO4HTpcL7ToSDKQbyPHCcGIXmF5IrmQssJYyowZLKVPSzi43fVfmG3a7A8ItGDA=="
+      "notes": "东京诊断版（只加日志不改连接行为）：手动测速时记录核心实际拨号与TLS错误、节点字段对照，失败节点自动逐IP TLS探针+三URL对照。boss关隧道手动测速一次，等日志出现本批异步诊断全部完成后再发日志。真机待验。",
+      "sig": "18y+M9iCytHbxTt7DMv2fxB2ykRwANead4ppqUXbhLte5BatErWiDy95FiiVu3ZUoRzSFuxJrGkIQ3dxQQmEDw=="
     },
     {
       "packageName": "com.xiaobai.island",
