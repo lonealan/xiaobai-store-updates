@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 118,
+  "catalogVersion": 119,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 139,
-      "versionName": "3.0.50",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.50/xiaobai-jiasu-v3.0.50.apk",
-      "sha256": "5a07b53d170535c5b8976d85ad9f8af85a776c41d0894a98763b362788e5cbd4",
+      "versionCode": 140,
+      "versionName": "3.0.51",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.51/xiaobai-jiasu-v3.0.51.apk",
+      "sha256": "7bd4784e621819f22388f19cf3b2783d98d55af68bf8a32cedff81dade7a8f5e",
       "size": 43207793,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "订阅分组+连接修复：多订阅并存各自更新/编辑/删除，导入新订阅不覆盖旧订阅（同名异链接自动新分组），顶部刷新更新全部；健康探测改三目标任一通算活，修gstatic单一目标假阴性反复全量刷新抢并发。东京诊断日志保留，关隧道测速仍可发日志。真机待验：冷启动、两订阅并存、分组长按、连接后健康不再误报。",
-      "sig": "oRW/Z65Xq8/QFtOLczvb7LIst3hRYuIeVw3c44E5ZRRPNbabQlpEVUhCyckG7wOmk7J5wb6+uKjAb54w+dEtCA=="
+      "notes": "修新订阅Reality+Vision节点连接后没流量：测速90ms活、连接上下0B/s、App打不开，根因生产配置mux与xtls-rprx-vision不兼容，现仅Vision节点关mux，旧WS节点mux不变；候选预检明文探测失败时加https复核，防假阴性。商店检查更新装上不用重启手机。真机待验：冷启动、连新加坡移联01打开App看流量、旧节点连接、健康不再反复刷新。",
+      "sig": "RkGFlTi/o/dR4g1J2BkEvnT8UEt9vfQLbB1lzFKKm3xvTb4EGInj4BRQWo9Kqov4Lzz7Qhmt6LOlQgf2xX4QBg=="
     },
     {
       "packageName": "com.xiaobai.island",
