@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 117,
+  "catalogVersion": 118,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 138,
-      "versionName": "3.0.49",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.49/xiaobai-jiasu-v3.0.49.apk",
-      "sha256": "2ce4a08237f9f2566bd1bc70ca5191de03d3c99fd28d86a24a3b3a77af159333",
+      "versionCode": 139,
+      "versionName": "3.0.50",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.50/xiaobai-jiasu-v3.0.50.apk",
+      "sha256": "5a07b53d170535c5b8976d85ad9f8af85a776c41d0894a98763b362788e5cbd4",
       "size": 43207793,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "东京诊断版（只加日志不改连接行为）：手动测速时记录核心实际拨号与TLS错误、节点字段对照，失败节点自动逐IP TLS探针+三URL对照。boss关隧道手动测速一次，等日志出现本批异步诊断全部完成后再发日志。真机待验。",
-      "sig": "18y+M9iCytHbxTt7DMv2fxB2ykRwANead4ppqUXbhLte5BatErWiDy95FiiVu3ZUoRzSFuxJrGkIQ3dxQQmEDw=="
+      "notes": "订阅分组+连接修复：多订阅并存各自更新/编辑/删除，导入新订阅不覆盖旧订阅（同名异链接自动新分组），顶部刷新更新全部；健康探测改三目标任一通算活，修gstatic单一目标假阴性反复全量刷新抢并发。东京诊断日志保留，关隧道测速仍可发日志。真机待验：冷启动、两订阅并存、分组长按、连接后健康不再误报。",
+      "sig": "oRW/Z65Xq8/QFtOLczvb7LIst3hRYuIeVw3c44E5ZRRPNbabQlpEVUhCyckG7wOmk7J5wb6+uKjAb54w+dEtCA=="
     },
     {
       "packageName": "com.xiaobai.island",
