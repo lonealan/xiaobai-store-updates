@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 129,
+  "catalogVersion": 130,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -52,14 +52,14 @@
     {
       "packageName": "com.xiaobai.pitchtrainer",
       "name": "音准练习",
-      "versionCode": 3,
-      "versionName": "0.2.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.2.0/xiaobai-pitch-trainer-v0.2.0.apk",
-      "sha256": "10610ae002fac7c38046051e4dc0633fbdc036f5f434ea14e05d68992e335181",
+      "versionCode": 4,
+      "versionName": "0.2.1",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.2.1/xiaobai-pitch-trainer-v0.2.1.apk",
+      "sha256": "7eaaf99927219b5c27bcabee564a87c676869fa10b7668fd0ecfadc116fc0741",
       "size": 33263,
       "certSha256": "7693d53402b44be7b38809bb440dcf0c6e84bf47a010dac9504a5e3c7dd9fe75",
-      "notes": "新上架：音准练习。标准音Do到高Do同音量播放；跟唱检测实时显示准/偏高/偏低和偏差音分；听音辨高低；旋律跟唱（阶梯上行/小星星/欢乐颂）带节拍、预备拍和逐音总评。只用麦克风权限，无联网无广告。真机待验：标准音出声、跟唱判定、旋律节奏手感。",
-      "sig": "H9rNH0J7wsknOZLpjmw6nqYMwffMt57fyQkT4Ev8haQAlDAnKRZ3kKe/FGrBEcX8gbEIYuV3hh0xA1jXweNSBQ=="
+      "notes": "0.2.1：旋律跟唱等待改到10秒内（示范快速一遍+2拍预备，播放超时不再换配置重播整音）；修复阶梯上行/导唱音按钮文字截断。真机待验：等待时长、按钮完整显示、跟唱判定。",
+      "sig": "4hk5QWznXkLXibndyQn0t2ag1GDbU2bIdb5NsczlXdnE/GSFlStHIny95RLcrjOGadS5H5YeB+SE3ZriBkLeAQ=="
     }
   ]
 }
