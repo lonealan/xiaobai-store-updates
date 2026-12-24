@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 128,
+  "catalogVersion": 129,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -48,6 +48,18 @@
       "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
       "notes": "已知问题全修：删冷启动假对话；旋转/切深色输入与历史不丢；检索只对题干知识点打分、讲解优先（一元二次方程怎么解命中4969降到393、top为求根公式讲解）；模型导入结构校验+失败清理临时文件；OCR采样解码+EXIF方向。推理引擎仍未打包，导入不等于已能推理。",
       "sig": "NiGDnmmfzcMq1dQ7HmCH66u882WcQOsMUXh8vhe1EsbxKkE3iyeAcE4tSr8O+Po0LLar/1iIMOGwegsY/HVdBg=="
+    },
+    {
+      "packageName": "com.xiaobai.pitchtrainer",
+      "name": "音准练习",
+      "versionCode": 3,
+      "versionName": "0.2.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.2.0/xiaobai-pitch-trainer-v0.2.0.apk",
+      "sha256": "10610ae002fac7c38046051e4dc0633fbdc036f5f434ea14e05d68992e335181",
+      "size": 33263,
+      "certSha256": "7693d53402b44be7b38809bb440dcf0c6e84bf47a010dac9504a5e3c7dd9fe75",
+      "notes": "新上架：音准练习。标准音Do到高Do同音量播放；跟唱检测实时显示准/偏高/偏低和偏差音分；听音辨高低；旋律跟唱（阶梯上行/小星星/欢乐颂）带节拍、预备拍和逐音总评。只用麦克风权限，无联网无广告。真机待验：标准音出声、跟唱判定、旋律节奏手感。",
+      "sig": "H9rNH0J7wsknOZLpjmw6nqYMwffMt57fyQkT4Ev8haQAlDAnKRZ3kKe/FGrBEcX8gbEIYuV3hh0xA1jXweNSBQ=="
     }
   ]
 }
