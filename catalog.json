@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 132,
+  "catalogVersion": 133,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -52,14 +52,14 @@
     {
       "packageName": "com.xiaobai.pitchtrainer",
       "name": "音准练习",
-      "versionCode": 5,
-      "versionName": "0.2.2",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.2.2/xiaobai-pitch-trainer-v0.2.2.apk",
-      "sha256": "431e0efa08af24796f5c3953be56b537558ff9949234a6ba1a81c74abf52eaf9",
-      "size": 37359,
+      "versionCode": 6,
+      "versionName": "0.3.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.3.0/xiaobai-pitch-trainer-v0.3.0.apk",
+      "sha256": "6dc9a7ee6028573a5a215140f2e80f8d126628db4ab88ce095f7636b8bb4f5dc",
+      "size": 41455,
       "certSha256": "7693d53402b44be7b38809bb440dcf0c6e84bf47a010dac9504a5e3c7dd9fe75",
-      "notes": "0.2.2：修复唱完点再唱一遍示范音有概率不响（示范+预备拍整段预渲染一次播放、不再迟到跳音，上一轮残留节拍/导唱线程代次取消，播放超时判别收紧）。真机待验：连续再唱示范是否每轮都响。",
-      "sig": "qAICeSfywfAxOXl4q2ESvWlcOQ1xp979XLPnTjCX/UESCK3cpCzS9ZaXXhOGnIdvHYyxm/yNfvYEr0Um1RNtCg=="
+      "notes": "0.3.0：新增《来生缘》副歌跟唱打分（生生世世…痛苦…失去你），按刘德华原唱音高节奏（1=G，68BPM）逐字对齐歌词、逐音报偏差音分；新增原速档，选来生缘自动原速；示范整段快速播完总等待10秒内，示范是合成音不是原唱录音。真机待验。",
+      "sig": "jss6j+twE56+jpvBpNwdgVXi2b0u7nDMfe7pkYeinNaVraeHvLRL9GQo47IivhRgT6tbPhR5arpRZOquCef+DQ=="
     }
   ]
 }
