@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 135,
+  "catalogVersion": 136,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 149,
-      "versionName": "3.0.60",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.60/xiaobai-jiasu-v3.0.60.apk",
-      "sha256": "dd1c7b0010405b637ccfda5ff07d3b602099a28dbc64443b9a16a5d25880258b",
+      "versionCode": 150,
+      "versionName": "3.0.61",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.61/xiaobai-jiasu-v3.0.61.apk",
+      "sha256": "d66a07c3ef1b3cd708bb2cc0e2bd9a5ba8e879df7575d2664a061fd4f7bd37a4",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.60：所有节点页节点行精简——节点名字体小一档，协议名（VLESS等）移到节点名同一行，去掉下面域名:端口详情与分组名；剩余流量/距离下次重置剩余/套餐到期三项信息节点不显示协议。真机待验。",
-      "sig": "LOSjgFUgVaTqSEmX+XSq0iWz+Rzyicox/OSuiiW3F9fREozMipL/l7mGBZF2ClAyu9iNU1zIKrFozYvZZifEDA=="
+      "notes": "3.0.61：修复自动测速把套餐到期等订阅信息条目选为当前节点——信息条目不再参与测速/自动选线/故障切换，手动点选无动作，存量选中自动切真节点。新增自动测速/自动选线开关（配置页-网络，默认开）：关掉后不自动测速、不自动选线、故障不自动切换，手选节点保持不动，手动测速不受影响。真机待验。",
+      "sig": "/Jx5Rk+OxJDnRsZ9p8xccF4CtKfkggKsubNoD+s7kWEenNsvg2z2ab+ThoPu4vs7eFc+aFwpg6r2WQcgwqDyDg=="
     },
     {
       "packageName": "com.xiaobai.island",
