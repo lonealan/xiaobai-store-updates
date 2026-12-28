@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 136,
+  "catalogVersion": 137,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -36,18 +36,6 @@
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
       "notes": "商店清单拉取加固：等全部更新源返回再取最高版，旧镜像先到不再截断新清单；源滞后/版本异常在界面明示；清单版本异常大跳幅不落盘。覆盖装后检查更新应看到工具箱0.10.35。",
       "sig": "1jueqK0CHhB7bQsops4WBRiePaynqtFyoO397VnMF82G2yeuOWZWdkxLJD2ML7KlaFm4ur0alCcBpo2cdHGUDQ=="
-    },
-    {
-      "packageName": "com.xiaobai.localai",
-      "name": "龙小筱",
-      "versionCode": 8,
-      "versionName": "0.2.6",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/longxiaoxiao-v0.2.6/longxiaoxiao-v0.2.6.apk",
-      "sha256": "d30d436a4418ff7c4fa1226036a4947f9e42ecb9f5a4c118ddb154a436175876",
-      "size": 40281499,
-      "certSha256": "0482c998dc859125cfe6ac6c150f4cd0ac5d7806922b79df0475922b655aaae7",
-      "notes": "已知问题全修：删冷启动假对话；旋转/切深色输入与历史不丢；检索只对题干知识点打分、讲解优先（一元二次方程怎么解命中4969降到393、top为求根公式讲解）；模型导入结构校验+失败清理临时文件；OCR采样解码+EXIF方向。推理引擎仍未打包，导入不等于已能推理。",
-      "sig": "NiGDnmmfzcMq1dQ7HmCH66u882WcQOsMUXh8vhe1EsbxKkE3iyeAcE4tSr8O+Po0LLar/1iIMOGwegsY/HVdBg=="
     },
     {
       "packageName": "com.xiaobai.pitchtrainer",
