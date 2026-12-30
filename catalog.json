@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 137,
+  "catalogVersion": 138,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 150,
-      "versionName": "3.0.61",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.61/xiaobai-jiasu-v3.0.61.apk",
-      "sha256": "d66a07c3ef1b3cd708bb2cc0e2bd9a5ba8e879df7575d2664a061fd4f7bd37a4",
+      "versionCode": 151,
+      "versionName": "3.0.62",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.62/xiaobai-jiasu-v3.0.62.apk",
+      "sha256": "6264144d7ea4cd6b442591a13e40d92fc90bd6e05ab58783cf6994251ab60e0f",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.61：修复自动测速把套餐到期等订阅信息条目选为当前节点——信息条目不再参与测速/自动选线/故障切换，手动点选无动作，存量选中自动切真节点。新增自动测速/自动选线开关（配置页-网络，默认开）：关掉后不自动测速、不自动选线、故障不自动切换，手选节点保持不动，手动测速不受影响。真机待验。",
-      "sig": "/Jx5Rk+OxJDnRsZ9p8xccF4CtKfkggKsubNoD+s7kWEenNsvg2z2ab+ThoPu4vs7eFc+aFwpg6r2WQcgwqDyDg=="
+      "notes": "3.0.62：修复 WiFi 切 5G 后节点测速正常但连不上（生产探测 TLS 超时、换节点重启不愈）——删除生产出站 TCP FastOpen 活层与已证活的预检路径对齐；承载网切换（WiFi/移动）时清节点解析缓存并自动重启隧道按新网重建（60秒冷却防横跳）。真机待验：切网后 Muse 是否恢复。",
+      "sig": "vWaUtWUqNaiJsPH8MwSSMMI0RqjiAb9BQ/jxPCf5aXgYyQfey97uYj+184YAN6shazGKAT50KPoIWaJr3rNSBw=="
     },
     {
       "packageName": "com.xiaobai.island",
