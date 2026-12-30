@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 141,
+  "catalogVersion": 142,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -40,14 +40,14 @@
     {
       "packageName": "com.xiaobai.pitchtrainer",
       "name": "音准练习",
-      "versionCode": 8,
-      "versionName": "0.3.2",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.3.2/xiaobai-pitch-trainer-v0.3.2.apk",
-      "sha256": "fb88ecff3e5cade53574445dbbd30b12286aac1b5aaa479dbd7367907246b61d",
-      "size": 53743,
+      "versionCode": 9,
+      "versionName": "0.4.0",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.4.0/xiaobai-pitch-trainer-v0.4.0.apk",
+      "sha256": "424188cb48be7c01bdc6398512e530ae233c298a84196020929c0ab05e2906e5",
+      "size": 61935,
       "certSha256": "7693d53402b44be7b38809bb440dcf0c6e84bf47a010dac9504a5e3c7dd9fe75",
-      "notes": "0.3.2：新增逐字时长检测（全部曲目）——唱满/没唱满几成/拖过头/抢拍/没唱，汇总统计，一字多音按音节判；戴耳机测最准，外放伴奏串麦会偏。新增《红尘客栈》开头两句（天涯的尽头是风沙，红尘的故事叫牵挂），原调C、原速♩=90，挂是一拍后休止两拍，伴奏C-Am-F-G。真机待验。",
-      "sig": "jTRix0AnVnxMzFn8TBFxeMlzLN/e07rD+yo5Ld1+LzR1VbmI0ZcFa0gpeYUfUjf1eTvsxrurRzGwEuxvg3H5Bw=="
+      "notes": "0.4.0：全民K歌式独立唱歌页——主页选曲/速度/伴奏/导唱，点进入唱歌页进独立全屏页：音高横条轨道（横条长=时值、纵位=音高，圆点+轨迹跟唱，准青/偏高红/偏低黄）、滚动歌词逐字变色、底部大红圆开始演唱+进度条、结果逐字评分。示范可跳过、伴奏定调、暂停/取消/逐字时长判定不变。真机待验：独立页、轨道滚动、圆点贴横条、歌词滚动、暂停取消再唱、冷启动。",
+      "sig": "rlVzcmtIU1bbb5iFurqmTC4TAxSPd1Y3iRmxN00SHwaRYmQA23xlwC1bgIJd9ZdNRVt/d6DkovoHYTRIMsX9DA=="
     }
   ]
 }
