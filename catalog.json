@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 139,
+  "catalogVersion": 140,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 152,
-      "versionName": "3.0.63",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.63/xiaobai-jiasu-v3.0.63.apk",
-      "sha256": "0bf8e545ed78c11764d6bc758dd4d2558845fb1f8e678c57710f555d49d2a6e8",
+      "versionCode": 153,
+      "versionName": "3.0.64",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.64/xiaobai-jiasu-v3.0.64.apk",
+      "sha256": "1a64776f8c977639ee83d31180216987896619259a0b792e013b471bf07004ea",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.63：修复分流规则热更新后分流炸、不重装不恢复——停用规则热更新信任与下载，恒用 APK 内置资产版规则（等于重装状态），覆盖装启动自动清除热更新状态文件并作废直连绕行缓存，不用清数据不用重装。规则此后随 App 版本更新。真机待验：覆盖装后分流是否恢复。",
-      "sig": "cjFojVdPZ2DPQ4IqtL6LzAA9hQB+S1SrNQS8mgOCaM5ozoC+/PnfBfqDdAAMxE0ISAF+dlieiHERLPwCLeC0Aw=="
+      "notes": "3.0.64：解决直连绕行下 Play 下载卡住——下载主机真 IP（国内 GGC 缓存）被绕行排除段挡在隧道外，域名规则看不见。本版 root 按 UID 把 Play/GMS 强制入隧道嗅探分流，其余 App 国内直连绕行口径不变；未 root/授权失败自动降级保持绕行不断网。真机待验：开回直连绕行、分流下载越过原卡点。",
+      "sig": "wU7irX3cjTkzgKRPJekZlOXtpgrnxw+gZHkiKhqRInclx8ndHBKsSrFqnBHH8j27dkm7rjIW4RoThePwYA5/Ag=="
     },
     {
       "packageName": "com.xiaobai.island",
