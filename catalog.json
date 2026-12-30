@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 138,
+  "catalogVersion": 139,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 151,
-      "versionName": "3.0.62",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.62/xiaobai-jiasu-v3.0.62.apk",
-      "sha256": "6264144d7ea4cd6b442591a13e40d92fc90bd6e05ab58783cf6994251ab60e0f",
+      "versionCode": 152,
+      "versionName": "3.0.63",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.63/xiaobai-jiasu-v3.0.63.apk",
+      "sha256": "0bf8e545ed78c11764d6bc758dd4d2558845fb1f8e678c57710f555d49d2a6e8",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.62：修复 WiFi 切 5G 后节点测速正常但连不上（生产探测 TLS 超时、换节点重启不愈）——删除生产出站 TCP FastOpen 活层与已证活的预检路径对齐；承载网切换（WiFi/移动）时清节点解析缓存并自动重启隧道按新网重建（60秒冷却防横跳）。真机待验：切网后 Muse 是否恢复。",
-      "sig": "vWaUtWUqNaiJsPH8MwSSMMI0RqjiAb9BQ/jxPCf5aXgYyQfey97uYj+184YAN6shazGKAT50KPoIWaJr3rNSBw=="
+      "notes": "3.0.63：修复分流规则热更新后分流炸、不重装不恢复——停用规则热更新信任与下载，恒用 APK 内置资产版规则（等于重装状态），覆盖装启动自动清除热更新状态文件并作废直连绕行缓存，不用清数据不用重装。规则此后随 App 版本更新。真机待验：覆盖装后分流是否恢复。",
+      "sig": "cjFojVdPZ2DPQ4IqtL6LzAA9hQB+S1SrNQS8mgOCaM5ozoC+/PnfBfqDdAAMxE0ISAF+dlieiHERLPwCLeC0Aw=="
     },
     {
       "packageName": "com.xiaobai.island",
