@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 152,
+  "catalogVersion": 153,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 165,
-      "versionName": "3.0.76",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.76/xiaobai-jiasu-v3.0.76.apk",
-      "sha256": "1f97e7e003fa6def0ff993f35bb82d0391f9839f7710eb7859baa0a3f99f8d69",
+      "versionCode": 166,
+      "versionName": "3.0.77",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.77/xiaobai-jiasu-v3.0.77.apk",
+      "sha256": "d6e3900be6d060d8d1fe20d3ddca7b780178f71e6960ad41cfd734fb45699f0a",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.76 scrollbar removed on all pages, traffic unit truncation fixed, bottom whitespace tightened, fonts one step smaller. UI only, network unchanged. Device unverified; WiFi to 5G split still unverified.",
-      "sig": "kTpehURhdk/wT8zPLOn3EnKLEXW+5xF8+wZnmqwJNCmCJZr8frh0FlSbeTvXNu40fi955JJOtGfzpfn3qnCHBg=="
+      "notes": "3.0.77 fix status card stretched to full screen (weight spacer + fillViewport). UI only, network unchanged. Device unverified; WiFi to 5G split still unverified.",
+      "sig": "uc/G7Umahaqmb7nCCcyU0zwPg6Ig99pUtQKhcKOPpSkz1zUiPIenTxpkpI7U/ysGJUHAnzAqnfCcEELwvY31CA=="
     },
     {
       "packageName": "com.xiaobai.island",
