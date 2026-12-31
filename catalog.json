@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 151,
+  "catalogVersion": 152,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 164,
-      "versionName": "3.0.75",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.75/xiaobai-jiasu-v3.0.75.apk",
-      "sha256": "1b1a26185223cb418bffdbaf80678cf8625efbf6c35e679d69f9c36279bce204",
+      "versionCode": 165,
+      "versionName": "3.0.76",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.76/xiaobai-jiasu-v3.0.76.apk",
+      "sha256": "1f97e7e003fa6def0ff993f35bb82d0391f9839f7710eb7859baa0a3f99f8d69",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.75 UI layout redesign v3b: status card, rate card removed (realtime rate in traffic card), dedup entries, policy segment + node quick list, config rows unified. UI only, network unchanged. Device unverified; WiFi to 5G split still unverified.",
-      "sig": "wj9Frx5qMBFUb/W68ExLbHVloeYluUr/AT7fYHvm+eNsgbeBxFZ/ODIWbQNkaHC9N6OSSbDl7EtxYjjHs639Cg=="
+      "notes": "3.0.76 scrollbar removed on all pages, traffic unit truncation fixed, bottom whitespace tightened, fonts one step smaller. UI only, network unchanged. Device unverified; WiFi to 5G split still unverified.",
+      "sig": "kTpehURhdk/wT8zPLOn3EnKLEXW+5xF8+wZnmqwJNCmCJZr8frh0FlSbeTvXNu40fi955JJOtGfzpfn3qnCHBg=="
     },
     {
       "packageName": "com.xiaobai.island",
