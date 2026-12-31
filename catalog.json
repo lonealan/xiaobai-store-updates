@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 158,
+  "catalogVersion": 159,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小筱守护",
-      "versionCode": 169,
-      "versionName": "3.0.80",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.80/xiaoxiao-shouhu-v3.0.80.apk",
-      "sha256": "7b0e6f882f61ccf489f8df0e361778022d41e0219398cbea016dbfc7e353b654",
-      "size": 43207793,
+      "versionCode": 170,
+      "versionName": "3.0.81",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.81/xiaoxiao-shouhu-v3.0.81.apk",
+      "sha256": "1793da0fa7ea478128d8d130f6380926343b174b18100233f5cc8899e1a92eeb",
+      "size": 43342961,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.80 rename only: Xiaoxiao Shouhu (supersedes 3.0.79 Xiaoxiao accelerator name); package unchanged, overlay install keeps data; delay-refresh hang fix from 3.0.79 retained; icon unchanged this version. Device unverified.",
-      "sig": "T1WHzPSENUAsonCaE9jlhnmosMlLGa8jiZuYLzSEeL19Y8WNurpR01OFw5FbD7JwVOl+qKXZ/CNlEPPHwmjaCw=="
+      "notes": "3.0.81 icon only: owner-approved pink-white shield icon (white background, light-pink shield, pink-white sphere, white arrows); name Xiaoxiao Shouhu and all functions unchanged; package unchanged, overlay install keeps data. Device unverified.",
+      "sig": "q99F/IGSmTraRu+sD2uBH+HEzOhUwdsWarpIGNxQN8QfHo0PgQSBJrw/oTy5sRnizCb32W4T0i5YWppIXXqnCg=="
     },
     {
       "packageName": "com.xiaobai.island",
