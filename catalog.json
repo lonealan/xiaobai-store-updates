@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 157,
+  "catalogVersion": 158,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
-      "name": "小筱加速器",
-      "versionCode": 168,
-      "versionName": "3.0.79",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.79/xiaobai-jiasu-v3.0.79.apk",
-      "sha256": "cdff3450122c8b73b5804910feb5dcf21f814b8bc346f44cdbacc81bf43b7c5e",
+      "name": "小筱守护",
+      "versionCode": 169,
+      "versionName": "3.0.80",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.80/xiaoxiao-shouhu-v3.0.80.apk",
+      "sha256": "7b0e6f882f61ccf489f8df0e361778022d41e0219398cbea016dbfc7e353b654",
       "size": 43207793,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.79 rename to Xiaoxiao accelerator; fix background auto delay refresh hanging (auto batch overall cap 120s/90s, manual preempts auto batch and queues, sample budget stop, diag waits batch idle); info entries no latency shown, subscription header fallback from info entries. Device unverified.",
-      "sig": "toIs3A2X6XBM3dcv11d7/5+U/dQ9C1hccD8CLD38ZaY7lhx7OneYvYWhhO0m8Rjro3GSRFVnYzhoiZ/7UStXAw=="
+      "notes": "3.0.80 rename only: Xiaoxiao Shouhu (supersedes 3.0.79 Xiaoxiao accelerator name); package unchanged, overlay install keeps data; delay-refresh hang fix from 3.0.79 retained; icon unchanged this version. Device unverified.",
+      "sig": "T1WHzPSENUAsonCaE9jlhnmosMlLGa8jiZuYLzSEeL19Y8WNurpR01OFw5FbD7JwVOl+qKXZ/CNlEPPHwmjaCw=="
     },
     {
       "packageName": "com.xiaobai.island",
