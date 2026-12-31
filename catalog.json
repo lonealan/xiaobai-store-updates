@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 155,
+  "catalogVersion": 156,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 14,
-      "versionName": "0.3.8",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.8/xiaobai-store-v0.3.8.apk",
-      "sha256": "5fd48895693206d69de2d5e10c8c61466a5e470e6acf0ae2a7df3e1d6ac67093",
+      "versionCode": 15,
+      "versionName": "0.3.9",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.9/xiaobai-store-v0.3.9.apk",
+      "sha256": "24e589eb85af6b7966541f480fe037c7332e2880da8e71c1ec2049931d11daa9",
       "size": 49915,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "0.3.8 UI unified with accelerator: transparent glass cards, iOS colors, orange title, smaller fonts, no scrollbar; hint texts removed. Device unverified.",
-      "sig": "FbstIX4spWzH9PLBsb6I51wCUEkGjGUgrQdqBvpJFyXx62eiqZT+Dd+zTWmUKGm0qklWbC7T6fouAG8pcItPDQ=="
+      "notes": "0.3.9 fix card text truncation on device: narrower 88dp button, version/desc shrink-to-fit by measured width, self card no placeholder. Device unverified.",
+      "sig": "3BdOv9C3/cVQ0qxezP8J3loWGBtc/yzKltb2xZbJWrDQYTt1yW8KX7YkqToJlotfrjR28dL0AeTRqlS+vYfnCg=="
     },
     {
       "packageName": "com.xiaobai.pitchtrainer",
