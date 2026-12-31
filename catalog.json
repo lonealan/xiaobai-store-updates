@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 143,
+  "catalogVersion": 144,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 156,
-      "versionName": "3.0.67",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.67/xiaobai-jiasu-v3.0.67.apk",
-      "sha256": "b544c3222172aeaf442f03bf3ce0659da8f5b063cfb1b2ad8e7b445b1c425caf",
+      "versionCode": 157,
+      "versionName": "3.0.68",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.68/xiaobai-jiasu-v3.0.68.apk",
+      "sha256": "caeea5a44b784ea90f7fb756b300159d620568b511540270ffd098eac83f12d1",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.67：UI液态玻璃通透加强+iOS系统色配色——静止底板/胶囊tint大幅降低、磨砂饱和提升，dock折射/色散/边缘高光/顶部镜面加强，内容透出、胶囊边缘弯字看得见；配色全换iOS系统色（浅#F2F2F7/深纯黑、accent#007AFF），速率卡去渐变。静止零帧、后台功耗无新增。真机待验：静止通透、按压滑动折射、浅深色、冷启动。",
-      "sig": "AJMLFmtoTlozjSBaj3YSBFc3fnDwlJw5kKZd+xsIXgTXlZV83VML45sARUnGptUJewavVmoSiBGY0e9qYhrMCQ=="
+      "notes": "3.0.68 dock+cards glass strong unified, device unverified",
+      "sig": "U8VG4Z1uKTDfJGVCI3NGvwfVejf+JXgGxdU0XKtIt08T7LRDXYtK6lFhdottaRP8XJ06+hmCi1WWk4De64FoAg=="
     },
     {
       "packageName": "com.xiaobai.island",
