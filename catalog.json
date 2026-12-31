@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 153,
+  "catalogVersion": 154,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 166,
-      "versionName": "3.0.77",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.77/xiaobai-jiasu-v3.0.77.apk",
-      "sha256": "d6e3900be6d060d8d1fe20d3ddca7b780178f71e6960ad41cfd734fb45699f0a",
+      "versionCode": 167,
+      "versionName": "3.0.78",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.78/xiaobai-jiasu-v3.0.78.apk",
+      "sha256": "e2671df71731dbd0fed42c3cdbe8394b31bcb36ebdc541d3c2ceffce5cb16def",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.77 fix status card stretched to full screen (weight spacer + fillViewport). UI only, network unchanged. Device unverified; WiFi to 5G split still unverified.",
-      "sig": "uc/G7Umahaqmb7nCCcyU0zwPg6Ig99pUtQKhcKOPpSkz1zUiPIenTxpkpI7U/ysGJUHAnzAqnfCcEELwvY31CA=="
+      "notes": "3.0.78 fix manual WiFi off auto-closing VPN switch: network-switch grace wait for validated carrier, start-failure backoff retry while desired, switch reflects desired state. Device unverified.",
+      "sig": "YcsKnObwJ26ncIIChTNDUY8uVvuaxIk0JmC5bb2QkrSMxzD+4F1EP4T649BxFpWywBrurMmOqquuwob42oQXBA=="
     },
     {
       "packageName": "com.xiaobai.island",
