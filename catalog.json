@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 145,
+  "catalogVersion": 146,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 158,
-      "versionName": "3.0.69",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.69/xiaobai-jiasu-v3.0.69.apk",
-      "sha256": "c0cac60636aaff4f37a70af0c2de5660eefacc55e8be8e6a6050b1c5712d9b76",
+      "versionCode": 159,
+      "versionName": "3.0.70",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.70/xiaobai-jiasu-v3.0.70.apk",
+      "sha256": "b1d027174f02f7ed8ffe71a2d424a8dd86d78b41122cf06b1241d5baa60e1979",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.69 transparent glass no metal paint, device unverified",
-      "sig": "MAdaPE8RD1HOEUyqupnOrFpkzurmWDsHCO32CWw9p0LFMikSYj7amLRTmGmzAu/XBo0gzgSBi1spSh8W06LiCA=="
+      "notes": "3.0.70 dock pressed pill transparent glass, device unverified",
+      "sig": "8xWYqCBctD8o569MG/37uq/izkxolIwYstL75PcwmLrCu8X6TLHbPOqdLqZG0SAa2m+07+hcH4yFRSKUBNDJBw=="
     },
     {
       "packageName": "com.xiaobai.island",
