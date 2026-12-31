@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 154,
+  "catalogVersion": 155,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小白商店",
-      "versionCode": 13,
-      "versionName": "0.3.7",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.7/xiaobai-store-v0.3.7.apk",
-      "sha256": "24688cb57c8b78d9fff1cd158aecd63072b1513578ddea27b765a62dac03c380",
+      "versionCode": 14,
+      "versionName": "0.3.8",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.8/xiaobai-store-v0.3.8.apk",
+      "sha256": "5fd48895693206d69de2d5e10c8c61466a5e470e6acf0ae2a7df3e1d6ac67093",
       "size": 49915,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "0.3.7：龙小筱已下架转私有，商店不再显示它的卡——此前已知列表硬编码含龙小筱，清单里没有也画待检查/等待清单占位卡。本版已知列表换音准练习，清单已加载时不在清单的软件不画占位，旧缓存清单里的下架条目也过滤不复活。真机待验：覆盖装后龙小筱卡消失、其余四卡正常。",
-      "sig": "1P1VYbdOv84nXT9PjJvLl/9kG+nYqfSSU/D6He7U4rm7zd2lTi6exDqnUiQMHKXzXN4t9JjqNF0IMg34yPcFBw=="
+      "notes": "0.3.8 UI unified with accelerator: transparent glass cards, iOS colors, orange title, smaller fonts, no scrollbar; hint texts removed. Device unverified.",
+      "sig": "FbstIX4spWzH9PLBsb6I51wCUEkGjGUgrQdqBvpJFyXx62eiqZT+Dd+zTWmUKGm0qklWbC7T6fouAG8pcItPDQ=="
     },
     {
       "packageName": "com.xiaobai.pitchtrainer",
