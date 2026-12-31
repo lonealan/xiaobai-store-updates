@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 156,
+  "catalogVersion": 157,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
-      "name": "小白加速",
-      "versionCode": 167,
-      "versionName": "3.0.78",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.78/xiaobai-jiasu-v3.0.78.apk",
-      "sha256": "e2671df71731dbd0fed42c3cdbe8394b31bcb36ebdc541d3c2ceffce5cb16def",
-      "size": 43191409,
+      "name": "小筱加速器",
+      "versionCode": 168,
+      "versionName": "3.0.79",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.79/xiaobai-jiasu-v3.0.79.apk",
+      "sha256": "cdff3450122c8b73b5804910feb5dcf21f814b8bc346f44cdbacc81bf43b7c5e",
+      "size": 43207793,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.78 fix manual WiFi off auto-closing VPN switch: network-switch grace wait for validated carrier, start-failure backoff retry while desired, switch reflects desired state. Device unverified.",
-      "sig": "YcsKnObwJ26ncIIChTNDUY8uVvuaxIk0JmC5bb2QkrSMxzD+4F1EP4T649BxFpWywBrurMmOqquuwob42oQXBA=="
+      "notes": "3.0.79 rename to Xiaoxiao accelerator; fix background auto delay refresh hanging (auto batch overall cap 120s/90s, manual preempts auto batch and queues, sample budget stop, diag waits batch idle); info entries no latency shown, subscription header fallback from info entries. Device unverified.",
+      "sig": "toIs3A2X6XBM3dcv11d7/5+U/dQ9C1hccD8CLD38ZaY7lhx7OneYvYWhhO0m8Rjro3GSRFVnYzhoiZ/7UStXAw=="
     },
     {
       "packageName": "com.xiaobai.island",
