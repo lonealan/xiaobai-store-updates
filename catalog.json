@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 150,
+  "catalogVersion": 151,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小白加速",
-      "versionCode": 163,
-      "versionName": "3.0.74",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.74/xiaobai-jiasu-v3.0.74.apk",
-      "sha256": "02fb2f609259e189c6e3f1ebf73c8181ebff5d766fc5669db02dfcad29cec43f",
+      "versionCode": 164,
+      "versionName": "3.0.75",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/jiasu-v3.0.75/xiaobai-jiasu-v3.0.75.apk",
+      "sha256": "1b1a26185223cb418bffdbaf80678cf8625efbf6c35e679d69f9c36279bce204",
       "size": 43191409,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.74 delete rule auto-update, fix split AsIs node dial (global ok split timeout), device unverified",
-      "sig": "Rk6FnNA1eq1fnfCSQIjkMGLnVsE6ZNOwZI0drk/Qs1WDfHSC0JWv08hJCXac2cl9hb6IS9j7m2mRcxYVF5c2Cw=="
+      "notes": "3.0.75 UI layout redesign v3b: status card, rate card removed (realtime rate in traffic card), dedup entries, policy segment + node quick list, config rows unified. UI only, network unchanged. Device unverified; WiFi to 5G split still unverified.",
+      "sig": "wj9Frx5qMBFUb/W68ExLbHVloeYluUr/AT7fYHvm+eNsgbeBxFZ/ODIWbQNkaHC9N6OSSbDl7EtxYjjHs639Cg=="
     },
     {
       "packageName": "com.xiaobai.island",
