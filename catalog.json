@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 159,
+  "catalogVersion": 160,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -27,15 +27,15 @@
     },
     {
       "packageName": "com.xiaobai.store",
-      "name": "小白商店",
-      "versionCode": 15,
-      "versionName": "0.3.9",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.9/xiaobai-store-v0.3.9.apk",
-      "sha256": "24e589eb85af6b7966541f480fe037c7332e2880da8e71c1ec2049931d11daa9",
-      "size": 49915,
+      "name": "小筱商店",
+      "versionCode": 16,
+      "versionName": "0.3.10",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.10/xiaoxiao-store-v0.3.10.apk",
+      "sha256": "3f2f143c2abce9fa4b21c2d369bc1f1782adada36c5b50ace35326723f1d9f13",
+      "size": 177755,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "0.3.9 fix card text truncation on device: narrower 88dp button, version/desc shrink-to-fit by measured width, self card no placeholder. Device unverified.",
-      "sig": "3BdOv9C3/cVQ0qxezP8J3loWGBtc/yzKltb2xZbJWrDQYTt1yW8KX7YkqToJlotfrjR28dL0AeTRqlS+vYfnCg=="
+      "notes": "0.3.10 rename to Xiaoxiao Store with owner-approved HD icon (gradient bag, four tiles); known-list placeholder for Shouhu renamed too; functions and glass UI unchanged; package unchanged, overlay install keeps data. Device unverified.",
+      "sig": "9n4t64tRgth0AOTbkzqK4GI6jY5udvj355fw2oKzSOkOgytZK8H5CZC2Ri0JSEuu2JXBSoKAhLLMnCkAz763DA=="
     },
     {
       "packageName": "com.xiaobai.pitchtrainer",
