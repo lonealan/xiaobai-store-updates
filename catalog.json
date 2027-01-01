@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 162,
+  "catalogVersion": 163,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小筱守护",
-      "versionCode": 172,
-      "versionName": "3.0.83",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.83/xiaoxiao-shouhu-v3.0.83.apk",
-      "sha256": "fb7fe2249c4d4a93c5d7e6923adfac925c728e62c91ecb55af6325e84b74bee6",
+      "versionCode": 173,
+      "versionName": "3.0.84",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.84/xiaoxiao-shouhu-v3.0.84.apk",
+      "sha256": "abe498d92ac2b05b4ab4bafaa29dc2e72bfe27ee033beec108582cbcdb5fe7e9",
       "size": 43342961,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
-      "notes": "3.0.82 elevator outage recovery: same-bearer outage >=3s optimistic rebuild current node; validated switch cooldown 60s->15s; connect-time 24-node batch retest removed, idle current-node confirm only; fault refresh preempts optimize. Device unverified, elevator test pending.",
-      "sig": "MqWVKcuPqEU7vR+UOi54TjfVZq0/fXaOQfEs2FUpjK3C0frbYQAui6ITyVgdRZ0Kf8907OKViqtSzHYAc8HBCA=="
+      "notes": "3.0.84 probe false-positive: recent proxy traffic vetoes slow-probe refresh; current node measured normal kept; verify adds business domain check, cascade auto-recovers. Device unverified.",
+      "sig": "V/tyAS4jll5gy8F1TvPEQEPQFmKORTgt6NfZZY8HSmyeTy25Lflljdx2rRzGZT2EG3aeT0fT4CnAf6tYd+NPAw=="
     },
     {
       "packageName": "com.xiaobai.island",
