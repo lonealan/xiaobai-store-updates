@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 161,
+  "catalogVersion": 162,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小筱守护",
-      "versionCode": 171,
-      "versionName": "3.0.82",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.82/xiaoxiao-shouhu-v3.0.82.apk",
-      "sha256": "af7ec357c726515bf0dd6a0eefcdc8ef33f6d502bc2be6f2f9673bcab4d4bb01",
+      "versionCode": 172,
+      "versionName": "3.0.83",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.83/xiaoxiao-shouhu-v3.0.83.apk",
+      "sha256": "fb7fe2249c4d4a93c5d7e6923adfac925c728e62c91ecb55af6325e84b74bee6",
       "size": 43342961,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
       "notes": "3.0.82 elevator outage recovery: same-bearer outage >=3s optimistic rebuild current node; validated switch cooldown 60s->15s; connect-time 24-node batch retest removed, idle current-node confirm only; fault refresh preempts optimize. Device unverified, elevator test pending.",
-      "sig": "E4HvHvEPUTp2lKxUUC8mjidHDRZDWtCuLkYT/V72mKBhYL8/HeT2bHm1zmMHKmDtfp180LfxCXznqhcUJSNGAQ=="
+      "sig": "MqWVKcuPqEU7vR+UOi54TjfVZq0/fXaOQfEs2FUpjK3C0frbYQAui6ITyVgdRZ0Kf8907OKViqtSzHYAc8HBCA=="
     },
     {
       "packageName": "com.xiaobai.island",
