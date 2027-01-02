@@ -1,53 +1,53 @@
 {
-  "catalogVersion": 164,
+  "catalogVersion": 165,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
       "name": "小筱守护",
       "versionCode": 173,
       "versionName": "3.0.84",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/shouhu-v3.0.84/xiaoxiao-shouhu-v3.0.84.apk",
+      "apkUrl": "https://github.com/lonealan/xiaoxiao-store-updates/releases/download/shouhu-v3.0.84/xiaoxiao-shouhu-v3.0.84.apk",
       "sha256": "abe498d92ac2b05b4ab4bafaa29dc2e72bfe27ee033beec108582cbcdb5fe7e9",
       "size": 43342961,
       "certSha256": "f39cd485212642cc5959ae76d7d36439f7a6eb2e87604df2dfa489229ec9ac82",
       "notes": "3.0.84 probe false-positive: recent proxy traffic vetoes slow-probe refresh; current node measured normal kept; verify adds business domain check, cascade auto-recovers. Device unverified.",
-      "sig": "V/tyAS4jll5gy8F1TvPEQEPQFmKORTgt6NfZZY8HSmyeTy25Lflljdx2rRzGZT2EG3aeT0fT4CnAf6tYd+NPAw=="
+      "sig": "osTqJajqv20aGjQyQHkC821FnkgDQ6rRML0/TSURz1IU02aoOqcrN2zn8sABKtp0Fdqwl83He+OLvTf81IInCA=="
     },
     {
       "packageName": "com.xiaobai.island",
       "name": "小白工具箱",
       "versionCode": 85,
       "versionName": "0.10.38",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/toolbox-v0.10.38/xiaobai-toolbox-v0.10.38.apk",
+      "apkUrl": "https://github.com/lonealan/xiaoxiao-store-updates/releases/download/toolbox-v0.10.38/xiaobai-toolbox-v0.10.38.apk",
       "sha256": "7f5ff79c5849c5d78d7884462b5128a243883325722713e233005b6208b7b46c",
       "size": 161037,
       "certSha256": "a1ed9e9298cc4a4ada409746941809c9f6cfb55c956e8ebb2ea92d4c896a118f",
       "notes": "修抖音/快手播放时来消息不上岛（boss实测）：同App消息此前被已读判定抑制（刷视频不等于看私信），他App消息只小胶囊、全屏沉浸时不可见。本版抖音/快手前台时：自己的消息类通知（私信/聊天）放行上岛，点赞/营销仍不上；及时消息改浮窗先展开压过视频，展开后收小胶囊未读保留；平时仍小胶囊，最多3条、进App/下拉小窗已读、状态栏只留时间+VPN+电量不变。覆盖装后完整重启手机一次（不是热重启、不是重启作用域），重启后重新root。真机待验：抖音/快手播放中他App消息上岛、抖音/快手私信上岛、平时小胶囊、冷启动。",
-      "sig": "oKKQMAs5chRJjIomvEg9bMSGzfqMmJ9LTSrMww1dMaV/5TLyp+m41mQDAWfQDiMOBgxEP0SzK4Oii1FO6FdOBA=="
+      "sig": "5/sCopXjbl4+B7+VdLnZRW1/9HlFFbu0QQjUWdPmKEtiZXRWiOoV0Gm0pIKLwhYHeRtNQX0X1tEGmbRoZwonBw=="
     },
     {
       "packageName": "com.xiaobai.store",
       "name": "小筱商店",
       "versionCode": 17,
       "versionName": "0.3.11",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.11/xiaoxiao-store-v0.3.11.apk",
+      "apkUrl": "https://github.com/lonealan/xiaoxiao-store-updates/releases/download/store-v0.3.11/xiaoxiao-store-v0.3.11.apk",
       "sha256": "dfc99075e2a3f7f6514b88e6e65b6a79e945dd9a5d8782a8d79584b2fb5cadbb",
       "size": 177755,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
       "notes": "0.3.11 catalog地址新旧双写：新仓xiaoxiao-store-updates优先、旧仓兜底，为商店仓改名同步小筱商店做准备。真机未验。",
-      "sig": "UV8/5SLSuZj9rNp5/jx+XKeJP9NbBVdwv7PfzNojAsOOFsQg+Xb8dLj4cAWIZaXMCp6bGlsoFDrm1GqM9t67Dg=="
+      "sig": "1F+tSyWe8Dx5/GZtWbuRYX+g6aZQ46QoNOHL/6dotdm4nMCWlLI8KMyYZ8TonPt3BRROeeJ1eZIQZ8NZFi7qBA=="
     },
     {
       "packageName": "com.xiaobai.pitchtrainer",
       "name": "音准练习",
       "versionCode": 9,
       "versionName": "0.4.0",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/pitch-v0.4.0/xiaobai-pitch-trainer-v0.4.0.apk",
+      "apkUrl": "https://github.com/lonealan/xiaoxiao-store-updates/releases/download/pitch-v0.4.0/xiaobai-pitch-trainer-v0.4.0.apk",
       "sha256": "424188cb48be7c01bdc6398512e530ae233c298a84196020929c0ab05e2906e5",
       "size": 61935,
       "certSha256": "7693d53402b44be7b38809bb440dcf0c6e84bf47a010dac9504a5e3c7dd9fe75",
       "notes": "0.4.0：全民K歌式独立唱歌页——主页选曲/速度/伴奏/导唱，点进入唱歌页进独立全屏页：音高横条轨道（横条长=时值、纵位=音高，圆点+轨迹跟唱，准青/偏高红/偏低黄）、滚动歌词逐字变色、底部大红圆开始演唱+进度条、结果逐字评分。示范可跳过、伴奏定调、暂停/取消/逐字时长判定不变。真机待验：独立页、轨道滚动、圆点贴横条、歌词滚动、暂停取消再唱、冷启动。",
-      "sig": "rlVzcmtIU1bbb5iFurqmTC4TAxSPd1Y3iRmxN00SHwaRYmQA23xlwC1bgIJd9ZdNRVt/d6DkovoHYTRIMsX9DA=="
+      "sig": "kn8Eqdr1GDYqkRt5oSTMSss7VLziiUNgysFKtOw96vnv+/uygu7C6mi4B8HTABvPh4mislzJOtdx24SJkyFxDg=="
     }
   ]
 }
