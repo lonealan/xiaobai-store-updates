@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 163,
+  "catalogVersion": 164,
   "apps": [
     {
       "packageName": "com.xiaobai.jingwang.lite",
@@ -28,14 +28,14 @@
     {
       "packageName": "com.xiaobai.store",
       "name": "小筱商店",
-      "versionCode": 16,
-      "versionName": "0.3.10",
-      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.10/xiaoxiao-store-v0.3.10.apk",
-      "sha256": "3f2f143c2abce9fa4b21c2d369bc1f1782adada36c5b50ace35326723f1d9f13",
+      "versionCode": 17,
+      "versionName": "0.3.11",
+      "apkUrl": "https://github.com/lonealan/xiaobai-store-updates/releases/download/store-v0.3.11/xiaoxiao-store-v0.3.11.apk",
+      "sha256": "dfc99075e2a3f7f6514b88e6e65b6a79e945dd9a5d8782a8d79584b2fb5cadbb",
       "size": 177755,
       "certSha256": "764efa97113795d98ed4b8d37f090944c434f670489b88f15538c4a8cf0de34e",
-      "notes": "0.3.10 rename to Xiaoxiao Store with owner-approved HD icon (gradient bag, four tiles); known-list placeholder for Shouhu renamed too; functions and glass UI unchanged; package unchanged, overlay install keeps data. Device unverified.",
-      "sig": "9n4t64tRgth0AOTbkzqK4GI6jY5udvj355fw2oKzSOkOgytZK8H5CZC2Ri0JSEuu2JXBSoKAhLLMnCkAz763DA=="
+      "notes": "0.3.11 catalog地址新旧双写：新仓xiaoxiao-store-updates优先、旧仓兜底，为商店仓改名同步小筱商店做准备。真机未验。",
+      "sig": "UV8/5SLSuZj9rNp5/jx+XKeJP9NbBVdwv7PfzNojAsOOFsQg+Xb8dLj4cAWIZaXMCp6bGlsoFDrm1GqM9t67Dg=="
     },
     {
       "packageName": "com.xiaobai.pitchtrainer",
